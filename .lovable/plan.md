@@ -1,6 +1,8 @@
 # Heavy Haulers SEO Roadmap: Three Phases with Quality Gates
 
 ## Executive summary
+Status: approved for planning and Phase 1 review. No task below has been implemented or verified; all checks are proposed.
+
 Planning only. No website code, content, settings, hosting or publish changes are made by this plan. Phase 1 is detailed for approval; Phases 2 and 3 are scoped summaries that get full task plans only after the prior gate passes and the owner approves. No ranking, traffic, call or lead outcome is promised.
 
 On approval, this plan is also saved as `.lovable/seo-roadmap-three-phase.md` and a copy in the user's Files for download.
@@ -72,11 +74,11 @@ Phase 2 depends on correct raw metadata (1.2) and the claim register (1.4). Phas
 ### 1.4 Claim register and removal or hold
 - Change: build `.lovable/claim-register.md` listing every claim, file, route, status (confirmed, remove, hold). Then:
   - Remove or hold, unless evidence is supplied: rating/review schema, visible star counts, review totals, "50,000+", "75+ tons" and other exact capacity or fleet figures, "#1", certifications, "ETA within 60 seconds".
-  - Guarantees and fleet contracts: the owner confirms guarantees are offered. Keep accurate, general wording (for example that guarantees and fleet accounts are available). Hold specific guarantee terms, SLAs, priority dispatch promises, guaranteed response times and contract details until their exact scope is documented.
+  - Guarantees: the owner confirms guarantees are offered. General guarantee wording may remain only if it implies no unconfirmed specific promise. Fleet accounts or fleet contracts are not mentioned unless supported by approved site facts or confirmed by the owner. Specific guarantee terms, fleet contract details, SLAs, priority dispatch and guaranteed response times stay on hold pending confirmation.
   - Rewrite dispatch time to the qualified wording: average dispatch under 15 minutes after quote approval in typical areas, remote areas may take longer.
   - Keep 24/7, services, approved phones.
 - Replacement copy is minimal neutral wording, no new claims.
-- Tests: `scripts/claims.test.cjs` scanning public output for the held patterns, for "arrive within 15" style wording, and for specific SLA or guaranteed response time wording; general guarantee wording is allowed; raw HTML scan after build.
+- Tests: `scripts/claims.test.cjs` scanning public output for the held patterns, for "arrive within 15" style wording, and for specific SLA or guaranteed response time wording; general guarantee wording with no specific promise is allowed; fleet account or contract wording is flagged for review; raw HTML scan after build.
 - Owner input: evidence for any claim to keep (ratings with source, capacity, certifications, 60 second ETA) and the documented scope of guarantees and fleet contract terms.
 - Risks: thinner trust sections and landing page stats bars; ad landing pages change (Google Ads tracking untouched). Rollback: revert commit.
 - Effort: 4 to 8 hours. Evidence: source, preview, production.
