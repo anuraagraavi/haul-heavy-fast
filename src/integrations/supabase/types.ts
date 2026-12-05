@@ -20,6 +20,7 @@ export type Database = {
           pinged_at: string
           source: string
         }
+        ComputedFields: never
         Insert: {
           id?: number
           pinged_at?: string
@@ -37,7 +38,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      keepalive_ping: { Args: never; Returns: undefined }
+      keepalive_ping: { Args: Record<PropertyKey, never>; Returns: undefined }
     }
     Enums: {
       [_ in never]: never
