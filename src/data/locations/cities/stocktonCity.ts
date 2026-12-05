@@ -99,10 +99,9 @@ export const stocktonLocation: LocationData = {
     { value: "Port-aware", label: "Logistics routing" },
   ],
   testimonials: [
-    { name: "Raul V.", neighborhood: "Lincoln Village", vehicle: "Freightliner Cascadia", rating: 5, quote: "Port gate codes, escort timing — they did not waste my clock." },
-    { name: "Kimberly S.", neighborhood: "Brookside", vehicle: "Tesla Model 3", rating: 5, quote: "99 was crawling — dispatcher still beat the ETA window." },
-    { name: "Darnell J.", neighborhood: "March Lane", vehicle: "RAM 2500", rating: 5, quote: "Straight talk, right truck, fast load. That is the whole job." },
+    { name: "Raul V.", neighborhood: "Lincoln Village", vehicle: "Freightliner Cascadia", quote: "Port gate codes, escort timing — they did not waste my clock." },
+    { name: "Kimberly S.", neighborhood: "Brookside", vehicle: "Tesla Model 3", quote: "99 was crawling — dispatcher still beat the ETA window." },
+    { name: "Darnell J.", neighborhood: "March Lane", vehicle: "RAM 2500", quote: "Straight talk, right truck, fast load. That is the whole job." },
   ],
-  aggregateRating: { ratingValue: 4.82, reviewCount: 198 },
   signatureColor: "blue",
 };

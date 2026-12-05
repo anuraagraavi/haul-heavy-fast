@@ -1,10 +1,8 @@
 User-agent: Googlebot
 Allow: /
-Disallow: /dg-seo-report
 
 User-agent: Bingbot
 Allow: /
-Disallow: /dg-seo-report
 
 User-agent: Twitterbot
 Allow: /
@@ -28,11 +26,9 @@ User-agent: Meta-ExternalFetcher
 User-agent: cohere-ai
 User-agent: Applebot-Extended
 Allow: /
-Disallow: /dg-seo-report
 
 User-agent: *
 Allow: /
-Disallow: /dg-seo-report
 
 Sitemap: https://heavytowpro.com/sitemap-index.xml
 

@@ -49,13 +49,7 @@ export interface LocationTestimonial {
   name: string;
   neighborhood: string;
   vehicle: string;
-  rating: 5;
   quote: string;
-}
-
-export interface AggregateRating {
-  ratingValue: number;
-  reviewCount: number;
 }
 
 export interface CorridorCoverageItem {
@@ -113,7 +107,6 @@ export interface LocationData {
   localKnowledge: LocalKnowledgeItem[];
   stats: LocationStat[];
   testimonials: LocationTestimonial[];
-  aggregateRating: AggregateRating;
   signatureColor: LocationSignatureColor;
   /** County hub pages: major corridor blurbs */
   corridorCoverage?: CorridorCoverageItem[];

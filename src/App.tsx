@@ -35,7 +35,6 @@ const Terms = lazy(() => import("./pages/Terms"));
 const Sitemap = lazy(() => import("./pages/Sitemap"));
 const ThankYou = lazy(() => import("./pages/ThankYou"));
 const NotFound = lazy(() => import("./pages/NotFound"));
-const DGSEOReport = lazy(() => import("./pages/DGSEOReport"));
 const LandingLightMedium = lazy(() => import("./pages/LandingLightMedium"));
 const SanMateoCountyPage = lazy(() => import("./pages/locations/san-mateo-county"));
 const AlamedaCountyPage = lazy(() => import("./pages/locations/alameda-county"));
@@ -146,18 +145,6 @@ const TowTruckMountainViewShoreline = lazy(() => import("./pages/blog/tow-truck-
 const CommercialTowingRedwoodCitySeaport = lazy(() => import("./pages/blog/commercial-towing-redwood-city-seaport"));
 const StocktonTowingDispatchChecklist = lazy(() => import("./pages/blog/stockton-towing-dispatch-checklist"));
 
-function DgReportFallback() {
-  return (
-    <div
-      className="min-h-screen flex items-center justify-center bg-[#04040c]"
-      aria-busy="true"
-      aria-label="Loading report"
-    >
-      <div className="h-8 w-8 animate-spin rounded-full border-2 border-violet-400 border-t-transparent" />
-    </div>
-  );
-}
-
 const queryClient = new QueryClient();
 
 const App = () => {
@@ -173,14 +160,6 @@ const App = () => {
       <BrowserRouter>
         <ScrollToTop />
         <Routes>
-          <Route
-            path="/dg-seo-report"
-            element={
-              <Suspense fallback={<DgReportFallback />}>
-                <DGSEOReport />
-              </Suspense>
-            }
-          />
           <Route element={<AppShell />}>
             <Route index element={<Index />} />
             <Route path="/about" element={<About />} />
@@ -202,7 +181,7 @@ const App = () => {
             <Route
               path="/locations/:slug"
               element={
-                <Suspense fallback={<DgReportFallback />}>
+                <Suspense fallback={null}>
                   <LocationsSlugRedirect />
                 </Suspense>
               }

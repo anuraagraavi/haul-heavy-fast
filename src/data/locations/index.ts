@@ -8,7 +8,6 @@ import { countyHubLocations } from "./counties";
 import type { LocationData } from "./types";
 
 export type {
-  AggregateRating,
   ConfidencePoint,
   CorridorCoverageItem,
   LocalKnowledgeIconName,

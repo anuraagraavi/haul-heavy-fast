@@ -88,4 +88,4 @@ export const GALLERY_IMAGES: GalleryImage[] = [
 
 /** Paths where the global gallery is hidden. */
 export const isGalleryExcluded = (path: string) =>
-  /^\/(blog|get-a-quote|contact|thank-you|privacy-policy|terms|sitemap|dg-seo-report)(\/|$)/.test(path);
+  /^\/(blog|get-a-quote|contact|thank-you|privacy-policy|terms|sitemap)(\/|$)/.test(path);

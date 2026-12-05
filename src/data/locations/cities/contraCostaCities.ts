@@ -94,11 +94,10 @@ export const contraCostaCityLocations: LocationData[] = [
       { value: "Fleet", label: "Medium-duty ready" },
     ],
     testimonials: [
-      { name: "Carlos M.", neighborhood: "Sunvalley", vehicle: "Toyota Highlander", rating: 5, quote: "Mall traffic was wild — they still threaded the flatbed in safely." },
-      { name: "Janet P.", neighborhood: "North Concord", vehicle: "Tesla Model Y", rating: 5, quote: "680 shoulder at dusk — dispatcher stayed on the line until I saw brake lights." },
-      { name: "Rick D.", neighborhood: "Willow Pass area", vehicle: "Freightliner M2", rating: 5, quote: "Right wrecker for our box truck. No drama." },
+      { name: "Carlos M.", neighborhood: "Sunvalley", vehicle: "Toyota Highlander", quote: "Mall traffic was wild — they still threaded the flatbed in safely." },
+      { name: "Janet P.", neighborhood: "North Concord", vehicle: "Tesla Model Y", quote: "680 shoulder at dusk — dispatcher stayed on the line until I saw brake lights." },
+      { name: "Rick D.", neighborhood: "Willow Pass area", vehicle: "Freightliner M2", quote: "Right wrecker for our box truck. No drama." },
     ],
-    aggregateRating: { ratingValue: 4.86, reviewCount: 276 },
     signatureColor: "orange",
   },
   {
@@ -173,11 +172,10 @@ export const contraCostaCityLocations: LocationData[] = [
       { value: "Flatbed", label: "EV standard" },
     ],
     testimonials: [
-      { name: "Heather N.", neighborhood: "Northgate", vehicle: "BMW X5", rating: 5, quote: "Broadway Saturday — they were patient with pedestrians and still fast." },
-      { name: "Miguel A.", neighborhood: "Ygnacio Valley", vehicle: "Tesla Model 3", rating: 5, quote: "680 shoulder — dispatcher tracked CHP clearance with me." },
-      { name: "Susan K.", neighborhood: "Rossmoor", vehicle: "Lexus RX", rating: 5, quote: "Calm, professional, exactly what you want when you are shaken up." },
+      { name: "Heather N.", neighborhood: "Northgate", vehicle: "BMW X5", quote: "Broadway Saturday — they were patient with pedestrians and still fast." },
+      { name: "Miguel A.", neighborhood: "Ygnacio Valley", vehicle: "Tesla Model 3", quote: "680 shoulder — dispatcher tracked CHP clearance with me." },
+      { name: "Susan K.", neighborhood: "Rossmoor", vehicle: "Lexus RX", quote: "Calm, professional, exactly what you want when you are shaken up." },
     ],
-    aggregateRating: { ratingValue: 4.9, reviewCount: 334 },
     signatureColor: "blue",
   },
   {
@@ -248,11 +246,10 @@ export const contraCostaCityLocations: LocationData[] = [
       { value: "Wind-smart", label: "Bridge aware" },
     ],
     testimonials: [
-      { name: "DeShawn J.", neighborhood: "Iron Triangle", vehicle: "Chevy Silverado", rating: 5, quote: "Industrial gate paperwork — they handled it like pros." },
-      { name: "Linda F.", neighborhood: "Marina Bay", vehicle: "Tesla Model 3", rating: 5, quote: "Windy bridge day — straps checked twice without me asking." },
-      { name: "Paul R.", neighborhood: "Hilltop", vehicle: "Honda Pilot", rating: 5, quote: "Mall parking chaos — still fast, still calm." },
+      { name: "DeShawn J.", neighborhood: "Iron Triangle", vehicle: "Chevy Silverado", quote: "Industrial gate paperwork — they handled it like pros." },
+      { name: "Linda F.", neighborhood: "Marina Bay", vehicle: "Tesla Model 3", quote: "Windy bridge day — straps checked twice without me asking." },
+      { name: "Paul R.", neighborhood: "Hilltop", vehicle: "Honda Pilot", quote: "Mall parking chaos — still fast, still calm." },
     ],
-    aggregateRating: { ratingValue: 4.83, reviewCount: 241 },
     signatureColor: "warning",
   },
   {
@@ -323,11 +320,10 @@ export const contraCostaCityLocations: LocationData[] = [
       { value: "Wind-smart", label: "Delta aware" },
     ],
     testimonials: [
-      { name: "Terrence B.", neighborhood: "Sand Creek", vehicle: "Isuzu NPR", rating: 5, quote: "Dock codes, PPE, GVWR — they asked the right questions before showing up." },
-      { name: "Maria G.", neighborhood: "Deer Valley", vehicle: "Tesla Model Y", rating: 5, quote: "BART lot at night — I felt safe with their communication." },
-      { name: "Steve W.", neighborhood: "Rivertown", vehicle: "Ford F-150", rating: 5, quote: "CA-4 shoulder in wind — crew was dialed in." },
+      { name: "Terrence B.", neighborhood: "Sand Creek", vehicle: "Isuzu NPR", quote: "Dock codes, PPE, GVWR — they asked the right questions before showing up." },
+      { name: "Maria G.", neighborhood: "Deer Valley", vehicle: "Tesla Model Y", quote: "BART lot at night — I felt safe with their communication." },
+      { name: "Steve W.", neighborhood: "Rivertown", vehicle: "Ford F-150", quote: "CA-4 shoulder in wind — crew was dialed in." },
     ],
-    aggregateRating: { ratingValue: 4.84, reviewCount: 228 },
     signatureColor: "orange",
   },
 ];

@@ -10,7 +10,7 @@ const app = readFileSync(resolve(__dirname, '../src/App.tsx'), 'utf8');
 const routes = new Set([...app.matchAll(/path="([^"]+)"/g)].map((m) => m[1]));
 const locs = (f) => [...readFileSync(resolve(pub, f), 'utf8').matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map((m) => m[1]);
 const main = locs('sitemap.xml');
-const NOINDEX = ['/sitemap', '/thank-you', '/dg-seo-report'];
+const NOINDEX = ['/sitemap', '/thank-you'];
 
 test('every sitemap URL uses the preferred https non www host', () => {
   for (const u of main) assert.match(u, /^https:\/\/heavytowpro\.com\//, u);

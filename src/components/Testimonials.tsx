@@ -1,47 +1,35 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Star, Quote } from "lucide-react";
+import { Quote } from "lucide-react";
 
 const Testimonials = () => {
   const testimonials = [
     {
       name: "Sarah Chen",
       location: "San Francisco",
-      rating: 5,
       text: "Heavy Haulers saved the day when our delivery truck broke down on 101. Their response time was incredible - under 20 minutes! Professional, transparent pricing, and they kept us updated throughout. Highly recommend for any business vehicle needs.",
       service: "Medium-Duty Commercial"
     },
     {
       name: "Michael Rodriguez", 
       location: "Oakland",
-      rating: 5,
       text: "Had to get my classic Porsche transported after a minor accident. I was worried about damage, but Heavy Haulers used their soft-tie system and treated it like their own car. Arrived perfectly safe. Worth every penny for high-value vehicles.",
       service: "Luxury Vehicle Transport"
     },
     {
       name: "Jennifer Walsh",
       location: "San Jose",
-      rating: 5,
       text: "2 AM breakdown on Highway 280 and I was terrified. Heavy Haulers dispatch was so professional and calming. The driver arrived quickly, got me to safety, and handled everything with such care. True 24/7 service when you need it most.",
       service: "Emergency Towing"
     },
     {
-      name: "David Kim",
-      location: "San Mateo",
-      rating: 5,
-      text: "We have a corporate contract with Heavy Haulers for our construction fleet. Their priority dispatch and transparent billing has saved us thousands in downtime costs. The best B2B towing partner we've ever worked with.",
-      service: "Fleet Services"
-    },
-    {
       name: "Lisa Thompson",
       location: "Berkeley",
-      rating: 5,
       text: "Motorcycle broke down during a weekend ride. Most companies don't handle bikes properly, but Heavy Haulers has specialized equipment and really knows what they're doing. My bike arrived without a scratch.",
       service: "Motorcycle Towing"
     },
     {
       name: "Robert Martinez",
       location: "Redwood City",
-      rating: 5,
       text: "Complex heavy equipment recovery after our excavator tipped over. Heavy Haulers' rotator team handled it like professionals - safely uprighted and transported a $200k machine. Impressive expertise and equipment."
     }
   ];
@@ -70,13 +58,6 @@ const Testimonials = () => {
                   <Quote className="w-8 h-8 text-primary/20" />
                 </div>
                 
-                {/* Rating */}
-                <div className="flex items-center space-x-1 mb-4">
-                  {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-warning text-warning" />
-                  ))}
-                </div>
-
                 {/* Testimonial Text */}
                 <p className="text-muted-foreground leading-relaxed mb-6 italic">
                   "{testimonial.text}"

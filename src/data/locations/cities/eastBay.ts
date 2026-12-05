@@ -97,11 +97,10 @@ export const eastBayCityLocations: LocationData[] = [
       { value: "Heavy-capable", label: "When loads demand it" },
     ],
     testimonials: [
-      { name: "Tanya R.", neighborhood: "Jack London", vehicle: "Ford Transit", rating: 5, quote: "Night shift breakdown at a warehouse gate — they navigated security and still kept the port road clear." },
-      { name: "Leo G.", neighborhood: "Rockridge", vehicle: "Subaru Crosstrek", rating: 5, quote: "Flatbed on a steep block without touching my bumper — skill matters." },
-      { name: "Imani J.", neighborhood: "Lake Merritt", vehicle: "Nissan Leaf", rating: 5, quote: "They knew Leaf tow mode quirks cold. Huge relief." },
+      { name: "Tanya R.", neighborhood: "Jack London", vehicle: "Ford Transit", quote: "Night shift breakdown at a warehouse gate — they navigated security and still kept the port road clear." },
+      { name: "Leo G.", neighborhood: "Rockridge", vehicle: "Subaru Crosstrek", quote: "Flatbed on a steep block without touching my bumper — skill matters." },
+      { name: "Imani J.", neighborhood: "Lake Merritt", vehicle: "Nissan Leaf", quote: "They knew Leaf tow mode quirks cold. Huge relief." },
     ],
-    aggregateRating: { ratingValue: 4.88, reviewCount: 502 },
     signatureColor: "orange",
   },
   {
@@ -176,11 +175,10 @@ export const eastBayCityLocations: LocationData[] = [
       { value: "Flatbed", label: "EV standard" },
     ],
     testimonials: [
-      { name: "Rosa E.", neighborhood: "Fairview", vehicle: "Toyota RAV4 Hybrid", rating: 5, quote: "Bridge traffic was insane — dispatcher kept updating me without me having to ask." },
-      { name: "Vikram S.", neighborhood: "South Hayward", vehicle: "Chevy Silverado", rating: 5, quote: "Work truck, right-sized wrecker. Saved my job site timeline." },
-      { name: "Kim L.", neighborhood: "Mission-Garin", vehicle: "Hyundai Ioniq 5", rating: 5, quote: "Flatbed operator was meticulous with ground clearance." },
+      { name: "Rosa E.", neighborhood: "Fairview", vehicle: "Toyota RAV4 Hybrid", quote: "Bridge traffic was insane — dispatcher kept updating me without me having to ask." },
+      { name: "Vikram S.", neighborhood: "South Hayward", vehicle: "Chevy Silverado", quote: "Work truck, right-sized wrecker. Saved my job site timeline." },
+      { name: "Kim L.", neighborhood: "Mission-Garin", vehicle: "Hyundai Ioniq 5", quote: "Flatbed operator was meticulous with ground clearance." },
     ],
-    aggregateRating: { ratingValue: 4.86, reviewCount: 318 },
     signatureColor: "blue",
   },
   {
@@ -255,11 +253,10 @@ export const eastBayCityLocations: LocationData[] = [
       { value: "880/680", label: "Interchange aware" },
     ],
     testimonials: [
-      { name: "Aaron T.", neighborhood: "Warm Springs", vehicle: "Tesla Model 3", rating: 5, quote: "They beat the ETA I got from two other companies. Flatbed operator was a pro." },
-      { name: "Helena M.", neighborhood: "Ardenwood", vehicle: "Honda Pilot", rating: 5, quote: "Transmission failure on 880 — dispatcher stayed calm when I was not." },
-      { name: "Devon K.", neighborhood: "Niles", vehicle: "Sprinter van", rating: 5, quote: "Tight historic street — they still got me out without drama." },
+      { name: "Aaron T.", neighborhood: "Warm Springs", vehicle: "Tesla Model 3", quote: "They beat the ETA I got from two other companies. Flatbed operator was a pro." },
+      { name: "Helena M.", neighborhood: "Ardenwood", vehicle: "Honda Pilot", quote: "Transmission failure on 880 — dispatcher stayed calm when I was not." },
+      { name: "Devon K.", neighborhood: "Niles", vehicle: "Sprinter van", quote: "Tight historic street — they still got me out without drama." },
     ],
-    aggregateRating: { ratingValue: 4.9, reviewCount: 421 },
     signatureColor: "warning",
   },
   {
@@ -330,11 +327,10 @@ export const eastBayCityLocations: LocationData[] = [
       { value: "Flatbed", label: "EV standard" },
     ],
     testimonials: [
-      { name: "Noah P.", neighborhood: "Elmwood", vehicle: "Prius Prime", rating: 5, quote: "They knew the hybrid tow quirks without me explaining. That is rare." },
-      { name: "Yuki A.", neighborhood: "Northbrae", vehicle: "VW ID.4", rating: 5, quote: "Quiet neighborhood — low idle, no horn. Respectful." },
-      { name: "Samira D.", neighborhood: "Telegraph", vehicle: "Honda Civic", rating: 5, quote: "Bike lane was packed — they still found a safe load zone." },
+      { name: "Noah P.", neighborhood: "Elmwood", vehicle: "Prius Prime", quote: "They knew the hybrid tow quirks without me explaining. That is rare." },
+      { name: "Yuki A.", neighborhood: "Northbrae", vehicle: "VW ID.4", quote: "Quiet neighborhood — low idle, no horn. Respectful." },
+      { name: "Samira D.", neighborhood: "Telegraph", vehicle: "Honda Civic", quote: "Bike lane was packed — they still found a safe load zone." },
     ],
-    aggregateRating: { ratingValue: 4.87, reviewCount: 294 },
     signatureColor: "blue",
   },
   {
@@ -405,11 +401,10 @@ export const eastBayCityLocations: LocationData[] = [
       { value: "Fleet", label: "Medium-duty ready" },
     ],
     testimonials: [
-      { name: "Jorge M.", neighborhood: "Davis West", vehicle: "Isuzu NPR", rating: 5, quote: "Right truck, right straps. Yard manager was impressed." },
-      { name: "Alison R.", neighborhood: "Bay-O-Vista", vehicle: "Subaru Forester", rating: 5, quote: "Flatbed showed up fast — 880 was a parking lot and they still navigated." },
-      { name: "Peter W.", neighborhood: "Marina Faire", vehicle: "Ford F-250", rating: 5, quote: "Salt air killed the starter — crew was professional in tough wind." },
+      { name: "Jorge M.", neighborhood: "Davis West", vehicle: "Isuzu NPR", quote: "Right truck, right straps. Yard manager was impressed." },
+      { name: "Alison R.", neighborhood: "Bay-O-Vista", vehicle: "Subaru Forester", quote: "Flatbed showed up fast — 880 was a parking lot and they still navigated." },
+      { name: "Peter W.", neighborhood: "Marina Faire", vehicle: "Ford F-250", quote: "Salt air killed the starter — crew was professional in tough wind." },
     ],
-    aggregateRating: { ratingValue: 4.84, reviewCount: 236 },
     signatureColor: "orange",
   },
   {
@@ -480,11 +475,10 @@ export const eastBayCityLocations: LocationData[] = [
       { value: "Flatbed", label: "EV standard" },
     ],
     testimonials: [
-      { name: "Cynthia B.", neighborhood: "Kottinger Ranch", vehicle: "Tesla Model S", rating: 5, quote: "Dublin Grade was a parking lot — dispatcher still beat the window they gave me." },
-      { name: "Raj P.", neighborhood: "Hacienda", vehicle: "Mercedes Sprinter", rating: 5, quote: "Guard gate + dock number — crew checked in smooth. Fleet approved." },
-      { name: "Melissa H.", neighborhood: "Birdland", vehicle: "Honda CR-V", rating: 5, quote: "Kind, fast, professional. Exactly what you want when kids are in the car." },
+      { name: "Cynthia B.", neighborhood: "Kottinger Ranch", vehicle: "Tesla Model S", quote: "Dublin Grade was a parking lot — dispatcher still beat the window they gave me." },
+      { name: "Raj P.", neighborhood: "Hacienda", vehicle: "Mercedes Sprinter", quote: "Guard gate + dock number — crew checked in smooth. Fleet approved." },
+      { name: "Melissa H.", neighborhood: "Birdland", vehicle: "Honda CR-V", quote: "Kind, fast, professional. Exactly what you want when kids are in the car." },
     ],
-    aggregateRating: { ratingValue: 4.89, reviewCount: 267 },
     signatureColor: "warning",
   },
   {
@@ -555,11 +549,10 @@ export const eastBayCityLocations: LocationData[] = [
       { value: "580", label: "Truck-lane fluency" },
     ],
     testimonials: [
-      { name: "Greg F.", neighborhood: "South Livermore", vehicle: "Freightliner M2", rating: 5, quote: "Wind was howling — they still made the load look routine." },
-      { name: "Laura S.", neighborhood: "Downtown", vehicle: "VW ID.4", rating: 5, quote: "Winery weekend chaos — flatbed operator was patient with tourists on foot." },
-      { name: "Ian C.", neighborhood: "Springtown", vehicle: "RAM 2500", rating: 5, quote: "Honest ETA when 580 was a mess. That earns loyalty." },
+      { name: "Greg F.", neighborhood: "South Livermore", vehicle: "Freightliner M2", quote: "Wind was howling — they still made the load look routine." },
+      { name: "Laura S.", neighborhood: "Downtown", vehicle: "VW ID.4", quote: "Winery weekend chaos — flatbed operator was patient with tourists on foot." },
+      { name: "Ian C.", neighborhood: "Springtown", vehicle: "RAM 2500", quote: "Honest ETA when 580 was a mess. That earns loyalty." },
     ],
-    aggregateRating: { ratingValue: 4.85, reviewCount: 221 },
     signatureColor: "blue",
   },
 ];

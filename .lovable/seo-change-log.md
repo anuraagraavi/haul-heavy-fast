@@ -6,3 +6,4 @@ Search Console figures were supplied by the owner through 3 Dec 2026. Page, coun
 ## Publish and change dates
 - 5 Dec 2026 09:08 UTC: Batch 1 published (canonicals, sitemap, robots, core metadata).
 - 2026-12-05: Phase 1 committed in preview, not yet published (raw metadata fix, brand labels, claim removals, quote link fix). Record the publish time here when published.
+- 2026-12-05: Owner confirmed the displayed testimonials are genuine. Kept testimonial names and quotes, removed all visible ratings and review counts, deleted unused rating data, and removed a fleet contract testimonial whose terms remain unconfirmed. Deleted `/dg-seo-report`, its route and active references. Preview only, not published.

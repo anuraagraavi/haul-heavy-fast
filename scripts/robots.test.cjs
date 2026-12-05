@@ -42,12 +42,12 @@ for (const agent of agents) {
       assert.equal(allowed(agent, path), true);
     }
   });
-  test(`${agent} must not crawl the internal report`, () => {
-    assert.equal(allowed(agent, '/dg-seo-report'), false);
-  });
 }
 
-test('custom agents can crawl public pages but not the internal report', () => {
+test('custom agents can crawl public pages', () => {
   assert.equal(allowed('CustomAI-Agent', '/semi-truck-towing'), true);
-  assert.equal(allowed('CustomAI-Agent', '/dg-seo-report'), false);
+});
+
+test('public crawling has no path exclusions', () => {
+  assert.equal(groups.some(g => g.rules.some(rule => !rule.allow)), false);
 });

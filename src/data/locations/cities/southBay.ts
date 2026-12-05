@@ -98,11 +98,10 @@ export const southBayCityLocations: LocationData[] = [
       { value: "EV-first", label: "Flatbed standard" },
     ],
     testimonials: [
-      { name: "Michelle T.", neighborhood: "Willow Glen", vehicle: "Tesla Model Y", rating: 5, quote: "Bricked 12V at home — they talked me through tow mode calmly on the phone." },
-      { name: "Harish N.", neighborhood: "North San Jose", vehicle: "Isuzu NPR", rating: 5, quote: "Fleet van at a logistics gate — right wrecker, right paperwork." },
-      { name: "Olivia R.", neighborhood: "Downtown", vehicle: "BMW i4", rating: 5, quote: "Garage clearance nightmare — they measured twice and loaded once." },
+      { name: "Michelle T.", neighborhood: "Willow Glen", vehicle: "Tesla Model Y", quote: "Bricked 12V at home — they talked me through tow mode calmly on the phone." },
+      { name: "Harish N.", neighborhood: "North San Jose", vehicle: "Isuzu NPR", quote: "Fleet van at a logistics gate — right wrecker, right paperwork." },
+      { name: "Olivia R.", neighborhood: "Downtown", vehicle: "BMW i4", quote: "Garage clearance nightmare — they measured twice and loaded once." },
     ],
-    aggregateRating: { ratingValue: 4.9, reviewCount: 612 },
     signatureColor: "orange",
   },
   {
@@ -173,11 +172,10 @@ export const southBayCityLocations: LocationData[] = [
       { value: "Flatbed", label: "EV standard" },
     ],
     testimonials: [
-      { name: "Kevin L.", neighborhood: "Ponderosa", vehicle: "Tesla Model 3", rating: 5, quote: "101 was a zoo — they still arrived inside the window." },
-      { name: "Amanda S.", neighborhood: "Heritage District", vehicle: "Audi Q5", rating: 5, quote: "Dinner crowd on Murphy — zero drama, professional staging." },
-      { name: "Ravi K.", neighborhood: "West Valley", vehicle: "Mercedes Sprinter", rating: 5, quote: "Fleet van, medium-duty truck showed up. Saved our SLA." },
+      { name: "Kevin L.", neighborhood: "Ponderosa", vehicle: "Tesla Model 3", quote: "101 was a zoo — they still arrived inside the window." },
+      { name: "Amanda S.", neighborhood: "Heritage District", vehicle: "Audi Q5", quote: "Dinner crowd on Murphy — zero drama, professional staging." },
+      { name: "Ravi K.", neighborhood: "West Valley", vehicle: "Mercedes Sprinter", quote: "Fleet van, medium-duty truck showed up. Saved our SLA." },
     ],
-    aggregateRating: { ratingValue: 4.88, reviewCount: 341 },
     signatureColor: "blue",
   },
   {
@@ -252,11 +250,10 @@ export const southBayCityLocations: LocationData[] = [
       { value: "Flatbed", label: "EV standard" },
     ],
     testimonials: [
-      { name: "Stephanie W.", neighborhood: "Whisman Station", vehicle: "Rivian R1S", rating: 5, quote: "Office loop was chaos — they still threaded the flatbed in cleanly." },
-      { name: "Ben H.", neighborhood: "Old Mountain View", vehicle: "Porsche Macan", rating: 5, quote: "Castro on a Saturday night — patient, professional, no horn honking." },
-      { name: "Neha P.", neighborhood: "Monta Loma", vehicle: "Hyundai Ioniq 5", rating: 5, quote: "Flatbed operator knew EV tie-downs cold. Five stars." },
+      { name: "Stephanie W.", neighborhood: "Whisman Station", vehicle: "Rivian R1S", quote: "Office loop was chaos — they still threaded the flatbed in cleanly." },
+      { name: "Ben H.", neighborhood: "Old Mountain View", vehicle: "Porsche Macan", quote: "Castro on a Saturday night — patient, professional, no horn honking." },
+      { name: "Neha P.", neighborhood: "Monta Loma", vehicle: "Hyundai Ioniq 5", quote: "Flatbed operator knew EV tie-downs cold." },
     ],
-    aggregateRating: { ratingValue: 4.91, reviewCount: 364 },
     signatureColor: "warning",
   },
   {
@@ -327,11 +324,10 @@ export const southBayCityLocations: LocationData[] = [
       { value: "880/101", label: "Interchange fluency" },
     ],
     testimonials: [
-      { name: "Derek F.", neighborhood: "Rivermark", vehicle: "Tesla Model S", rating: 5, quote: "Post-game traffic was insane — they still communicated every step." },
-      { name: "Anita G.", neighborhood: "Old Quad", vehicle: "Honda Odyssey", rating: 5, quote: "Transmission failure near SCU — fast, kind, professional." },
-      { name: "Wei Z.", neighborhood: "Agnew", vehicle: "Ford Transit", rating: 5, quote: "Commercial van, right truck. Dispatch asked the right GVWR questions." },
+      { name: "Derek F.", neighborhood: "Rivermark", vehicle: "Tesla Model S", quote: "Post-game traffic was insane — they still communicated every step." },
+      { name: "Anita G.", neighborhood: "Old Quad", vehicle: "Honda Odyssey", quote: "Transmission failure near SCU — fast, kind, professional." },
+      { name: "Wei Z.", neighborhood: "Agnew", vehicle: "Ford Transit", quote: "Commercial van, right truck. Dispatch asked the right GVWR questions." },
     ],
-    aggregateRating: { ratingValue: 4.87, reviewCount: 298 },
     signatureColor: "orange",
   },
   {
@@ -402,11 +398,10 @@ export const southBayCityLocations: LocationData[] = [
       { value: "EV-first", label: "Flatbed standard" },
     ],
     testimonials: [
-      { name: "Lisa C.", neighborhood: "Monta Vista", vehicle: "Tesla Model X", rating: 5, quote: "Steep driveway — they brought chocks without me asking." },
-      { name: "Andrew Y.", neighborhood: "Rancho Rinconada", vehicle: "Lexus RX", rating: 5, quote: "Stevens Creek traffic was brutal — ETA updates were honest and helpful." },
-      { name: "Fatima A.", neighborhood: "Homestead", vehicle: "VW ID.4", rating: 5, quote: "Flatbed operator was patient with my questions. Felt safe." },
+      { name: "Lisa C.", neighborhood: "Monta Vista", vehicle: "Tesla Model X", quote: "Steep driveway — they brought chocks without me asking." },
+      { name: "Andrew Y.", neighborhood: "Rancho Rinconada", vehicle: "Lexus RX", quote: "Stevens Creek traffic was brutal — ETA updates were honest and helpful." },
+      { name: "Fatima A.", neighborhood: "Homestead", vehicle: "VW ID.4", quote: "Flatbed operator was patient with my questions. Felt safe." },
     ],
-    aggregateRating: { ratingValue: 4.92, reviewCount: 287 },
     signatureColor: "blue",
   },
   {
@@ -477,11 +472,10 @@ export const southBayCityLocations: LocationData[] = [
       { value: "Fleet", label: "Medium-duty ready" },
     ],
     testimonials: [
-      { name: "Oscar R.", neighborhood: "Jacklin", vehicle: "Chevy Silverado", rating: 5, quote: "Merge was a nightmare — they still found me and kept me calm." },
-      { name: "Tina L.", neighborhood: "McCarthy Ranch", vehicle: "Tesla Model 3", rating: 5, quote: "Outlet traffic chaos — flatbed operator was a pro." },
-      { name: "George H.", neighborhood: "Midtown", vehicle: "Isuzu NPR", rating: 5, quote: "Right truck for our GVWR. Fleet manager approved invoice same day." },
+      { name: "Oscar R.", neighborhood: "Jacklin", vehicle: "Chevy Silverado", quote: "Merge was a nightmare — they still found me and kept me calm." },
+      { name: "Tina L.", neighborhood: "McCarthy Ranch", vehicle: "Tesla Model 3", quote: "Outlet traffic chaos — flatbed operator was a pro." },
+      { name: "George H.", neighborhood: "Midtown", vehicle: "Isuzu NPR", quote: "Right truck for our GVWR. Fleet manager approved invoice same day." },
     ],
-    aggregateRating: { ratingValue: 4.86, reviewCount: 309 },
     signatureColor: "warning",
   },
 ];

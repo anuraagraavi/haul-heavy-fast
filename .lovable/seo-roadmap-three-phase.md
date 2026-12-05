@@ -1,9 +1,9 @@
 # Heavy Haulers SEO Roadmap: Three Phases with Quality Gates
 
 ## Executive summary
-Status: approved for planning and Phase 1 review. No task below has been implemented or verified; all checks are proposed.
+Status: Phase 1 implementation is in preview and has not been published. This file preserves the approved scope; implementation evidence and verification results are recorded separately in `.lovable/seo-phase-1-report.md`.
 
-Planning only. No website code, content, settings, hosting or publish changes are made by this plan. Phase 1 is detailed for approval; Phases 2 and 3 are scoped summaries that get full task plans only after the prior gate passes and the owner approves. No ranking, traffic, call or lead outcome is promised.
+The owner approved Phase 1 implementation after the planning review. Phases 2 and 3 remain scoped summaries that get full task plans only after the prior gate passes and the owner approves. No ranking, traffic, call or lead outcome is promised.
 
 On approval, this plan is also saved as `.lovable/seo-roadmap-three-phase.md` and a copy in the user's Files for download.
 
@@ -93,9 +93,10 @@ Phase 2 depends on correct raw metadata (1.2) and the claim register (1.4). Phas
 - Investigate the hosting provider's documented, supported options for a true HTTP 404 (for example a static 404 file, route rules, or an edge or proxy layer in front of the host). List each option as verified (with source) or unverified, with limitations. No framework migration is assumed to fix it. The client side noindex Not Found view is documented as the interim state. No homepage redirects. Ensure the Not Found view has noindex and no canonical (re verify).
 - Owner decision required. Effort: 1 hour for the decision doc; migration is out of scope.
 
-### 1.7 Protect `/dg-seo-report`
-- Check what it renders. If it shows internal data, gate it behind sign in or remove the route from the public build after owner confirmation; keep robots block and noindex either way.
-- Owner input: is it still needed and who views it. Effort: 1 to 3 hours.
+### 1.7 Remove `/dg-seo-report`
+- Owner confirmed complete removal on 5 Dec 2026. Delete the page, route, robots exclusions and all active references, with no accessible report or placeholder route.
+- Verify the removed URL renders Not Found and record the hosting HTTP status. Report any HTTP 200 soft 404 limitation separately from source and preview removal.
+- Implementation and verification evidence: `.lovable/seo-phase-1-report.md`.
 
 ### 1.8 Legacy sitemap.xml
 - Owner checks Search Console Sitemaps report for submitted files. If `sitemap.xml` is submitted, make it identical to the index (or keep it as the index); if not, remove or leave it and document. No change before that answer.
@@ -110,7 +111,7 @@ Keyword to page map (or "mapping unknown" without query by page data); distinct 
 Decline diagnosis with filtered Search Console reports; low CTR analysis by ranking URL and SERP features, local pack separate from organic; Keyword Planner targeting check and intent clustering; Google Business Profile and listings alignment; safe form delivery test with dummy data to a test recipient; Lighthouse and CrUX baselines with measured fixes only; image optimization for LCP; keyboard and accessibility checks; mobile call and quote journeys at 360, 390, 414 px and the homepage animation overflow; recurring measurement protocol.
 
 ## Owner and hosting decisions
-Legal name; evidence for ratings, totals, capacity, certifications, contracts; 60 second ETA approval; hub to city mapping; 404 hosting option; `/dg-seo-report` purpose; legacy sitemap submission status; publishing approval after Phase 1; query by page export for Phase 2.
+Legal name; separately verified values and sources for ratings and review counts; evidence for totals, capacity, certifications and contracts; 60 second ETA approval; hub to city mapping; 404 hosting option; legacy sitemap submission status; publishing approval after Phase 1; query by page export for Phase 2. Testimonial authenticity is confirmed, and `/dg-seo-report` removal is decided.
 
 ## Not in scope
 New pages, large copy rewrites, phone number changes, analytics or form changes, domain or redirect changes without a regression, production form submissions, template migration, any ranking promise.

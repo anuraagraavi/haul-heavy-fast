@@ -76,11 +76,10 @@ export const countyHubLocations: LocationData[] = [
       { value: "Flatbed", label: "EV standard" },
     ],
     testimonials: [
-      { name: "Rebecca T.", neighborhood: "San Mateo", vehicle: "Tesla Model Y", rating: 5, quote: "County dispatch routed the closest hub — faster than I expected on 92." },
-      { name: "Mark D.", neighborhood: "Burlingame", vehicle: "Mercedes Sprinter", rating: 5, quote: "Fleet van, right GVWR questions, right truck. Clean invoice." },
-      { name: "Anita L.", neighborhood: "Menlo Park", vehicle: "BMW iX", rating: 5, quote: "White-glove flatbed discipline — rare and appreciated." },
+      { name: "Rebecca T.", neighborhood: "San Mateo", vehicle: "Tesla Model Y", quote: "County dispatch routed the closest hub — faster than I expected on 92." },
+      { name: "Mark D.", neighborhood: "Burlingame", vehicle: "Mercedes Sprinter", quote: "Fleet van, right GVWR questions, right truck. Clean invoice." },
+      { name: "Anita L.", neighborhood: "Menlo Park", vehicle: "BMW iX", quote: "White-glove flatbed discipline — rare and appreciated." },
     ],
-    aggregateRating: { ratingValue: 4.9, reviewCount: 512 },
     signatureColor: "orange",
     corridorCoverage: [
       { tag: "US-101", title: "Bayshore to Silicon Valley spine", body: "Millbrae through Palo Alto sees heavy SFO spillover — we stage with airport-aware timing." },
@@ -159,11 +158,10 @@ export const countyHubLocations: LocationData[] = [
       { value: "Flatbed", label: "EV standard" },
     ],
     testimonials: [
-      { name: "Victor H.", neighborhood: "Oakland", vehicle: "Isuzu NPR", rating: 5, quote: "County dispatch knew port gate etiquette — saved us hours." },
-      { name: "Lena M.", neighborhood: "Pleasanton", vehicle: "Tesla Model 3", rating: 5, quote: "680 was brutal — ETAs were honest and still beat my fear." },
-      { name: "Gary P.", neighborhood: "Fremont", vehicle: "Freightliner M2", rating: 5, quote: "Right wrecker class. No second truck needed." },
+      { name: "Victor H.", neighborhood: "Oakland", vehicle: "Isuzu NPR", quote: "County dispatch knew port gate etiquette — saved us hours." },
+      { name: "Lena M.", neighborhood: "Pleasanton", vehicle: "Tesla Model 3", quote: "680 was brutal — ETAs were honest and still beat my fear." },
+      { name: "Gary P.", neighborhood: "Fremont", vehicle: "Freightliner M2", quote: "Right wrecker class. No second truck needed." },
     ],
-    aggregateRating: { ratingValue: 4.88, reviewCount: 587 },
     signatureColor: "blue",
     corridorCoverage: [
       { tag: "I-880", title: "East Bay freight & commuter spine", body: "Port approaches through Hayward see shoulder-less pressure — we stage safely." },
@@ -242,11 +240,10 @@ export const countyHubLocations: LocationData[] = [
       { value: "101/87", label: "Silicon Valley spine" },
     ],
     testimonials: [
-      { name: "Jason K.", neighborhood: "San Jose", vehicle: "Lucid Air", rating: 5, quote: "County dispatch routed SJC-savvy crew — flawless flatbed." },
-      { name: "Emily R.", neighborhood: "Milpitas", vehicle: "Ford Transit", rating: 5, quote: "880/680 merge nightmare — they still found me." },
-      { name: "Nina O.", neighborhood: "Mountain View", vehicle: "Tesla Model S", rating: 5, quote: "Shoreline concert traffic — honest ETAs saved my sanity." },
+      { name: "Jason K.", neighborhood: "San Jose", vehicle: "Lucid Air", quote: "County dispatch routed SJC-savvy crew — flawless flatbed." },
+      { name: "Emily R.", neighborhood: "Milpitas", vehicle: "Ford Transit", quote: "880/680 merge nightmare — they still found me." },
+      { name: "Nina O.", neighborhood: "Mountain View", vehicle: "Tesla Model S", quote: "Shoreline concert traffic — honest ETAs saved my sanity." },
     ],
-    aggregateRating: { ratingValue: 4.91, reviewCount: 548 },
     signatureColor: "warning",
     corridorCoverage: [
       { tag: "US-101", title: "Silicon Valley north-south spine", body: "SFO spillover and campus traffic mean merge-aware staging." },
@@ -325,11 +322,10 @@ export const countyHubLocations: LocationData[] = [
       { value: "Wind-smart", label: "Delta & bridge aware" },
     ],
     testimonials: [
-      { name: "Andre C.", neighborhood: "Concord", vehicle: "Chevy Silverado", rating: 5, quote: "680 chaos — dispatcher owned the updates. Crew was dialed." },
-      { name: "Patricia W.", neighborhood: "Walnut Creek", vehicle: "BMW X3", rating: 5, quote: "Broadway Plaza Saturday — patient, professional, fast." },
-      { name: "Hassan E.", neighborhood: "Richmond", vehicle: "Freightliner M2", rating: 5, quote: "Industrial gate + wind — still no drama. Pros." },
+      { name: "Andre C.", neighborhood: "Concord", vehicle: "Chevy Silverado", quote: "680 chaos — dispatcher owned the updates. Crew was dialed." },
+      { name: "Patricia W.", neighborhood: "Walnut Creek", vehicle: "BMW X3", quote: "Broadway Plaza Saturday — patient, professional, fast." },
+      { name: "Hassan E.", neighborhood: "Richmond", vehicle: "Freightliner M2", quote: "Industrial gate + wind — still no drama. Pros." },
     ],
-    aggregateRating: { ratingValue: 4.87, reviewCount: 403 },
     signatureColor: "orange",
     corridorCoverage: [
       { tag: "I-680", title: "Diablo spine commuter freeway", body: "Pleasant Hill through Concord sees ripple from Sunol Grade and 24." },
