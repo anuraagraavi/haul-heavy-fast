@@ -52,3 +52,11 @@ Status legend: VERIFIED (checked in preview or tests), NEEDS PUBLISH, NEEDS HOST
 
 ## Not claimed
 - No ranking or traffic change is claimed. Search Console needs to recrawl after publish.
+
+## Pre-publish checks (preview and live, before primary domain/publish)
+- Brand: site identifies as "Heavy Haulers Transport Co." (footer); domain is heavytowpro.com. Awaiting client confirmation before changing the homepage title.
+- 24/7, flatbed, EV, 101/87 claims: already present across existing site copy (71 files mention 24/7); not independently confirmed. Awaiting client confirmation.
+- Quote form (/get-a-quote) at 360/390/414: empty submit blocked by browser validation; valid data submits; simulated success goes to thank you page; simulated failure shows "Submission Failed" with phone number; no horizontal overflow. Email sending was simulated, not sent. Success message promises a reply "within 15 minutes" (unconfirmed claim).
+- Live image URLs: both return 200 with real image content types (webp, png). Fine to stay indexable as images.
+- Live www: http://www → 301 → https://www, which returns 200 (duplicate). Primary domain not yet set.
+- Live /sample-page/ returns 200. Missing page issue NOT fully fixed; hosting serves the app for unknown URLs.
