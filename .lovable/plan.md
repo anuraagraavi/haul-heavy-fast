@@ -1,44 +1,53 @@
-# Batch 2: Improve priority existing pages
+# Read only SEO and site implementation audit (evidence pack)
 
-## Status before editing (checked now)
-- Batch 1 is published (5 Dec 2026, 09:08 UTC), no unpublished changes. Live San Jose page shows one self canonical.
-- Both heavytowpro.com and www.heavytowpro.com are connected, but www is not redirecting: http://www → https://www (301), then https://www returns 200. heavytowpro.com still needs to be set as primary in Project Settings → Domains.
-- Live unknown URLs (/sample-page/) still return 200; hosting limitation from Batch 1 stands.
-- All Batch 2 work stays in preview until you publish.
+No website code, content, settings, domains, robots, sitemap, analytics or forms are changed, and nothing is published. The only new files are the three reports.
 
-## Brand
-You confirmed on this project that Heavy Haulers is the public brand and the same company as Heavy Haulers Transport Inc (saved in memory), and the footer uses it. Titles keep "Heavy Haulers"; I will not switch to "Heavy Tow Pro" unless you say so. Each title and description is checked for accuracy.
+## Deliverables
+- `.lovable/seo-site-inventory.md`: the readable report, sections 1 to 10 as requested.
+- `.lovable/seo-pages.csv`: one row per route. Columns stay the same on every row. Fields with several values are JSON encoded arrays, and the report explains the format.
+- `.lovable/seo-site-inventory.json`: `{meta, project, routes[], sitemaps, robots, hostChecks[], claims[], conversion, media, limitations}`.
+- Copies go in `/mnt/documents/` so you can download them from Files. The `.lovable/` folder is private metadata and does not offer downloads.
 
-## Page purpose map (no new URLs)
-- `/` brand page: who Heavy Haulers is, confirmed service scope (light, medium, heavy duty, flatbed, EV, 24/7 dispatch), area, how to call or request a quote.
-- `/services` organized service directory: groups by vehicle class and situation, short summary each, link to the detail page (light, medium, heavy duty, six commercial pages, heavy duty landing).
-- `/towing-san-jose`, `/towing-san-mateo`, other city pages: what is handled in that city, from current site content and confirmed claims only.
-- `/towing/heavy-duty-towing-bay-area`: confirmed heavy duty offering, process, coverage.
-- `/locations`, `/locations/san-mateo-county`: service area information and links out, not city service copy.
+## Evidence labels
+Every finding carries one of the seven labels you specified, plus its source (file and component, preview, production URL, hosting tool, or unavailable), the check date (5 Dec 2026) and the environment.
 
-## Changes
-1. Homepage: tighten opening copy into a who/what/where/contact overview; remove generic "towing near me" style repetition shared with /services. Title/description reviewed, kept unless inaccurate.
-2. /services: restructure intro into a clear service index with descriptive links; distinct title/description from homepage.
-3. /towing-san-jose: rewrite opening and service sections around confirmed facts: vehicle types handled, flatbed and EV, 24/7 dispatch, how to request (call, quote form, what details to send). Remove repeated "San Jose towing" filler. Add natural links to heavy duty page and /services.
-4. Heavy duty page and components: remove "#1" (hero), all "75+ tons" mentions (hero, capability bar, FAQ, service cards, schema description, and the same claim in /services/heavy-duty FAQ), "other companies refuse", plus any rotator fleet, contract or response time claims found during review. Replace with confirmed capabilities and a plain service process. New H1 without superlatives.
-5. City pages (San Mateo, Oakland, San Francisco, Stockton, Redwood City, then remaining ones): remove repetitive boilerplate paragraphs, keep one useful local section each (real dispatch hub and phone from current data, nearby service pages). No added city name lists.
-6. Locations pages: trim duplicated service copy, keep coverage info and links.
-7. Internal links: contextual in body copy only (home → services, heavy duty, San Jose; services → each detail page; city → nearest county page and heavy duty). No footer changes.
-8. Contact paths: verify phone numbers against the dispatch hub data and the primary 650-881-2400; no form, integration or analytics changes.
-
-## Verification (preview)
-- Each changed page: loads, one title, one description, one self canonical, one H1, no unsupported claims (grep for "#1", "75", "fastest", "minutes").
-- Mobile at 360, 390, 414: no horizontal overflow, readable, tap to call links, quote form layout. Form delivery not claimed unless confirmed. Homepage animation overflow reported separately.
-- Existing sitemap and robots tests rerun.
-- Report saved to `.lovable/seo-batch-2-report.md` with old/new title, description, H1 per changed page, claims removed, open questions, preview vs live status.
-
-## Questions for the business (left in the report, not filled in)
-- Maximum towing and recovery capacity, and whether you operate rotators (how many, what size).
-- Heavy duty coverage area and any confirmed ETA ranges.
-- Any fleet contracts, certifications or insurance details you can state publicly.
-- Which city pages correspond to a real dispatch hub vs served from a nearby hub.
+## Method
+1. **Source pass**
+   - Map the route table in `src/App.tsx`, including dynamic `:slug` routes and their data files.
+   - Read the Helmet usage in each page, `src/main.tsx` head cleanup, `scripts/prerender.cjs`, the sitemap generators, `public/robots.txt`, `public/sitemap*.xml`, `index.html`, `vite.config`, and any redirect files.
+   - Collect form components and edge functions (names of integrations only, values redacted) and tracking scripts (product names only).
+2. **Preview render pass** (headless browser on the local preview)
+   - For every route, capture rendered title, description, canonical count and value, robots meta, OG and Twitter tags, JSON-LD types, H1 count and text, the heading outline, main content word count (excluding header and footer), images with alt text, internal links with their text, tel links, CTAs and forms.
+   - Check for horizontal overflow at widths of 360, 390 and 414 on core pages.
+   - Test unknown routes.
+3. **Production pass** (curl plus a headless browser against heavytowpro.com)
+   - Capture raw HTML status and head, and rendered DOM head and H1, for every sitemap URL and route.
+   - Record the status, Location header, hop count and final URL for the four host variants, plus a city page and a blog page on both hosts.
+   - Test trailing slash, uppercase and query variants, `/sample-page/`, `/category/uncategorized/`, `/sitemap`, and an image URL.
+   - Read X-Robots-Tag headers.
+4. **Hosting tools**
+   - Read publish status and domain status. Primary domain and redirect settings are reported as hosting configuration, not independently verified, except where curl shows the actual behavior.
+5. **Cross analysis**
+   - Find duplicate and missing metadata and canonicals.
+   - Compare source, preview, raw HTML and production DOM.
+   - Compare sitemap, routes, robots and status codes for consistency.
+   - Find orphan routes, using the inbound link graph built from rendered links.
+   - Find near duplicate passages across city, county and service pages, using sentence overlap matching and quoting the shared passages.
+6. **Claim register**
+   - Search all visible copy, data files and schema for brand names, phones, hubs, 24/7, cities, vehicle classes, capacity and rotators, ETAs, superlatives, certifications, contracts and reviews.
+   - Record each claim's location.
+   - No project file is a business approved source. The chat confirmations (brand, 24/7 dispatch, flatbed, EV, 15 minute reply) are noted as user statements in chat, not attributable documents, so these claims still read "needs business confirmation". Inconsistencies are flagged, such as 24/7 service versus 24/7 dispatch, and differing phone numbers.
+7. **Conversion**
+   - Record form fields, validation, the submit target (edge function name) and the success and error UI from source.
+   - No submissions are made, because the forms send real email. Delivery is marked unverified.
+8. **Media and performance**
+   - Record image format, size and dimensions from the build output, lazy loading attributes, and build warnings from the log.
+   - Run the existing sitemap and robots tests.
+   - No Lighthouse run unless one is available; Core Web Vitals are stated as not measured.
+9. **Limitations**
+   - Server side 404 support, query by page data, form delivery, owner questions, and hosting actions.
 
 ## Technical details
-- Files: `src/pages/Index.tsx`, `src/pages/Services.tsx`, `src/pages/LandingHeavyDuty.tsx`, `src/components/landing/HeavyLandingHero.tsx`, `HeavyCapabilityBar.tsx`, `src/pages/HeavyDuty.tsx` (FAQ claim), San Jose / San Mateo / other city page files, `src/pages/Locations.tsx`, San Mateo County page.
-- Helmet only (react-helmet-async); no new routes; sitemap unchanged.
-- After publish: recheck www redirect once primary is set, and live head tags on changed pages.
+- The scripts live in `/tmp/audit/` (Python, Playwright, requests) and write only the report files.
+- Production crawling is kept light: about 130 URLs, run in sequence.
+- Sensitive values (Supabase keys, ad IDs, emails) are redacted.
