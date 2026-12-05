@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { useLocation, useNavigate, Link } from "react-router-dom";
-import { Helmet } from "react-helmet";
+import { Helmet } from "react-helmet-async";
 import { Button } from "@/components/ui/button";
 import { MapPin, Phone } from "lucide-react";
 import { CITY_LOCATIONS, COUNTY_HUB_LOCATIONS, CITIES_BY_COUNTY } from "@/data/locations";
@@ -35,10 +35,10 @@ const Locations = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Bay Area Towing Locations | County & City Coverage Index</title>
+        <title>Towing Locations by County & City | Heavy Haulers Bay Area</title>
         <meta
           name="description"
-          content="Explore Heavy Tow Pro county hubs and dedicated city towing pages across Bay Area and Stockton coverage."
+          content="Find Heavy Haulers towing coverage by county and city across the Bay Area and Stockton, plus dispatch hub addresses and local phone numbers."
         />
         <link rel="canonical" href="https://heavytowpro.com/locations" />
         <script type="application/ld+json">

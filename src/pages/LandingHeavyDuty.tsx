@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet";
+import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
 import StickyMobileCTA from "@/components/landing/StickyMobileCTA";
 import HeavyLandingHero from "@/components/landing/HeavyLandingHero";
@@ -162,7 +162,7 @@ const LandingHeavyDuty = () => {
 
   const title =
     "Heavy Duty Towing Bay Area | Semi Truck & Fleet Recovery | Heavy Haulers";
-  const description = `75+ ton heavy duty towing and commercial recovery for semi trucks, fleets, and construction equipment across the Bay Area. Rotator service, SLA fleet contracts, and 24/7 commercial dispatch. Call ${PRIMARY_DISPATCH_PHONE_DISPLAY}.`;
+  const description = `Heavy duty towing and recovery for semi trucks, buses, fleets and construction equipment across the Bay Area, with rotator service and 24/7 commercial dispatch. Call ${PRIMARY_DISPATCH_PHONE_DISPLAY}.`;
 
   return (
     <>

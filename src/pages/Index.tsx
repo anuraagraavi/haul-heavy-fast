@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet";
+import { Helmet } from "react-helmet-async";
 import { lazy, Suspense } from "react";
 import Hero from "@/components/Hero";
 import LazySection from "@/components/LazySection";
@@ -151,8 +151,8 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Heavy Haulers San Francisco - Professional Towing & Recovery Services | Bay Area 24/7</title>
-        <meta name="description" content={`Professional towing across the San Francisco Bay Area—San Francisco, San Jose, Oakland, and Peninsula corridors. 24/7 light, medium & heavy-duty towing, flatbed EV transport, motorcycle recovery. Call ${PRIMARY_DISPATCH_PHONE_DISPLAY}.`} />
+        <title>Heavy Haulers | 24/7 Towing & Recovery in the San Francisco Bay Area</title>
+        <meta name="description" content={`Light, medium and heavy duty towing and recovery across the Bay Area and Stockton, with flatbed transport for EVs and eight dispatch hubs. Call ${PRIMARY_DISPATCH_PHONE_DISPLAY}, 24/7.`} />
         <meta name="keywords" content="towing San Jose, towing services San Francisco Bay Area, emergency towing SF, professional towing company, heavy duty towing, light duty towing, 24/7 towing San Francisco, transparent towing pricing" />
         <link rel="canonical" href="https://heavytowpro.com/" />
         

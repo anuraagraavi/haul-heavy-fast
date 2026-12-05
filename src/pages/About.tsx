@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet";
+import { Helmet } from "react-helmet-async";
 import { Button } from "@/components/ui/button";
 import { Shield, Users, Award, Truck, Clock, Phone } from "lucide-react";
 import { PRIMARY_DISPATCH_TEL_HREF } from "@/data/screenshotDispatchHubs";

@@ -25,6 +25,13 @@ if (window.__PRERENDER_INJECTED?.diagnostics) {
 
 if (typeof window !== "undefined") {
   installTelLinkConversionTracking();
+  // Static shell / prerender tags have no data-rh; each route renders its own via Helmet.
+  // Removing them avoids two descriptions or canonicals once Helmet runs.
+  document
+    .querySelectorAll(
+      'head meta[name="description"]:not([data-rh]), head link[rel="canonical"]:not([data-rh]), head meta[property="og:url"]:not([data-rh]), head meta[property="og:title"]:not([data-rh]), head meta[property="og:description"]:not([data-rh])',
+    )
+    .forEach((el) => el.remove());
 }
 
 createRoot(document.getElementById("root")!).render(

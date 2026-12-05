@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet";
+import { Helmet } from "react-helmet-async";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Link } from "react-router-dom";
 import { ExternalLink } from "lucide-react";
@@ -94,7 +94,7 @@ const Sitemap = () => {
       <Helmet>
         <title>HTML Sitemap | Heavy Haulers San Francisco</title>
         <meta name="description" content="Complete sitemap of Heavy Haulers website. Find all pages including services, locations, resources, and contact information." />
-        <link rel="canonical" href={absoluteUrl("/sitemap")} />
+        <meta name="robots" content="noindex, follow" />
       </Helmet>
 
       <div className="min-h-screen bg-background text-foreground">

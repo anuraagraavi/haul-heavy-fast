@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet";
+import { Helmet } from "react-helmet-async";
 import { PRIMARY_DISPATCH_E164 } from "@/data/screenshotDispatchHubs";
 
 type StructuredDataArticle = {

@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet";
+import { Helmet } from "react-helmet-async";
 import { PRIMARY_DISPATCH_E164, PRIMARY_DISPATCH_PHONE_DISPLAY, PRIMARY_DISPATCH_TEL_HREF } from "@/data/screenshotDispatchHubs";
 import SEOBreadcrumbs from "@/components/SEOBreadcrumbs";
 import { Button } from "@/components/ui/button";
@@ -188,8 +188,8 @@ const Services = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Professional Towing Services San Francisco - Light, Medium & Heavy-Duty | Bay Area</title>
-        <meta name="description" content={`Complete towing services in San Francisco Bay Area: light-duty car towing, medium-duty truck recovery, heavy-duty equipment transport. Professional fleet with 24/7 availability. Call ${PRIMARY_DISPATCH_PHONE_DISPLAY}.`} />
+        <title>Bay Area Towing Services: Light, Medium & Heavy Duty | Heavy Haulers</title>
+        <meta name="description" content={`Compare our light, medium and heavy duty towing for cars, box trucks, RVs, semis and equipment across the San Francisco Bay Area. 24/7 dispatch at ${PRIMARY_DISPATCH_PHONE_DISPLAY}.`} />
         <meta name="keywords" content="towing services San Francisco, light duty towing, medium duty towing, heavy duty towing, car towing Bay Area, commercial towing services, emergency towing SF" />
         <link rel="canonical" href="https://heavytowpro.com/services" />
         

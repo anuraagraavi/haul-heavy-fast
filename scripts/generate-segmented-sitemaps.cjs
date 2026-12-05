@@ -32,7 +32,7 @@ function groupForUrl(url) {
   if (p === "/" || p === "/about" || p === "/contact" || p === "/get-a-quote" || p === "/privacy-policy" || p === "/terms" || p === "/sitemap") {
     return "pages";
   }
-  if (p === "/services" || p.startsWith("/services/") || p === "/towing-services" || p.startsWith("/towing/")) {
+  if (p === "/services" || p.startsWith("/services/") || p === "/towing-services" || p.startsWith("/towing/") || /^\/[a-z-]+-towing$/.test(p) || p === "/winch-out-recovery") {
     return "services";
   }
   if (p === "/locations" || p.startsWith("/locations/") || p.startsWith("/towing-")) {
@@ -42,10 +42,6 @@ function groupForUrl(url) {
     return "blog";
   }
   return "other";
-}
-
-function nowDate() {
-  return new Date().toISOString().slice(0, 10);
 }
 
 function buildUrlset(urls, lastmodByUrl) {
@@ -90,7 +86,7 @@ function run() {
     process.exit(1);
   }
 
-  // Preserve existing lastmod for blog posts where present, otherwise stamp today's date.
+  // Preserve existing lastmod (blog publish or rewrite dates) where present.
   const lastmodByUrl = new Map();
   for (const m of sourceXml.matchAll(/<url>[\s\S]*?<loc>\s*([^<]+)\s*<\/loc>[\s\S]*?<\/url>/gi)) {
     const urlBlock = m[0];
@@ -101,10 +97,8 @@ function run() {
       lastmodByUrl.set(loc, lastmodMatch[1].trim());
     }
   }
-  const today = nowDate();
-  for (const url of urls) {
-    if (!lastmodByUrl.has(url)) lastmodByUrl.set(url, today);
-  }
+  // Only real content dates from the source sitemap are kept. No build date stamping:
+  // a lastmod that changes on every build is not a content modification date.
 
   const groups = new Map();
   for (const url of urls) {
@@ -128,7 +122,7 @@ function run() {
     if (list.length === 0) continue;
     const xml = buildUrlset(list, lastmodByUrl);
     fs.writeFileSync(path.join(PUBLIC_DIR, out.file), xml, "utf8");
-    indexEntries.push({ loc: `${SITE}/${out.file}`, lastmod: today });
+    indexEntries.push({ loc: `${SITE}/${out.file}` });
   }
 
   // If anything didn't fit our taxonomy, keep a catch-all sitemap.
@@ -137,7 +131,7 @@ function run() {
   if (other.length > 0) {
     const xml = buildUrlset(other, lastmodByUrl);
     fs.writeFileSync(otherPath, xml, "utf8");
-    indexEntries.push({ loc: `${SITE}/sitemap-other.xml`, lastmod: today });
+    indexEntries.push({ loc: `${SITE}/sitemap-other.xml` });
   } else if (fs.existsSync(otherPath)) {
     fs.unlinkSync(otherPath);
   }

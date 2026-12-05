@@ -25,7 +25,7 @@ export const southBayCityLocations: LocationData[] = [
   {
     ...baseCity("san-jose", "San Jose"),
     heroKicker: "Capital of Silicon Valley — 101 / 87 / 280 mesh",
-    metaTitle: "Towing San Jose CA | 24/7 101, 87 & EV Flatbed",
+    metaTitle: "San Jose Towing | 24/7 Flatbed & EV Towing on 101 and 87",
     metaDescription:
       "Towing San Jose CA for US-101, I-880, CA-87, and I-280. Live 24/7 dispatch, flatbed-first EV transport, and fleet routing near SJC and downtown towers.",
     h1: "San Jose Towing Across 101, 87, and the Downtown Tower Canyons",

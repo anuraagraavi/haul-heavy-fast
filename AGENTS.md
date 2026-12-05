@@ -9,3 +9,7 @@
 - Visible copy avoids hyphens and dashes and only states facts the business confirmed. Why: client writing standard and EEAT.
 - Commercial service display order is set by `COMMERCIAL_SERVICE_ORDER` in `src/data/commercialServices.ts`; menus and footer follow it; extra page depth lives in `src/data/commercialServiceExtras.ts`. Why: one place to change order and content.
 - Service page and gallery photos show no visible captions; each photo gets an alt text that describes what is actually in it. Why: client found the visible captions inaccurate.
+- Helmet owns per page head tags; main.tsx strips static description/canonical/og tags without data-rh, and prerender drops static duplicates. Why: one description and one canonical per page.
+- Prerendered dist/index.html ("/") carries no canonical or og:url. Why: hosting serves it as the fallback for unknown URLs, which must not claim to be the homepage.
+- Sitemap lastmod only from real content dates (blog publish or rewrite dates); generators never stamp the build date. scripts/sitemap.test.cjs guards routes, host and noindex pages. Why: lastmod must mean a content change.
+- Use react-helmet-async everywhere, never react-helmet. Why: mixing the two duplicates head tags.

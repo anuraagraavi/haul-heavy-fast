@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet";
+import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { Phone, CheckCircle, MapPin, Clock, Building2, Camera } from "lucide-react";
 import StickyMobileCTA from "@/components/landing/StickyMobileCTA";

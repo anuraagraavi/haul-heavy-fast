@@ -8,9 +8,9 @@ const DIST_DIR = path.join(ROOT, "dist");
 const SITE_URL = "https://heavytowpro.com";
 
 // Must stay in sync with index.html shell defaults.
-const SHELL_TITLE = "Heavy Haulers San Francisco - 24/7 Towing & Recovery | Bay Area";
+const SHELL_TITLE = "Heavy Haulers | 24/7 Towing & Recovery in the San Francisco Bay Area";
 const SHELL_DESCRIPTION =
-  "24/7 towing and recovery across the San Francisco Bay Area and Stockton. Eight dispatch hubs, flatbed-first where it matters, and light/medium/heavy-duty capability. Call (650) 881-2400.";
+  "Light, medium and heavy duty towing and recovery across the Bay Area and Stockton, with flatbed transport for EVs and eight dispatch hubs. Call (650) 881-2400, 24/7.";
 
 const DEFAULT_META = {
   title: SHELL_TITLE,
@@ -19,6 +19,7 @@ const DEFAULT_META = {
 
 const HOMEPAGE_ONLY_TITLES = new Set([
   SHELL_TITLE,
+  "Heavy Haulers San Francisco - 24/7 Towing & Recovery | Bay Area",
   "Heavy Haulers - Professional Towing Services | San Francisco Bay Area",
   "Heavy Haulers San Francisco - Professional Towing & Recovery Services | Bay Area 24/7",
 ]);
@@ -102,10 +103,21 @@ function resolveEffectiveMeta(html, route) {
   const ogTitle = extractMetaContent(html, "property", "og:title");
   const ogDescription = extractMetaContent(html, "property", "og:description");
 
-  const title =
-    ogTitle && !HOMEPAGE_ONLY_TITLES.has(ogTitle) && ogTitle !== SHELL_TITLE ? ogTitle : fallback.title;
+  // Prefer what the page itself rendered (its <title> and Helmet description), then og:*, then the slug fallback.
+  const renderedTitle = decodeHtmlEntities(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]?.trim() ?? "");
+  const renderedDescription = extractMetaContent(html, "name", "description");
+  const isShellTitle = (t) => !t || HOMEPAGE_ONLY_TITLES.has(t) || t === SHELL_TITLE;
+  const title = !isShellTitle(renderedTitle)
+    ? renderedTitle
+    : !isShellTitle(ogTitle)
+      ? ogTitle
+      : fallback.title;
   const description =
-    ogDescription && ogDescription !== SHELL_DESCRIPTION ? ogDescription : fallback.description;
+    renderedDescription && renderedDescription !== SHELL_DESCRIPTION
+      ? renderedDescription
+      : ogDescription && ogDescription !== SHELL_DESCRIPTION
+        ? ogDescription
+        : fallback.description;
 
   return { ...fallback, title, description };
 }
@@ -195,7 +207,7 @@ function createRenderer() {
   }
 
   return new PuppeteerRenderer({
-    renderAfterTime: 3000,
+    renderAfterTime: Number.parseInt(process.env.PRERENDER_WAIT_MS || "6000", 10),
     injectProperty,
     inject,
     maxConcurrentRoutes: 4,
@@ -225,11 +237,19 @@ function postProcess(renderedRoute) {
     html = replaceTitle(html, meta.title);
     html = replaceMetaDescription(html, meta.description);
   }
-  html = insertTagIfMissing(
-    html,
-    /<link\s+rel="canonical"[^>]*>/i,
-    `<link rel="canonical" href="${meta.canonical}">`,
-  );
+  if (route === "/") {
+    // dist/index.html is also the hosting fallback for every unknown URL, so it must not
+    // carry a homepage canonical or og:url. The homepage adds its own at runtime via Helmet.
+    html = html
+      .replace(/<link\s+rel="canonical"[^>]*>\s*/gi, "")
+      .replace(/<meta\s+property="og:url"[^>]*>\s*/gi, "");
+  } else {
+    html = insertTagIfMissing(
+      html,
+      /<link\s+rel="canonical"[^>]*>/i,
+      `<link rel="canonical" href="${meta.canonical}">`,
+    );
+  }
   html = insertTagIfMissing(
     html,
     /<meta\s+property="og:title"[^>]*>/i,
@@ -240,16 +260,30 @@ function postProcess(renderedRoute) {
     /<meta\s+property="og:description"[^>]*>/i,
     `<meta property="og:description" content="${meta.description}">`,
   );
-  html = insertTagIfMissing(
-    html,
-    /<meta\s+property="og:url"[^>]*>/i,
-    `<meta property="og:url" content="${meta.canonical}">`,
-  );
+  if (route !== "/") {
+    html = insertTagIfMissing(
+      html,
+      /<meta\s+property="og:url"[^>]*>/i,
+      `<meta property="og:url" content="${meta.canonical}">`,
+    );
+  }
   html = insertTagIfMissing(
     html,
     /<meta\s+property="og:type"[^>]*>/i,
     `<meta property="og:type" content="website">`,
   );
+
+  // Where Helmet rendered its own tag (data-rh), drop the static duplicate so crawlers see one.
+  for (const [sel, rx] of [
+    ['name="description"', /<meta\s+name="description"(?![^>]*data-rh)[^>]*>\s*/gi],
+    ['rel="canonical"', /<link\s+rel="canonical"(?![^>]*data-rh)[^>]*>\s*/gi],
+    ['property="og:url"', /<meta\s+property="og:url"(?![^>]*data-rh)[^>]*>\s*/gi],
+    ['property="og:title"', /<meta\s+property="og:title"(?![^>]*data-rh)[^>]*>\s*/gi],
+    ['property="og:description"', /<meta\s+property="og:description"(?![^>]*data-rh)[^>]*>\s*/gi],
+  ]) {
+    const helmetTag = new RegExp(`<(meta|link)[^>]*${sel}[^>]*data-rh|<(meta|link)[^>]*data-rh[^>]*${sel}`, "i");
+    if (helmetTag.test(html)) html = html.replace(rx, "");
+  }
 
   // Strip external tracking scripts only. Do not use [\s\S]*? across tags — it can match
   // from an inline <script> that contains a gtag URL string literal to the next </script>,
