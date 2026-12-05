@@ -20,6 +20,7 @@ Confirmed by owner in this request:
 - Towing available 24/7.
 - Light, medium and heavy duty towing; heavy equipment transport supported by client photos.
 - Area dispatch numbers currently shown are approved; (650) 881-2400 is central.
+- Guarantees are offered (general; detailed terms not yet documented).
 - "Under 15 minutes" means average dispatch time after quote approval, normal conditions, typical area. Not arrival time, not a guarantee.
 
 Needs evidence or owner approval (hold or remove until supplied):
@@ -28,7 +29,7 @@ Needs evidence or owner approval (hold or remove until supplied):
 - Exact capacity ("75+ tons"), fleet size, rotator specs.
 - Certifications (CTTA, ITRA), insurance credentials.
 - "#1" claims.
-- Fleet contracts, SLAs, guaranteed response times.
+- Specific guarantee terms, fleet contract details, SLAs, priority dispatch and guaranteed response times (guarantees in general are confirmed as offered).
 - "ETA within 60 seconds" on location pages.
 - Physical dispatch hub locations and hub to city mapping.
 
@@ -45,7 +46,7 @@ Phase 2 depends on correct raw metadata (1.2) and the claim register (1.4). Phas
 
 ### 1.1 Search Console baseline and change log
 - Evidence: Oct to Nov 2026 position change; no change log exists.
-- Change: create `.lovable/seo-change-log.md` recording supplied baseline figures and each publish date (Batch 1 publish 5 Dec 2026 09:08 UTC already known).
+- Change: create `.lovable/seo-change-log.md` with the supplied figures labeled as a dated, partial baseline (through 3 Dec 2026). Page, country and device totals are the reference; query export totals are incomplete and are not presented as the full search performance baseline. Record each publish date (Batch 1 published 5 Dec 2026 09:08 UTC).
 - Non goals: no new analysis.
 - Owner input: optional fresh 28 day and 3 month exports by page and query if the owner wants a cleaner baseline; otherwise use supplied figures.
 - Pass: file exists with dated figures. Evidence: source.
@@ -54,27 +55,29 @@ Phase 2 depends on correct raw metadata (1.2) and the claim register (1.4). Phas
 ### 1.2 Raw HTML metadata matches each route
 - Evidence: 55 of 131 routes serve fallback titles or the homepage description in raw HTML; rechecked on `/about` and `/towing-services`.
 - Approach: trace in `scripts/prerender.cjs` why Helmet output is lost for these routes (likely timing before async page content or lazy routes finish, or pages lacking Helmet titles so slug fallback applies). Fix the root cause so prerender waits for each page's Helmet tags, and remove the slug derived fallback for routes that set their own head. Pages with no Helmet at all get listed, not silently titled.
-- Tests: new `scripts/prerender.test.cjs` that builds, then for every sitemap route parses `dist/<route>/index.html` and asserts one title, one description, one canonical, title not slug derived, description not the homepage's unless route is `/`, and equality with values in the rendered DOM for a sample of each page type (home, service, commercial service, city, county, blog, landing).
+- Tests: new `scripts/prerender.test.cjs` that builds, then for every sitemap route compares the raw title, description and canonical in `dist/<route>/index.html` to (a) the intended metadata the route declares in its Helmet or data file and (b) the rendered DOM for that route. A route fails when raw metadata is generic (site fallback), unintended (another page's values, such as the homepage description), missing, duplicated, or inconsistent with the rendered page. A title is not failed just because it resembles the URL slug. Rendered comparison covers every page type (home, service, commercial service, city, county, blog, landing).
 - Pass: zero mismatches across all sitemap routes in build output; post publish curl on one route per page type matches.
 - Risks: longer build; prerender timeouts. Rollback: revert the prerender script commit.
 - Effort: 3 to 6 hours. Evidence: source, then production.
 
 ### 1.3 Brand usage standard
 - Evidence: Heavy Haulers, Heavy Tow Pro, Heavy Haulers San Francisco, Heavy Haulers Transport Co. found.
-- Change: titles, schema `name`, footer and visible copy use Heavy Haulers; add H&H Towing as `alternateName` in Organization schema and one plain mention (for example the about page and footer) only. Remove "Heavy Tow Pro" as a brand in titles (domain stays). Remove "Transport Co." and "Inc" legal wording until the owner supplies the legal name.
-- Non goals: no copy rewrites beyond the name strings.
-- Tests: grep test fails on "Heavy Tow Pro" in titles and on legal suffixes in source; raw HTML spot check.
+- Scope: public facing titles, meta descriptions, Open Graph tags, structured data and visible brand labels (header, footer, brand mentions) only.
+- Change: Heavy Haulers is the primary public brand; H&H Towing is its recognized alternate name (`alternateName` in Organization schema, plus a plain mention where the brand is introduced, such as the about page and footer). Replace "Heavy Tow Pro" and other variants where they appear as the public brand (the domain stays). Public legal suffixes ("Transport Co.", "Inc") are held, not replaced, until the owner supplies the legal name; no legal name is invented.
+- Non goals: technical references, file names, historical data and internal notes are left alone; no copy rewrites beyond brand labels.
+- Tests: check built raw HTML and rendered output (titles, meta, OG, JSON-LD, header and footer text) for non approved public brand labels; no blanket source code grep failure.
 - Owner input: legal name (optional, held).
 - Effort: 2 to 3 hours. Evidence: source, preview, production.
 
 ### 1.4 Claim register and removal or hold
 - Change: build `.lovable/claim-register.md` listing every claim, file, route, status (confirmed, remove, hold). Then:
-  - Remove rating/review schema and visible star counts, "50,000+", "75+ tons", "#1", certifications, SLA and contract wording, "ETA within 60 seconds".
+  - Remove or hold, unless evidence is supplied: rating/review schema, visible star counts, review totals, "50,000+", "75+ tons" and other exact capacity or fleet figures, "#1", certifications, "ETA within 60 seconds".
+  - Guarantees and fleet contracts: the owner confirms guarantees are offered. Keep accurate, general wording (for example that guarantees and fleet accounts are available). Hold specific guarantee terms, SLAs, priority dispatch promises, guaranteed response times and contract details until their exact scope is documented.
   - Rewrite dispatch time to the qualified wording: average dispatch under 15 minutes after quote approval in typical areas, remote areas may take longer.
   - Keep 24/7, services, approved phones.
 - Replacement copy is minimal neutral wording, no new claims.
-- Tests: `scripts/claims.test.cjs` scanning `src` for the banned patterns and for "arrive within 15", "guarantee" near dispatch; raw HTML scan after build.
-- Owner input: evidence for any claim they want kept (ratings with source, capacity, certifications, 60 second ETA).
+- Tests: `scripts/claims.test.cjs` scanning public output for the held patterns, for "arrive within 15" style wording, and for specific SLA or guaranteed response time wording; general guarantee wording is allowed; raw HTML scan after build.
+- Owner input: evidence for any claim to keep (ratings with source, capacity, certifications, 60 second ETA) and the documented scope of guarantees and fleet contract terms.
 - Risks: thinner trust sections and landing page stats bars; ad landing pages change (Google Ads tracking untouched). Rollback: revert commit.
 - Effort: 4 to 8 hours. Evidence: source, preview, production.
 
@@ -85,7 +88,7 @@ Phase 2 depends on correct raw metadata (1.2) and the claim register (1.4). Phas
 
 ### 1.6 Unknown route 404
 - Re test `/sample-page/`, `/category/uncategorized/`, random path. Check Lovable docs for host 404 or SSR support.
-- If unsupported: document options for the owner (stay with client side noindex Not Found page; migrate to the TanStack Start template which serves real 404s; or move hosting). No homepage redirects. Ensure the Not Found view has noindex and no canonical (already true; re verify).
+- Investigate the hosting provider's documented, supported options for a true HTTP 404 (for example a static 404 file, route rules, or an edge or proxy layer in front of the host). List each option as verified (with source) or unverified, with limitations. No framework migration is assumed to fix it. The client side noindex Not Found view is documented as the interim state. No homepage redirects. Ensure the Not Found view has noindex and no canonical (re verify).
 - Owner decision required. Effort: 1 hour for the decision doc; migration is out of scope.
 
 ### 1.7 Protect `/dg-seo-report`
