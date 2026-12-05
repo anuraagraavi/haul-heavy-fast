@@ -12,20 +12,20 @@ const CorporateFleet = () => {
   } = useScrollAnimation();
   const benefits = [{
     icon: Clock,
-    title: "Priority Dispatch",
-    description: "Dedicated service with guaranteed response times to minimize your business downtime."
+    title: "24/7 Dispatch",
+    description: "A live dispatcher answers day or night, so a stalled work vehicle gets moving again."
   }, {
     icon: DollarSign,
-    title: "Volume Pricing",
-    description: "Competitive fleet rates and transparent billing designed for business budgets."
+    title: "Clear Quotes",
+    description: "You approve the price before anything moves, with billing details your office can file."
   }, {
     icon: Shield,
-    title: "Service Level Agreements",
-    description: "Customized SLAs with performance guarantees tailored to your operational needs."
+    title: "Light to Heavy Duty",
+    description: "Vans, box trucks, semis and equipment are all handled through the same dispatch line."
   }, {
     icon: Users,
-    title: "Account Management",
-    description: "Dedicated account manager who understands your fleet and business requirements."
+    title: "Equipment Transport",
+    description: "Planned moves of generators, machinery and other equipment on the right trailer."
   }];
   const industries = ["Construction & Equipment", "Logistics & Transportation", "Municipal & Government", "Emergency Services", "Rental Car Companies", "Auto Dealerships", "Property Management", "Utility Companies"];
   return <section ref={sectionRef} className="py-20 bg-gradient-subtle">
@@ -83,7 +83,7 @@ const CorporateFleet = () => {
                 <div className="w-2 h-2 bg-primary rounded-full mt-2"></div>
                 <div>
                   <h4 className="font-semibold text-foreground">Emergency Response</h4>
-                  <p className="text-muted-foreground">24/7 priority dispatch for fleet emergencies with guaranteed response times.</p>
+                  <p className="text-muted-foreground">24/7 dispatch for fleet emergencies. Average dispatch is under 15 minutes after quote approval in our typical service area.</p>
                 </div>
               </div>
               <div className="flex items-start space-x-3">

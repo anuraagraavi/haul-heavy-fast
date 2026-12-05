@@ -23,7 +23,7 @@ const blogData: BlogPostData = {
   primaryKeyword: 'heavy duty recovery Bay Area',
   secondaryKeywords: ['big rig recovery', 'semi truck towing', 'commercial vehicle recovery', 'rotator crane service'],
   category: 'Heavy Duty',
-  author: 'Heavy Tow Pro Team',
+  author: 'Heavy Haulers Team',
   publishDate: '2025-10-22',
   dateModified: '2025-10-22',
   excerpt: 'When standard towing won\'t cut it, you need heavy duty recovery specialists. Learn about the equipment, expertise, and 24/7 services available for Bay Area commercial vehicles.',
@@ -140,7 +140,7 @@ const HeavyDutyRecoveryBayArea = () => {
       ]} />
 
       <CalloutBox type="tip" title="Fleet Managers">
-        We offer priority response contracts for fleets operating in the Bay Area. One call gets you immediate dispatch with dedicated account management.
+        Fleets operating in the Bay Area can reach our 24/7 heavy duty dispatch with one call. Once you approve the quote, average dispatch is under 15 minutes in our typical service area.
       </CalloutBox>
     </BlogPostTemplate>
   );

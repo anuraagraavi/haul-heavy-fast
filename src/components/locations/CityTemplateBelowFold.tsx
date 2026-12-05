@@ -37,7 +37,7 @@ export default function CityTemplateBelowFold({
       <section className="py-16 bg-background">
         <div className="container mx-auto px-4 max-w-4xl">
           <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4 text-center">
-            Why {data.city} calls feel different with Heavy Tow Pro
+            Why {data.city} calls feel different with Heavy Haulers
           </h2>
           <p className="text-muted-foreground leading-relaxed text-center md:text-lg">{data.localIntro}</p>
         </div>
@@ -51,7 +51,7 @@ export default function CityTemplateBelowFold({
               confidenceHeadingClass,
             )}
           >
-            Why {data.city} drivers choose Heavy Tow Pro
+            Why {data.city} drivers choose Heavy Haulers
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {data.confidencePoints.map((point) => (

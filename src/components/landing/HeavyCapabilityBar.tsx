@@ -1,9 +1,7 @@
 const HEAVY_STATS = [
-  { value: "75+ Tons", label: "Max Recovery Capacity" },
-  { value: "50,000+", label: "Total Tows Completed" },
   { value: "6 Hubs", label: "Bay Area Dispatch Points" },
   { value: "24/7", label: "Commercial Dispatch" },
-  { value: "SLA", label: "Fleet Contracts Available" },
+  { value: "Under 15 Min", label: "Avg Dispatch After Quote Approval" },
   { value: "Rotator", label: "Recovery Fleet On Call" },
 ];
 
@@ -12,9 +10,9 @@ const HeavyCapabilityBar = () => {
     <section className="py-6 md:py-8 bg-card border-y border-border">
       <div className="container mx-auto px-4">
         <p className="text-center text-foreground/80 text-xs uppercase tracking-widest mb-4">
-          Heavy Duty — By the Numbers
+          Heavy Duty at a Glance
         </p>
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-0">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-0">
           {HEAVY_STATS.map((stat, index) => (
             <div
               key={index}

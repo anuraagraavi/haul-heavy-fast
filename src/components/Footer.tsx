@@ -57,7 +57,6 @@ const Footer = () => {
               <li><a href="/services/heavy-duty" className="hover:text-primary transition-colors">Heavy-Duty Hauling</a></li>
               <li><a href="/services/light-duty#flatbed" className="hover:text-primary transition-colors">Flatbed Service</a></li>
               <li><a href="/services/light-duty#motorcycle" className="hover:text-primary transition-colors">Motorcycle Towing</a></li>
-              <li><a href="/services/heavy-duty#fleet" className="hover:text-primary transition-colors">Fleet Contracts</a></li>
               <li><Link to="/semi-truck-towing" className="hover:text-primary transition-colors">Semi Truck Towing</Link></li>
               <li><Link to="/winch-out-recovery" className="hover:text-primary transition-colors">Winch Out and Recovery</Link></li>
               <li><Link to="/box-truck-towing" className="hover:text-primary transition-colors">Box Truck Towing</Link></li>

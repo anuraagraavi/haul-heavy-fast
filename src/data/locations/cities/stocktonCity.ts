@@ -29,7 +29,7 @@ export const stocktonLocation: LocationData = {
   neighborhoodIntro:
     "Stockton anchors I-5 and CA-99 freight with local port logistics and wide arterials. We plan for Hammer Lane speed, March Lane retail congestion, and delta breeze securement.",
   localIntro:
-    "A blown tire on I-5 near Eight Mile or a fleet reefer at the Port needs GVWR honesty and wind awareness on open stretches. Heavy Tow Pro is routed as San Joaquin County service — not Contra Costa — with flatbed-first defaults for EV commuters and medium-duty depth for ag and logistics trucks.",
+    "A blown tire on I-5 near Eight Mile or a fleet reefer at the Port needs GVWR honesty and wind awareness on open stretches. Heavy Haulers is routed as San Joaquin County service — not Contra Costa — with flatbed-first defaults for EV commuters and medium-duty depth for ag and logistics trucks.",
   primaryKeyword: "stockton towing",
   secondaryKeywords: ["tow truck stockton ca", "i-5 stockton towing", "ca-99 tow stockton", "flatbed stockton"],
   longTailKeywords: ["port of stockton tow truck", "hammer lane towing", "lincoln village tow", "ev towing stockton"],
@@ -93,7 +93,7 @@ export const stocktonLocation: LocationData = {
     { icon: "ShieldCheck", title: "Trust", body: "DOT-compliant operators." },
   ],
   stats: [
-    { value: "~20 min", label: "Typical Stockton ETA" },
+    { value: "Under 15 min", label: "Avg dispatch after quote approval" },
     { value: "I-5/99", label: "Freight fluency" },
     { value: "24/7", label: "Live dispatch" },
     { value: "Port-aware", label: "Logistics routing" },

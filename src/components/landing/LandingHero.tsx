@@ -55,7 +55,7 @@ const LandingHero = () => {
            
            {/* Main Headline: gradient on "Call Now" */}
            <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-3 leading-tight">
-             <span className="text-white">Bay Area Towing in 15 Minutes. </span>
+             <span className="text-white">Bay Area Towing, 24/7. </span>
              <span className="bg-gradient-primary bg-clip-text text-transparent">Call Now.</span>
            </h1>
 
@@ -123,11 +123,9 @@ const LandingHero = () => {
            
            {/* Trust Chips */}
            <div className="flex flex-wrap justify-center gap-4">
-             <span className="px-4 py-2.5 rounded-full bg-white/10 text-white text-sm font-medium">4.9 Google Rating</span>
-             <span className="px-4 py-2.5 rounded-full bg-white/10 text-white text-sm font-medium">50,000+ Tows</span>
-             <span className="px-4 py-2.5 rounded-full bg-white/10 text-white text-sm font-medium">15-Min Avg</span>
+             <span className="px-4 py-2.5 rounded-full bg-white/10 text-white text-sm font-medium">Under 15 Min Avg Dispatch</span>
              <span className="px-4 py-2.5 rounded-full bg-white/10 text-white text-sm font-medium">24/7 Live Dispatch</span>
-             <span className="px-4 py-2.5 rounded-full bg-white/10 text-white text-sm font-medium">Licensed & Insured</span>
+             <span className="px-4 py-2.5 rounded-full bg-white/10 text-white text-sm font-medium">Flatbed and EV Towing</span>
            </div>
          </div>
        </div>

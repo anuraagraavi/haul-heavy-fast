@@ -23,7 +23,7 @@ const blogData: BlogPostData = {
   primaryKeyword: 'freeway towing Bay Area',
   secondaryKeywords: ['highway towing', 'I-80 towing', 'I-880 towing', 'freeway breakdown service'],
   category: 'Emergency',
-  author: 'Heavy Tow Pro Team',
+  author: 'Heavy Haulers Team',
   publishDate: '2025-10-25',
   dateModified: '2025-10-25',
   excerpt: 'Breaking down on a Bay Area freeway is stressful and dangerous. Learn how to stay safe, what to expect from freeway towing services, and how we respond to highway emergencies.',

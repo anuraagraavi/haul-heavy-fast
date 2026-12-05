@@ -70,7 +70,7 @@ export default function CustomerServicePopup({ onClose }: CustomerServicePopupPr
               size="lg"
               className="w-full bg-gradient-primary hover:opacity-90 text-primary-foreground shadow-orange hover:shadow-elevated transition-all duration-300"
             >
-              <Link to="/get-quote" onClick={handleClose}>
+              <Link to="/get-a-quote" onClick={handleClose}>
                 <FileText className="mr-2 h-4 w-4" />
                 Get a Free Quote
               </Link>

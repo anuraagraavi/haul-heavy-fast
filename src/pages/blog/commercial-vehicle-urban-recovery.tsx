@@ -73,8 +73,8 @@ const blogData: BlogPostData = {
       answer: "Yes, we specialize in urban recoveries including loading zones, commercial districts, bridge approaches, and other challenging urban locations."
     },
     {
-      question: "Do you offer fleet contracts for commercial vehicle recovery?",
-      answer: "Yes, we offer corporate fleet contracts with priority dispatch, pre-negotiated pricing, and streamlined processes for business vehicle recovery."
+      question: "Do you work with businesses that run several commercial vehicles?",
+      answer: "We recover business vehicles through the same 24/7 dispatch line. Call us to talk through your vehicles and how often you need service."
     },
     {
       question: "What types of commercial vehicles can you recover?",

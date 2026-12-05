@@ -33,7 +33,7 @@ export const southBayCityLocations: LocationData[] = [
     neighborhoodIntro:
       "San Jose is the South Bay’s volume king — stacked freeways, airport traffic, and tech-campus density. We plan for 87 merges, 101 express lane pressure, and garage clearances downtown.",
     localIntro:
-      "A rideshare dead-on at SJC curbside or a Model 3 with a bricked 12V in Willow Glen needs operators who speak San Jose’s map. Heavy Tow Pro triages with terminal door, garage height, and tow mode state — then sends a crew sized for the job, not guesswork.",
+      "A rideshare dead-on at SJC curbside or a Model 3 with a bricked 12V in Willow Glen needs operators who speak San Jose’s map. Heavy Haulers triages with terminal door, garage height, and tow mode state — then sends a crew sized for the job, not guesswork.",
     primaryKeyword: "san jose towing",
     secondaryKeywords: ["tow truck san jose", "us-101 san jose", "ca-87 towing", "flatbed san jose"],
     longTailKeywords: ["sjc airport tow truck", "santana row towing", "downtown san jose garage tow", "ev towing san jose"],
@@ -92,7 +92,7 @@ export const southBayCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Fleet trust", body: "Documentation-friendly for corporate pools." },
     ],
     stats: [
-      { value: "~16 min", label: "Typical San Jose ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "SJC-smart", label: "Airport fluency" },
       { value: "24/7", label: "Live dispatch" },
       { value: "EV-first", label: "Flatbed standard" },
@@ -116,7 +116,7 @@ export const southBayCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Sunnyvale blends suburban arterials with intense 101 commuting. We plan for Lawrence expressway merges, Moffett-adjacent industrial pockets, and EV-heavy office parks.",
     localIntro:
-      "Dead battery at a Lawrence office park or a flatbed request from a downtown apartment needs operators who respect Sunnyvale’s bike-forward streets. Heavy Tow Pro keeps radios calm and flatbed ramps slow near crosswalks.",
+      "Dead battery at a Lawrence office park or a flatbed request from a downtown apartment needs operators who respect Sunnyvale’s bike-forward streets. Heavy Haulers keeps radios calm and flatbed ramps slow near crosswalks.",
     primaryKeyword: "sunnyvale towing",
     secondaryKeywords: ["tow truck sunnyvale", "lawrence expy towing", "us-101 sunnyvale", "flatbed sunnyvale"],
     longTailKeywords: ["moffett field area tow", "murphy ave towing", "ev towing sunnyvale", "downtown sunnyvale tow truck"],
@@ -167,7 +167,7 @@ export const southBayCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Trust", body: "Photo-ready securement." },
     ],
     stats: [
-      { value: "~14 min", label: "Typical Sunnyvale ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "101/Lawrence", label: "Merge fluency" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Flatbed", label: "EV standard" },
@@ -191,7 +191,7 @@ export const southBayCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Mountain View mixes tech-campus arterials with walkable downtown. We plan for Shoreline events, EV-heavy office loops, and 101 shoulder pressure near Moffett.",
     localIntro:
-      "A dead Rivian near Googleplex loop roads or a flat tire at Shoreline Amphitheatre needs crews who understand event detours and bike-lane-first downtown. Heavy Tow Pro dispatches with flatbed-first discipline and honest ETAs when 101 locks.",
+      "A dead Rivian near Googleplex loop roads or a flat tire at Shoreline Amphitheatre needs crews who understand event detours and bike-lane-first downtown. Heavy Haulers dispatches with flatbed-first discipline and honest ETAs when 101 locks.",
     primaryKeyword: "mountain view towing",
     secondaryKeywords: ["tow truck mountain view", "shoreline blvd towing", "us-101 mountain view", "flatbed mountain view"],
     longTailKeywords: ["google campus area tow", "castro st towing", "ev towing mountain view", "shoreline amphitheatre tow truck"],
@@ -246,7 +246,7 @@ export const southBayCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Trust", body: "Soft straps and photo-ready securement." },
     ],
     stats: [
-      { value: "~13 min", label: "Typical Mountain View ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "Shoreline", label: "Event-aware" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Flatbed", label: "EV standard" },
@@ -270,7 +270,7 @@ export const southBayCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Santa Clara sits at 101 / 880 / Central Expy pressure. We plan for Levi's event detours, Great America traffic, and tech-campus EV density.",
     localIntro:
-      "Post-game gridlock or a dead fleet van near Patrick Henry needs operators who know Santa Clara’s one-way changes during events. Heavy Tow Pro coordinates ETAs with stadium nights in mind and keeps flatbed-first discipline for EV-heavy commuter pockets.",
+      "Post-game gridlock or a dead fleet van near Patrick Henry needs operators who know Santa Clara’s one-way changes during events. Heavy Haulers coordinates ETAs with stadium nights in mind and keeps flatbed-first discipline for EV-heavy commuter pockets.",
     primaryKeyword: "santa clara towing",
     secondaryKeywords: ["tow truck santa clara", "levis stadium tow", "central expy towing", "flatbed santa clara"],
     longTailKeywords: ["great america pkwy towing", "ev towing santa clara", "880 santa clara tow truck", "agnew tow"],
@@ -321,7 +321,7 @@ export const southBayCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Fleet docs", body: "Photo-ready for motor pool reimbursement." },
     ],
     stats: [
-      { value: "~15 min", label: "Typical Santa Clara ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "Levi's-aware", label: "Event routing" },
       { value: "24/7", label: "Live dispatch" },
       { value: "880/101", label: "Interchange fluency" },
@@ -345,7 +345,7 @@ export const southBayCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Cupertino blends high-performing schools, steep foothill pockets, and intense 280 commuting. We plan for Stevens Creek retail congestion and tight Monta Vista streets.",
     localIntro:
-      "A bricked 12V outside Main Street Cupertino or a flatbed request from a Monta Vista driveway needs operators who won’t scrape air dams on grade. Heavy Tow Pro asks for driveway pitch photos when helpful and defaults to flatbed-first for AWD family SUVs common here.",
+      "A bricked 12V outside Main Street Cupertino or a flatbed request from a Monta Vista driveway needs operators who won’t scrape air dams on grade. Heavy Haulers asks for driveway pitch photos when helpful and defaults to flatbed-first for AWD family SUVs common here.",
     primaryKeyword: "cupertino towing",
     secondaryKeywords: ["tow truck cupertino", "i-280 cupertino", "stevens creek towing", "flatbed cupertino"],
     longTailKeywords: ["apple campus area tow", "de anza college tow truck", "monta vista hills towing", "ev towing cupertino"],
@@ -396,7 +396,7 @@ export const southBayCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Trust", body: "Soft straps and calm communication." },
     ],
     stats: [
-      { value: "~14 min", label: "Typical Cupertino ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "280", label: "Foothill fluency" },
       { value: "24/7", label: "Live dispatch" },
       { value: "EV-first", label: "Flatbed standard" },
@@ -420,7 +420,7 @@ export const southBayCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Milpitas is a freeway pressure cooker with dense retail and logistics. We plan for 880 / 680 stacking, Great Mall weekend traffic, and industrial aprons along McCarthy.",
     localIntro:
-      "A seized caliper near the 680 / 880 interchange or a fleet van at a McCarthy loading dock needs GVWR honesty up front. Heavy Tow Pro routes medium-duty when needed and keeps flatbed-first defaults for EV shoppers leaving Great Mall.",
+      "A seized caliper near the 680 / 880 interchange or a fleet van at a McCarthy loading dock needs GVWR honesty up front. Heavy Haulers routes medium-duty when needed and keeps flatbed-first defaults for EV shoppers leaving Great Mall.",
     primaryKeyword: "milpitas towing",
     secondaryKeywords: ["tow truck milpitas", "i-880 milpitas", "great mall towing", "flatbed milpitas"],
     longTailKeywords: ["680 880 merge tow truck", "mccarthy ranch towing", "warm springs bart tow milpitas", "ev towing milpitas"],
@@ -471,7 +471,7 @@ export const southBayCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Trust", body: "DOT-compliant securement." },
     ],
     stats: [
-      { value: "~15 min", label: "Typical Milpitas ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "880/680", label: "Merge experts" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Fleet", label: "Medium-duty ready" },

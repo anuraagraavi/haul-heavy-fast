@@ -38,7 +38,7 @@ const WhyChooseUs = () => {
     {
       icon: Award,
       title: "Business Ready",
-      description: "Corporate contracts, fleet partnerships, and interstate hauling capabilities.",
+      description: "Commercial and fleet vehicle towing, equipment transport and interstate hauling.",
       gradient: "from-warning to-secondary"
     }
   ];

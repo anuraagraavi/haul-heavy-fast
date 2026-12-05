@@ -45,7 +45,7 @@ const ThankYou = () => {
       const locationName = locationSlug.replace(/\b\w/g, (s) => s.toUpperCase());
       return {
         title: `${locationName} Request Received`,
-        message: `Thank you for contacting Heavy Tow Pro for ${locationName}. Your request is in our queue and a dispatcher will follow up with service details shortly.`,
+        message: `Thank you for contacting Heavy Haulers for ${locationName}. Your request is in our queue and a dispatcher will follow up with service details shortly.`,
         nextSteps: [
           `Dispatch is reviewing your ${locationName} request details`,
           "You will receive call-back routing and quote details",

@@ -11,7 +11,7 @@ const LocationStatsBand = ({ stats, locationLabel, className }: LocationStatsBan
   return (
     <section className={`py-10 bg-gradient-subtle border-y border-border ${className ?? ""}`.trim()} aria-label={`Service stats for ${locationLabel}`}>
       <div className="container mx-auto px-4">
-        <p className="text-center text-xs uppercase tracking-widest text-muted-foreground mb-6">Why drivers call Heavy Tow Pro in {locationLabel}</p>
+        <p className="text-center text-xs uppercase tracking-widest text-muted-foreground mb-6">Why drivers call Heavy Haulers in {locationLabel}</p>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
           {stats.map((stat) => (
             <div

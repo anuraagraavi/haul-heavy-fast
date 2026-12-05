@@ -33,7 +33,7 @@ export const contraCostaCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Concord is a 680 spine city with CA-4 freight pressure and dense retail. We plan for Sunvalley weekend traffic, industrial aprons near the refinery row approaches, and BART-adjacent pickups.",
     localIntro:
-      "A seized caliper on 680 near Willow Pass or a fleet van at a logistics gate needs GVWR honesty before we roll. Heavy Tow Pro pairs Contra Costa dispatch with flatbed-first defaults for EV-heavy daily drivers and medium-duty depth for work trucks heading toward Antioch on CA-4.",
+      "A seized caliper on 680 near Willow Pass or a fleet van at a logistics gate needs GVWR honesty before we roll. Heavy Haulers pairs Contra Costa dispatch with flatbed-first defaults for EV-heavy daily drivers and medium-duty depth for work trucks heading toward Antioch on CA-4.",
     primaryKeyword: "concord towing",
     secondaryKeywords: ["tow truck concord ca", "i-680 concord towing", "ca-4 tow concord", "flatbed concord"],
     longTailKeywords: ["sunvalley mall tow truck", "willow pass towing", "ev towing concord", "todos santos tow"],
@@ -88,7 +88,7 @@ export const contraCostaCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Trust", body: "DOT-compliant securement." },
     ],
     stats: [
-      { value: "~17 min", label: "Typical Concord ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "680/4", label: "Corridor fluency" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Fleet", label: "Medium-duty ready" },
@@ -112,7 +112,7 @@ export const contraCostaCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Walnut Creek is a Contra Costa dispatch anchor — 680 / 24 pressure, upscale retail, and Diablo-bound recreation traffic. We plan for Broadway Plaza congestion and Ygnacio Valley arterials.",
     localIntro:
-      "A flat tire at Broadway Plaza or a bricked 12V near BART needs operators who respect Walnut Creek’s pedestrian-first downtown. Heavy Tow Pro sets ETAs with Caldecott tunnel ripple in mind and keeps flatbed-first discipline for EV-heavy Lamorinda commuters passing through.",
+      "A flat tire at Broadway Plaza or a bricked 12V near BART needs operators who respect Walnut Creek’s pedestrian-first downtown. Heavy Haulers sets ETAs with Caldecott tunnel ripple in mind and keeps flatbed-first discipline for EV-heavy Lamorinda commuters passing through.",
     primaryKeyword: "walnut creek towing",
     secondaryKeywords: ["tow truck walnut creek", "i-680 walnut creek", "broadway plaza tow", "flatbed walnut creek"],
     longTailKeywords: ["walnut creek bart tow truck", "ygnacio valley towing", "ev towing walnut creek", "680 walnut creek tow"],
@@ -167,7 +167,7 @@ export const contraCostaCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Trust", body: "Soft straps and photo-ready securement." },
     ],
     stats: [
-      { value: "~16 min", label: "Typical Walnut Creek ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "24/680", label: "Gateway fluency" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Flatbed", label: "EV standard" },
@@ -191,7 +191,7 @@ export const contraCostaCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Richmond bridges heavy freight, bridge approaches, and dense neighborhoods. We plan for 80 shoulder heat, San Rafael Bridge detours, and industrial aprons along the refinery corridor.",
     localIntro:
-      "A blown tire on 80 near Carlson or a fleet van at a Richmond Parkway yard needs operators who respect PPE rules and high-wind bridge approaches. Heavy Tow Pro triages with GVWR, hazmat awareness questions when relevant, and flatbed-first defaults for commuter EVs heading to Marin.",
+      "A blown tire on 80 near Carlson or a fleet van at a Richmond Parkway yard needs operators who respect PPE rules and high-wind bridge approaches. Heavy Haulers triages with GVWR, hazmat awareness questions when relevant, and flatbed-first defaults for commuter EVs heading to Marin.",
     primaryKeyword: "richmond towing",
     secondaryKeywords: ["tow truck richmond ca", "i-80 richmond towing", "richmond parkway tow", "flatbed richmond"],
     longTailKeywords: ["san rafael bridge tow truck", "point richmond towing", "industrial richmond tow", "ev towing richmond"],
@@ -242,7 +242,7 @@ export const contraCostaCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Trust", body: "DOT-compliant operators." },
     ],
     stats: [
-      { value: "~18 min", label: "Typical Richmond ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "80", label: "Truck-lane fluency" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Wind-smart", label: "Bridge aware" },
@@ -266,7 +266,7 @@ export const contraCostaCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Antioch spans long arterials, newer master plans, and CA-4 freight pressure. We plan for Somersville congestion, BART-adjacent pickups, and Sand Creek logistics aprons.",
     localIntro:
-      "A cooling system failure on CA-4 near Hillcrest or a fleet van at a Sand Creek loading zone needs GVWR honesty and wind awareness near open delta fetch. Heavy Tow Pro routes medium-duty when needed and keeps flatbed-first defaults for EV families commuting toward BART or 680.",
+      "A cooling system failure on CA-4 near Hillcrest or a fleet van at a Sand Creek loading zone needs GVWR honesty and wind awareness near open delta fetch. Heavy Haulers routes medium-duty when needed and keeps flatbed-first defaults for EV families commuting toward BART or 680.",
     primaryKeyword: "antioch towing",
     secondaryKeywords: ["tow truck antioch ca", "ca-4 antioch towing", "somersville tow", "flatbed antioch"],
     longTailKeywords: ["sand creek antioch towing", "bart antioch tow truck", "delta wind tow", "ev towing antioch"],
@@ -317,7 +317,7 @@ export const contraCostaCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Trust", body: "DOT-compliant securement." },
     ],
     stats: [
-      { value: "~19 min", label: "Typical Antioch ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "CA-4", label: "Freight-lane fluency" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Wind-smart", label: "Delta aware" },

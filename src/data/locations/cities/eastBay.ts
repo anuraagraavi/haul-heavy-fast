@@ -33,7 +33,7 @@ export const eastBayCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Oakland mixes port logistics, freeway-intense commuting, and hillside neighborhoods. We plan for shoulder-less 880 segments, warehouse aprons, and Jack London nightlife traffic.",
     localIntro:
-      "A blown coolant hose near the Coliseum or a box truck wedged at a Port of Oakland gate needs more than a random wrecker. Heavy Tow Pro dispatches with axle class, dock codes, and whether you are on an incline — so the first rig can execute without a second call. Flatbed-first stays the rule for EVs and AWD commuters crossing the Bay Bridge daily.",
+      "A blown coolant hose near the Coliseum or a box truck wedged at a Port of Oakland gate needs more than a random wrecker. Heavy Haulers dispatches with axle class, dock codes, and whether you are on an incline — so the first rig can execute without a second call. Flatbed-first stays the rule for EVs and AWD commuters crossing the Bay Bridge daily.",
     primaryKeyword: "oakland towing",
     secondaryKeywords: ["tow truck oakland", "i-880 towing oakland", "port of oakland tow", "flatbed oakland"],
     longTailKeywords: ["west oakland towing", "lake merritt tow truck", "jack london square towing", "ev flatbed oakland"],
@@ -91,7 +91,7 @@ export const eastBayCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Safety culture", body: "OSHA-minded operators and reflective staging discipline." },
     ],
     stats: [
-      { value: "~17 min", label: "Typical Oakland ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "Port-ready", label: "Industrial fluency" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Heavy-capable", label: "When loads demand it" },
@@ -115,7 +115,7 @@ export const eastBayCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Hayward is where East Bay commuters stack toward the bridge or dive south on 880. We plan for shoulder-less segments, big-box parking lots, and tight industrial entries.",
     localIntro:
-      "Cooling system failures on the climb toward the bridge and fender-benders near Winton are daily realities. Heavy Tow Pro asks about steam, smoke, and wheel lock so we do not send a crew under-gunned for a loaded truck or a locked AWD SUV.",
+      "Cooling system failures on the climb toward the bridge and fender-benders near Winton are daily realities. Heavy Haulers asks about steam, smoke, and wheel lock so we do not send a crew under-gunned for a loaded truck or a locked AWD SUV.",
     primaryKeyword: "hayward towing",
     secondaryKeywords: ["tow truck hayward", "i-880 hayward", "ca-92 tow hayward", "flatbed hayward"],
     longTailKeywords: ["san mateo bridge tow truck hayward", "mission blvd towing", "south hayward tow", "industrial hayward towing"],
@@ -170,7 +170,7 @@ export const eastBayCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Accountability", body: "Photo-ready securement for insurance." },
     ],
     stats: [
-      { value: "~16 min", label: "Typical Hayward ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "92/880", label: "Bridge & freeway fluency" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Flatbed", label: "EV standard" },
@@ -194,7 +194,7 @@ export const eastBayCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Fremont spans auto retail mega-lots, BART-adjacent apartments, and hillside pockets toward Sunol. We plan for wide arterials and sudden merge pressure near the 880 / 680 interchange.",
     localIntro:
-      "A bricked motor at Pacific Commons or a delivery van blocking Warm Springs loading needs operators who speak Fremont’s geography. Heavy Tow Pro pairs flatbed-first defaults for EV-heavy traffic with medium-duty depth for industrial fleets along Stevenson and Cushing.",
+      "A bricked motor at Pacific Commons or a delivery van blocking Warm Springs loading needs operators who speak Fremont’s geography. Heavy Haulers pairs flatbed-first defaults for EV-heavy traffic with medium-duty depth for industrial fleets along Stevenson and Cushing.",
     primaryKeyword: "fremont towing",
     secondaryKeywords: ["tow truck fremont", "fremont auto mall tow", "i-880 fremont", "flatbed fremont"],
     longTailKeywords: ["tesla towing fremont", "warm springs bart tow", "pacific commons towing", "mission san jose tow truck"],
@@ -249,7 +249,7 @@ export const eastBayCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Fleet confidence", body: "Documentation-friendly for corporate motor pools." },
     ],
     stats: [
-      { value: "~15 min", label: "Typical Fremont ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "EV-heavy", label: "Flatbed-first zone" },
       { value: "24/7", label: "Live dispatch" },
       { value: "880/680", label: "Interchange aware" },
@@ -273,7 +273,7 @@ export const eastBayCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Berkeley blends student-heavy corridors with steep hillside streets. We plan for Telegraph foot traffic, Glen Canyon grades, and I-80 merge chaos near the Bay Bridge approaches.",
     localIntro:
-      "A dead hybrid on Shattuck or a locked AWD on Grizzly Peak needs operators who will not treat your neighborhood like a racetrack. Heavy Tow Pro emphasizes quiet staging, bike-lane respect, and flatbed-first discipline for the EV-heavy Cal community.",
+      "A dead hybrid on Shattuck or a locked AWD on Grizzly Peak needs operators who will not treat your neighborhood like a racetrack. Heavy Haulers emphasizes quiet staging, bike-lane respect, and flatbed-first discipline for the EV-heavy Cal community.",
     primaryKeyword: "berkeley towing",
     secondaryKeywords: ["tow truck berkeley", "uc berkeley tow", "i-80 berkeley", "flatbed berkeley"],
     longTailKeywords: ["telegraph ave towing", "north berkeley tow truck", "claremont hills towing", "ev towing berkeley"],
@@ -321,10 +321,10 @@ export const eastBayCityLocations: LocationData[] = [
       { icon: "MapPin", title: "Staging ethics", body: "We avoid blocking bus stops and bike corrals — dispatch guides you to the pocket." },
       { icon: "Route", title: "80 vs surface", body: "Sometimes surface streets beat the freeway — we choose legally and quickly." },
       { icon: "Car", title: "Hybrid quirks", body: "We ask about 12V vs traction battery symptoms for Toyota hybrids." },
-      { icon: "ShieldCheck", title: "Trust", body: "CTTA-minded operators and calm radio tone." },
+      { icon: "ShieldCheck", title: "Trust", body: "Live dispatchers and clear updates on every call." },
     ],
     stats: [
-      { value: "~16 min", label: "Typical Berkeley ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "Campus-smart", label: "Bike-lane aware" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Flatbed", label: "EV standard" },
@@ -348,7 +348,7 @@ export const eastBayCityLocations: LocationData[] = [
     neighborhoodIntro:
       "San Leandro connects Oakland airport logistics with East Bay commuters. We plan for 880 shoulder pressure, marina salt air breakdowns, and industrial GVWR realities.",
     localIntro:
-      "Sprinter vans at Davis St yards and dead alternators at Bayfair need different trucks. Heavy Tow Pro triages with weight class, dock codes, and whether you need flatbed-first for AWD — so the first arrival can finish.",
+      "Sprinter vans at Davis St yards and dead alternators at Bayfair need different trucks. Heavy Haulers triages with weight class, dock codes, and whether you need flatbed-first for AWD — so the first arrival can finish.",
     primaryKeyword: "san leandro towing",
     secondaryKeywords: ["tow truck san leandro", "i-880 san leandro", "davis st towing", "flatbed san leandro"],
     longTailKeywords: ["bayfair towing", "marina san leandro tow truck", "industrial san leandro towing", "ev towing san leandro"],
@@ -399,7 +399,7 @@ export const eastBayCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Accountability", body: "Photo-ready securement." },
     ],
     stats: [
-      { value: "~15 min", label: "Typical San Leandro ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "880", label: "Corridor fluency" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Fleet", label: "Medium-duty ready" },
@@ -423,7 +423,7 @@ export const eastBayCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Pleasanton is a Tri-Valley hub for retail, offices, and 680 commuters. We plan for Stoneridge lot congestion, Hacienda loop roads, and weekend winery traffic toward Livermore.",
     localIntro:
-      "Dead battery at Stoneridge or a fleet van at Hacienda needs operators who understand 680 surge patterns. Heavy Tow Pro sets honest ETAs when Dublin Grade backs up and keeps flatbed-first discipline for EV-heavy office parks.",
+      "Dead battery at Stoneridge or a fleet van at Hacienda needs operators who understand 680 surge patterns. Heavy Haulers sets honest ETAs when Dublin Grade backs up and keeps flatbed-first discipline for EV-heavy office parks.",
     primaryKeyword: "pleasanton towing",
     secondaryKeywords: ["tow truck pleasanton", "i-680 pleasanton", "stoneridge towing", "flatbed pleasanton"],
     longTailKeywords: ["hacienda business park tow", "dublin grade towing", "main street pleasanton tow", "ev towing pleasanton"],
@@ -474,7 +474,7 @@ export const eastBayCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Trust", body: "Fleet documentation friendly." },
     ],
     stats: [
-      { value: "~18 min", label: "Typical Pleasanton ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "680", label: "Commuter spine fluency" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Flatbed", label: "EV standard" },
@@ -498,7 +498,7 @@ export const eastBayCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Livermore bridges Altamont commuters with vineyard tourism. We plan for Vasco Rd truck traffic, 580 crosswinds, and tight winery parking.",
     localIntro:
-      "A high-profile RV sway event on 580 or a dead battery at a winery lot needs crews who understand Livermore’s mix of industrial speed and leisure traffic. Heavy Tow Pro adds wind checks and flatbed strap patterns suited to gusty conditions.",
+      "A high-profile RV sway event on 580 or a dead battery at a winery lot needs crews who understand Livermore’s mix of industrial speed and leisure traffic. Heavy Haulers adds wind checks and flatbed strap patterns suited to gusty conditions.",
     primaryKeyword: "livermore towing",
     secondaryKeywords: ["tow truck livermore", "i-580 livermore", "altamont pass tow", "vasco rd towing"],
     longTailKeywords: ["wine country towing livermore", "south livermore industrial tow", "ev towing livermore", "weekend 580 tow truck"],
@@ -549,7 +549,7 @@ export const eastBayCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Trust", body: "DOT-compliant operators." },
     ],
     stats: [
-      { value: "~19 min", label: "Typical Livermore ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "Wind-smart", label: "Altamont aware" },
       { value: "24/7", label: "Live dispatch" },
       { value: "580", label: "Truck-lane fluency" },

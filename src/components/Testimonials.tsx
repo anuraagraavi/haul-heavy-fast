@@ -102,18 +102,10 @@ const Testimonials = () => {
         </div>
 
         {/* Trust Stats */}
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+        <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-8 text-center max-w-2xl mx-auto">
           <div>
-            <h3 className="text-3xl font-bold text-primary mb-2">4.9/5</h3>
-            <p className="text-muted-foreground">Average Rating</p>
-          </div>
-          <div>
-            <h3 className="text-3xl font-bold text-secondary mb-2">50,000+</h3>
-            <p className="text-muted-foreground">Vehicles Towed</p>
-          </div>
-          <div>
-            <h3 className="text-3xl font-bold text-warning mb-2">15 min</h3>
-            <p className="text-muted-foreground">Avg Response Time</p>
+            <h3 className="text-3xl font-bold text-warning mb-2">Under 15 min</h3>
+            <p className="text-muted-foreground">Avg dispatch after quote approval</p>
           </div>
           <div>
             <h3 className="text-3xl font-bold text-success mb-2">24/7</h3>

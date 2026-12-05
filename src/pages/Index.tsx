@@ -49,7 +49,7 @@ const Index = () => {
     },
     openingHours: "Mo-Su 00:00-23:59",
     priceRange: "$$",
-    paymentAccepted: ["Cash", "Credit Card", "Insurance", "Fleet Contract"],
+    paymentAccepted: ["Cash", "Credit Card", "Insurance"],
     areaServed: [
       { "@type": "AdministrativeArea", name: "San Francisco County", addressRegion: "CA" },
       { "@type": "AdministrativeArea", name: "San Mateo County", addressRegion: "CA" },
@@ -93,11 +93,6 @@ const Index = () => {
         },
       ],
     },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.8",
-      reviewCount: "150",
-    },
     sameAs: ["https://heavytowpro.com"],
   };
 
@@ -110,7 +105,7 @@ const Index = () => {
         name: "How quickly can you respond to emergency calls?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "We typically respond within 15-30 minutes in our primary service areas. Emergency situations receive priority dispatch, and our 24/7 dispatch team is always standing by to help.",
+          text: "Once you approve the quote, our average dispatch time is under 15 minutes in our typical service area under normal conditions. Remote or unusual calls can take longer, and your dispatcher gives you an ETA on the call. Our dispatch team is available 24/7.",
         },
       },
       {

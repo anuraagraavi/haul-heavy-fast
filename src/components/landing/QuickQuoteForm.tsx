@@ -143,7 +143,7 @@ export const QuickQuoteForm = ({
     <section aria-label="Quick quote form" className={cn("w-full", className)}>
       <div className={wrapperClasses}>
         <h2 className="text-xl md:text-2xl font-bold text-foreground mb-2">
-          {campaign === "C2" ? "Send Your Truck or Equipment Details" : "60-Second Quick Tow Quote"}
+          {campaign === "C2" ? "Send Your Truck or Equipment Details" : "Quick Tow Quote"}
         </h2>
         <p className="text-sm text-muted-foreground mb-4">
           Share a few details and we will call or email you back with next steps and scope. No obligation.

@@ -26,7 +26,7 @@ const C1_STEPS = [
   {
     step: 2,
     title: "We Confirm & Dispatch",
-    desc: "You'll receive your ETA within 60 seconds. Our dispatcher stays on standby until the driver arrives. Real-time location updates available on request. You are never left wondering.",
+    desc: "Your dispatcher gives you an ETA on the call. Once you approve the quote, average dispatch is under 15 minutes in our typical service area. Our dispatcher stays on standby until the driver arrives. Real-time location updates available on request. You are never left wondering.",
   },
   {
     step: 3,
@@ -57,7 +57,7 @@ const ProcessSteps = ({
       <div className="container mx-auto px-4">
         <div className="text-center mb-10">
           <h2 className="text-2xl md:text-4xl font-bold text-foreground mb-3">
-            3 Steps. 15 Minutes. You&apos;re Moving Again.
+            3 Steps. One Call. You&apos;re Moving Again.
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
             No guessing. No waiting on hold. Just one call.

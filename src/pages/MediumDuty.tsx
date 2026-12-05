@@ -64,7 +64,7 @@ const MediumDuty = () => {
     },
     {
       question: "Do you offer fleet service contracts?", 
-      answer: "Yes, we provide commercial contracts for businesses with multiple medium-duty vehicles, including priority dispatch and volume pricing."
+      answer: "Yes. We tow medium duty vehicles for businesses with one truck or many. Call us to talk through your vehicles and how often you need service."
     },
     {
       question: "Can you tow vehicles with commercial cargo?",
@@ -362,7 +362,7 @@ const MediumDuty = () => {
                 Need Medium-Duty Towing Now?
               </h2>
               <p className="text-xl text-muted-foreground mb-8">
-                Commercial breakdowns can't wait. Our priority dispatch understands that your business vehicle downtime costs money.
+                Commercial breakdowns can't wait. Our dispatchers understand that downtime on a business vehicle costs money.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-6">
                 <Button variant="hero" size="xl" asChild>

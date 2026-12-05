@@ -38,15 +38,15 @@ function routeMeta(route) {
     const slug = route.replace("/blog/", "");
     const topic = toTitleFromSlug(slug);
     return {
-      title: `${topic} | Heavy Tow Pro Blog`,
-      description: `Read Heavy Tow Pro's ${topic.toLowerCase()} guide for Bay Area towing, emergency response, and roadside best practices.`,
+      title: `${topic} | Heavy Haulers Blog`,
+      description: `Read Heavy Haulers' ${topic.toLowerCase()} guide for Bay Area towing, emergency response, and roadside best practices.`,
       canonical,
     };
   }
   if (route.startsWith("/towing-")) {
     const city = toTitleFromSlug(route.replace("/towing-", ""));
     return {
-      title: `${city} Towing Services | Heavy Tow Pro`,
+      title: `${city} Towing Services | Heavy Haulers`,
       description: `24/7 towing and emergency roadside assistance in ${city}. Fast dispatch, transparent pricing, and professional service.`,
       canonical,
     };
@@ -54,7 +54,7 @@ function routeMeta(route) {
 
   const page = route === "/" ? "Home" : toTitleFromSlug(route.replace(/^\//, ""));
   return {
-    title: route === "/" ? DEFAULT_META.title : `${page} | Heavy Tow Pro`,
+    title: route === "/" ? DEFAULT_META.title : `${page} | Heavy Haulers`,
     description: DEFAULT_META.description,
     canonical,
   };
@@ -78,8 +78,10 @@ function escapeHtmlAttr(str) {
 }
 
 function extractMetaContent(html, attr, value) {
+  // Attribute values are double quoted in Vite and Helmet output; an apostrophe inside
+  // the text (e.g. "Heavy Haulers'") must not end the match.
   const pattern = new RegExp(
-    `<meta[^>]*${attr}=["']${value}["'][^>]*content=["']([^"']*)["'][^>]*>|<meta[^>]*content=["']([^"']*)["'][^>]*${attr}=["']${value}["'][^>]*>`,
+    `<meta[^>]*${attr}="${value}"[^>]*content="([^"]*)"[^>]*>|<meta[^>]*content="([^"]*)"[^>]*${attr}="${value}"[^>]*>`,
     "i",
   );
   const match = html.match(pattern);
@@ -217,9 +219,14 @@ function createRenderer() {
   });
 }
 
+const MISSING_HELMET = new Set();
+
 function postProcess(renderedRoute) {
   const route = renderedRoute.originalRoute;
   const meta = resolveEffectiveMeta(renderedRoute.html, route);
+  if (route !== "/" && meta.title === routeMeta(route).title) {
+    MISSING_HELMET.add(route);
+  }
   let html = renderedRoute.html;
 
   const titlePattern = /<title>([\s\S]*?)<\/title>/i;
@@ -345,6 +352,9 @@ async function runPrerender() {
         fs.writeFileSync(outputPath, route.html.trim(), "utf8");
       }),
     );
+    if (MISSING_HELMET.size) {
+      console.warn(`[prerender] ${MISSING_HELMET.size} route(s) captured without their own Helmet title (fallback used): ${[...MISSING_HELMET].join(", ")}`);
+    }
     console.log("[prerender] Completed.");
     return true;
   } catch (err) {

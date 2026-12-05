@@ -49,7 +49,7 @@ const FinalCTA = ({
             One Call. We&apos;re on the Way.
           </h2>
           <p className="text-xl text-primary-foreground/80 mb-8">
-            One call. Live dispatcher. ETA in 60 seconds. Day or night.
+            One call. Live dispatcher. A clear quote and ETA. Day or night.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">

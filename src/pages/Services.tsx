@@ -29,7 +29,7 @@ const Services = () => {
       description: "Semi-trucks, buses, heavy equipment, and commercial fleet services",
       href: "/services/heavy-duty", 
       color: "from-primary to-destructive",
-      features: ["Equipment Transport", "Heavy Recovery", "Fleet Contracts", "Industrial Hauling"]
+      features: ["Equipment Transport", "Heavy Recovery", "Commercial Fleet Towing", "Industrial Hauling"]
     }
   ];
 
@@ -63,11 +63,6 @@ const Services = () => {
         "@type": "GeoCoordinates",
         latitude: "37.7749",
         longitude: "-122.4194",
-      },
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "4.8",
-        reviewCount: "150",
       },
     },
     serviceType: ["Light Duty Towing", "Medium Duty Towing", "Heavy Duty Towing", "Emergency Towing", "Flatbed Service"],

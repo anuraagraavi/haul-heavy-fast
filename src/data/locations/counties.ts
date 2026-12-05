@@ -108,7 +108,7 @@ export const countyHubLocations: LocationData[] = [
     neighborhoodIntro:
       "Alameda County spans the Port of Oakland, dense 880 commuting, Tri-Valley growth, and hillside pockets. County dispatch triages to the closest hub with freight- and EV-aware routing.",
     localIntro:
-      "County-wide means your story stays coherent: port gate codes, 880 shoulder realities, and Tri-Valley 680 surge are all in one playbook. Heavy Tow Pro routes East Bay calls with GVWR honesty for industrial work and flatbed-first defaults for the EV-heavy commute across the Bay Bridge and Dumbarton approaches.",
+      "County-wide means your story stays coherent: port gate codes, 880 shoulder realities, and Tri-Valley 680 surge are all in one playbook. Heavy Haulers routes East Bay calls with GVWR honesty for industrial work and flatbed-first defaults for the EV-heavy commute across the Bay Bridge and Dumbarton approaches.",
     primaryKeyword: "alameda county towing",
     secondaryKeywords: ["tow truck alameda county", "east bay towing 24/7", "i-880 towing east bay", "port of oakland tow"],
     longTailKeywords: ["fremont auto mall tow county", "berkeley hills towing", "pleasanton 680 tow", "ev flatbed alameda county"],

@@ -25,7 +25,7 @@ const blogData: BlogPostData = {
   primaryKeyword: 'RV towing Bay Area',
   secondaryKeywords: ['motorhome towing', 'travel trailer towing SF', 'RV breakdown service'],
   category: 'Specialty',
-  author: 'Heavy Tow Pro Team',
+  author: 'Heavy Haulers Team',
   publishDate: '2025-10-14',
   dateModified: '2025-10-14',
   excerpt: 'Complete guide to RV towing in the Bay Area covering motorhomes, travel trailers, fifth wheels, and what to expect.',

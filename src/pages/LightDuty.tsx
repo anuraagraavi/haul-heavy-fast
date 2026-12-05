@@ -59,7 +59,7 @@ const LightDuty = () => {
   const faqs = [
     {
       question: "How quickly can you respond to light-duty calls?",
-      answer: "Most light-duty calls receive response within 15-30 minutes in our primary service areas. Emergency situations get priority dispatch."
+      answer: "Once you approve the quote, our average dispatch time is under 15 minutes in our typical service area under normal conditions. Remote or unusual calls can take longer, and your dispatcher gives you an ETA on the call."
     },
     {
       question: "Do you handle exotic and luxury vehicles?",

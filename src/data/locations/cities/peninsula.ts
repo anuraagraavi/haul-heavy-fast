@@ -33,7 +33,7 @@ export const peninsulaCityLocations: LocationData[] = [
     neighborhoodIntro:
       "From the Financial District to the Sunset, we coordinate pickups where shoulder space is tight, garages are low-clearance, and traffic moves fast. Tell dispatch your cross streets and vehicle type — we stage the approach before we roll.",
     localIntro:
-      "San Francisco is not a flat grid. Steep blocks, one-way pinch points, and underground garages mean the wrong truck shows up late — or not at all. Heavy Tow Pro dispatches with neighborhood context: we ask about clearance, angle, and drivetrain so your vehicle is moved once, safely, with flatbed-first thinking for AWD, EVs, and performance cars.",
+      "San Francisco is not a flat grid. Steep blocks, one-way pinch points, and underground garages mean the wrong truck shows up late — or not at all. Heavy Haulers dispatches with neighborhood context: we ask about clearance, angle, and drivetrain so your vehicle is moved once, safely, with flatbed-first thinking for AWD, EVs, and performance cars.",
     primaryKeyword: "san francisco towing",
     secondaryKeywords: ["tow truck san francisco", "flatbed towing sf", "24/7 towing san francisco", "garage towing san francisco"],
     longTailKeywords: ["ev towing san francisco", "underground garage tow sf", "us-101 tow truck san francisco", "accident recovery financial district"],
@@ -135,10 +135,10 @@ export const peninsulaCityLocations: LocationData[] = [
       { icon: "MountainSnow", title: "Terrain we navigate", body: "Steep one-ways, cable-car corridors, and tourist-heavy blocks need patience and the right wheel lift / flatbed combo." },
       { icon: "Route", title: "Hot corridors", body: "US-101 / Central Freeway, I-280 approaches, and Bay Bridge on-ramps see frequent breakdown and fender-bender calls." },
       { icon: "Clock", title: "What we ask first", body: "Cross streets, garage vs curb, EV vs gas, automatic vs manual park, and whether wheels turn freely." },
-      { icon: "ShieldCheck", title: "Why drivers trust us here", body: "CTTA-minded operators, documented securement checks, and dispatch that stays on the line until you are safe." },
+      { icon: "ShieldCheck", title: "Why drivers trust us here", body: "Documented securement checks, and dispatch that stays on the line until you are safe." },
     ],
     stats: [
-      { value: "~18 min", label: "Typical SF urban ETA window" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "24/7", label: "Live dispatch answers" },
       { value: "Flatbed-first", label: "EV & AWD standard" },
       { value: "Bay Area", label: "Multi-hub backup routing" },
@@ -181,7 +181,7 @@ export const peninsulaCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Daly City blends dense residential hills with fast freeway access. We plan for fog, grade, and tight driveways — especially near Mission Street retail and the Serramonte corridor.",
     localIntro:
-      "Breakdowns on Skyline or stalled traffic near Daly City BART need a crew that understands coastal moisture, brake fade on grades, and where to stage safely on Mission. Heavy Tow Pro keeps the questions practical — vehicle height, curb vs driveway, and whether you need a flatbed for AWD — so the first truck out is the right one.",
+      "Breakdowns on Skyline or stalled traffic near Daly City BART need a crew that understands coastal moisture, brake fade on grades, and where to stage safely on Mission. Heavy Haulers keeps the questions practical — vehicle height, curb vs driveway, and whether you need a flatbed for AWD — so the first truck out is the right one.",
     primaryKeyword: "daly city towing",
     secondaryKeywords: ["tow truck daly city", "i-280 towing daly city", "flatbed towing daly city", "skyline blvd tow truck"],
     longTailKeywords: ["tow truck near daly city bart", "ev towing daly city", "serramonte towing", "westlake daly city tow"],
@@ -232,7 +232,7 @@ export const peninsulaCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Trust signals", body: "DOT-minded crews, documented tie-down checks, and dispatch recordings for accountability." },
     ],
     stats: [
-      { value: "~16 min", label: "Typical Daly City ETA window" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "Flatbed-ready", label: "EV & AWD coverage" },
       { value: "24/7", label: "Live answers" },
       { value: "Peninsula", label: "Multi-hub routing" },
@@ -256,7 +256,7 @@ export const peninsulaCityLocations: LocationData[] = [
     neighborhoodIntro:
       "South San Francisco blends biotech campuses with heavy industrial access. We route for loading docks, tight yard gates, and high-volume commuter lanes toward SFO and the Peninsula.",
     localIntro:
-      "When a delivery van dies at Oyster Point or a box truck blocks a warehouse apron, minutes matter. Heavy Tow Pro pairs South City geography with fleet-aware dispatch — asking axle weight, dock height, and whether forklifts are available — so we send a crew that can execute without a second roll.",
+      "When a delivery van dies at Oyster Point or a box truck blocks a warehouse apron, minutes matter. Heavy Haulers pairs South City geography with fleet-aware dispatch — asking axle weight, dock height, and whether forklifts are available — so we send a crew that can execute without a second roll.",
     primaryKeyword: "south san francisco towing",
     secondaryKeywords: ["tow truck south san francisco", "us-101 towing ssf", "flatbed south city", "industrial towing south san francisco"],
     longTailKeywords: ["oyster point towing", "sfo cargo area tow truck", "genentech corridor towing", "i-380 breakdown tow"],
@@ -307,7 +307,7 @@ export const peninsulaCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Accountability", body: "DOT-compliant securement and photo-ready documentation for fleet managers." },
     ],
     stats: [
-      { value: "~15 min", label: "Typical SSF ETA window" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "Fleet-ready", label: "Medium-duty routing" },
       { value: "24/7", label: "Live dispatch" },
       { value: "SFO-adjacent", label: "Corridor experience" },
@@ -331,7 +331,7 @@ export const peninsulaCityLocations: LocationData[] = [
     neighborhoodIntro:
       "San Mateo sits where commuters hit CA-92 toward the East Bay and US-101 toward SF or Silicon Valley. We plan for bridge backup detours and downtown curb scarcity.",
     localIntro:
-      "A dead battery at Hillsdale or a transmission fault near the 101/92 interchange can strand you in moving traffic. Heavy Tow Pro treats San Mateo as a hub city: we cache knowledge about which pickups need flatbed-first for AWD crossovers, where U-turns are legal for heavy wreckers, and how to reach Bay Meadows without scraping air dams.",
+      "A dead battery at Hillsdale or a transmission fault near the 101/92 interchange can strand you in moving traffic. Heavy Haulers treats San Mateo as a hub city: we cache knowledge about which pickups need flatbed-first for AWD crossovers, where U-turns are legal for heavy wreckers, and how to reach Bay Meadows without scraping air dams.",
     primaryKeyword: "san mateo towing",
     secondaryKeywords: ["tow truck san mateo", "ca-92 towing", "flatbed san mateo", "hillsdale towing"],
     longTailKeywords: ["tow truck near san mateo caltrain", "bay meadows towing", "us-101 san mateo tow", "ev flatbed san mateo"],
@@ -388,7 +388,7 @@ export const peninsulaCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Fleet confidence", body: "Documentation-friendly crews for corporate driver reimbursement packets." },
     ],
     stats: [
-      { value: "~14 min", label: "Typical San Mateo ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "92/101", label: "Interchange expertise" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Flatbed", label: "EV & AWD standard" },
@@ -412,7 +412,7 @@ export const peninsulaCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Redwood City blends marine industrial traffic with dense residential pockets. We plan for port trucks, hospital traffic near Sequoia, and narrow driveways in Edgewood.",
     localIntro:
-      "Whether you are stuck on Seaport with a sprinter van or dealing with a dead hybrid near El Camino Real, Redwood City needs crews who understand mixed industrial and residential streets. Heavy Tow Pro asks about dock numbers, low-hanging branches, and drivetrain type so we do not send a rig that cannot finish the job.",
+      "Whether you are stuck on Seaport with a sprinter van or dealing with a dead hybrid near El Camino Real, Redwood City needs crews who understand mixed industrial and residential streets. Heavy Haulers asks about dock numbers, low-hanging branches, and drivetrain type so we do not send a rig that cannot finish the job.",
     primaryKeyword: "redwood city towing",
     secondaryKeywords: ["tow truck redwood city", "us-101 redwood city", "port of redwood city tow", "flatbed redwood city"],
     longTailKeywords: ["sequoia hospital towing", "woodside rd tow truck", "seaport blvd towing", "ev towing redwood city"],
@@ -467,7 +467,7 @@ export const peninsulaCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Professional standard", body: "Uniformed operators and photo-ready securement for insurance." },
     ],
     stats: [
-      { value: "~13 min", label: "Typical downtown ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "Port-ready", label: "Industrial experience" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Flatbed", label: "EV standard" },
@@ -491,7 +491,7 @@ export const peninsulaCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Palo Alto demands discretion and precision — from University Ave retail to Stanford Hospital traffic and Sand Hill venture offices.",
     localIntro:
-      "A dead Model S outside a Sand Hill firm or a bent wheel on Embarcadero near the baylands needs more than a generic hook. Heavy Tow Pro emphasizes flatbed-first transport, soft-strap discipline, and calm communication when clients are on speaker with their insurance agent. We treat Palo Alto as a premium corridor, not a cookie-cutter tow.",
+      "A dead Model S outside a Sand Hill firm or a bent wheel on Embarcadero near the baylands needs more than a generic hook. Heavy Haulers emphasizes flatbed-first transport, soft-strap discipline, and calm communication when clients are on speaker with their insurance agent. We treat Palo Alto as a premium corridor, not a cookie-cutter tow.",
     primaryKeyword: "palo alto towing",
     secondaryKeywords: ["tow truck palo alto", "stanford towing", "flatbed palo alto", "sand hill road tow"],
     longTailKeywords: ["ev towing palo alto", "university ave tow truck", "california ave towing", "luxury car tow palo alto"],
@@ -543,10 +543,10 @@ export const peninsulaCityLocations: LocationData[] = [
       { icon: "Car", title: "High-value habits", body: "We default to photos before touch and after securement." },
       { icon: "Route", title: "280 vs 101", body: "We choose approach based on time-of-day — dispatch explains the route tradeoff." },
       { icon: "Clock", title: "Rush reality", body: "Sand Hill and Oregon Expy compete for attention — we pick the faster legal path." },
-      { icon: "ShieldCheck", title: "Trust", body: "ITRA-minded training and OSHA-aware operators." },
+      { icon: "ShieldCheck", title: "Trust", body: "Careful securement and clear updates on every call." },
     ],
     stats: [
-      { value: "~12 min", label: "Typical Palo Alto ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "EV-first", label: "Flatbed standard" },
       { value: "24/7", label: "Live dispatch" },
       { value: "White-glove", label: "Luxury discipline" },
@@ -570,7 +570,7 @@ export const peninsulaCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Burlingame mixes upscale retail with airport-adjacent logistics. We plan for Rollins industrial pockets, El Camino commuter stalls, and hotel driveways.",
     localIntro:
-      "When a guest’s car dies at a Broadway hotel or a contractor van blocks a Rollins loading zone, you need calm professionals who know Burlingame curb politics. Heavy Tow Pro dispatches with questions about clearance, bell stand coordination, and whether flatbed-first is required for AWD — so the fix feels invisible to foot traffic.",
+      "When a guest’s car dies at a Broadway hotel or a contractor van blocks a Rollins loading zone, you need calm professionals who know Burlingame curb politics. Heavy Haulers dispatches with questions about clearance, bell stand coordination, and whether flatbed-first is required for AWD — so the fix feels invisible to foot traffic.",
     primaryKeyword: "burlingame towing",
     secondaryKeywords: ["tow truck burlingame", "broadway burlingame tow", "us-101 burlingame", "flatbed burlingame"],
     longTailKeywords: ["rollins rd towing", "burlingame ave tow truck", "millbrae ave towing", "sfo hotel tow burlingame"],
@@ -621,7 +621,7 @@ export const peninsulaCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Professional finish", body: "Photo-ready securement for insurance and lease returns." },
     ],
     stats: [
-      { value: "~13 min", label: "Typical Burlingame ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "Hotel-smart", label: "Retail & valet aware" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Flatbed", label: "EV standard" },
@@ -645,7 +645,7 @@ export const peninsulaCityLocations: LocationData[] = [
     neighborhoodIntro:
       "Menlo Park is the spine between Palo Alto and Redwood City — venture offices, mature oaks, and tight residential lanes. We plan for tree canopy clearance and bike-heavy crossings.",
     localIntro:
-      "Dead battery at a Sand Hill office or a flatbed request from a Willow Rd lab campus needs operators who respect NDAs and neighbor noise. Heavy Tow Pro keeps radios calm, headlights angled away from porches, and flatbed ramps slow on leaf-strewn streets.",
+      "Dead battery at a Sand Hill office or a flatbed request from a Willow Rd lab campus needs operators who respect NDAs and neighbor noise. Heavy Haulers keeps radios calm, headlights angled away from porches, and flatbed ramps slow on leaf-strewn streets.",
     primaryKeyword: "menlo park towing",
     secondaryKeywords: ["tow truck menlo park", "willow rd towing", "sand hill tow truck", "flatbed menlo park"],
     longTailKeywords: ["ev towing menlo park", "sharon heights towing", "belle haven tow truck", "stanford adjacent towing"],
@@ -696,7 +696,7 @@ export const peninsulaCityLocations: LocationData[] = [
       { icon: "ShieldCheck", title: "Discretion", body: "Executive pickups with minimal fanfare when requested." },
     ],
     stats: [
-      { value: "~12 min", label: "Typical Menlo Park ETA" },
+      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
       { value: "Sand Hill", label: "EV corridor fluency" },
       { value: "24/7", label: "Live dispatch" },
       { value: "Quiet ops", label: "Neighborhood respect" },

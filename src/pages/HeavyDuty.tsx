@@ -32,8 +32,8 @@ const HeavyDuty = () => {
       image: heavyDutyFleet,
       alt: "H&H heavy wrecker towing a semi truck hauling a shipping container",
       title: "Fleet & Commercial Accounts",
-      description: "Comprehensive B2B towing programs with service level agreements, priority dispatch, and volume pricing for commercial fleets and logistics companies.",
-      capabilities: ["Corporate contracts", "Priority SLA agreements", "Volume pricing", "Fleet management support", "Interstate hauling"]
+      description: "Heavy duty towing for commercial fleets and logistics companies through the same 24/7 dispatch line, with a clear quote before anything moves.",
+      capabilities: ["Commercial fleet towing", "Equipment transport", "Interstate hauling"]
     }
   ];
 
@@ -74,15 +74,11 @@ const HeavyDuty = () => {
   const faqs = [
     {
       question: "What's the maximum weight capacity for heavy-duty towing?",
-      answer: "Our rotator fleet can handle vehicles and equipment up to 75+ tons, including loaded semi-trucks, buses, and heavy construction equipment."
+      answer: "We handle heavy duty vehicles and equipment, including loaded semi trucks, buses and heavy construction equipment. Tell dispatch the vehicle and load and we confirm on the call which unit fits the job."
     },
     {
       question: "Do you offer interstate hauling services?",
       answer: "Yes, we provide long-distance heavy-duty transport across state lines with proper permits and route planning for oversized loads."
-    },
-    {
-      question: "How do fleet contracts work?",
-      answer: "Fleet agreements include priority dispatch, volume pricing, dedicated account management, and customized service level agreements based on your business needs."
     },
     {
       question: "Can you handle complex recovery operations?",
@@ -320,13 +316,13 @@ const HeavyDuty = () => {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
                 <div className="bg-card border border-border rounded-xl p-6">
                   <Award className="w-12 h-12 text-primary mx-auto mb-4" />
-                  <h3 className="text-xl font-semibold text-foreground mb-3">Corporate Contracts</h3>
-                  <p className="text-muted-foreground">Dedicated service agreements with priority dispatch for your fleet operations.</p>
+                  <h3 className="text-xl font-semibold text-foreground mb-3">Commercial Towing</h3>
+                  <p className="text-muted-foreground">Towing for fleet and business vehicles through our 24/7 dispatch line.</p>
                 </div>
                 <div className="bg-card border border-border rounded-xl p-6">
                   <Clock className="w-12 h-12 text-secondary mx-auto mb-4" />
-                  <h3 className="text-xl font-semibold text-foreground mb-3">SLA Guarantees</h3>
-                  <p className="text-muted-foreground">Service level agreements with guaranteed response times for critical operations.</p>
+                  <h3 className="text-xl font-semibold text-foreground mb-3">Fast Dispatch</h3>
+                  <p className="text-muted-foreground">Average dispatch under 15 minutes after quote approval in our typical service area. Remote calls can take longer.</p>
                 </div>
                 <div className="bg-card border border-border rounded-xl p-6">
                   <TruckIcon className="w-12 h-12 text-warning mx-auto mb-4" />

@@ -36,3 +36,11 @@ test('index references each child sitemap and children cover the main sitemap', 
   const childUrls = children.flatMap(locs);
   assert.deepEqual([...childUrls].sort(), [...main].sort());
 });
+
+// Every static router page is either in the sitemap or a documented noindex exclusion,
+// so a new page cannot silently miss the sitemap.
+test('every static route is in the sitemap or a documented exclusion', () => {
+  const listed = new Set(main.map((u) => u.replace('https://heavytowpro.com', '') || '/'));
+  const missing = [...routes].filter((p) => !p.includes(':') && p !== '*' && !listed.has(p) && !NOINDEX.includes(p));
+  assert.deepEqual(missing, []);
+});

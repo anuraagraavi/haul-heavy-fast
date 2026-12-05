@@ -1,12 +1,10 @@
-import { BadgeCheck, ShieldCheck, Building2, Clock3, Wallet, Truck } from "lucide-react";
+import { BadgeCheck, ShieldCheck, Clock3, Truck } from "lucide-react";
 
 const TRUST_PILLARS = [
-  { icon: BadgeCheck, label: "CTTA Certified" },
-  { icon: ShieldCheck, label: "ITRA Member" },
-  { icon: Truck, label: "DOT Compliant" },
-  { icon: Building2, label: "OSHA-Trained Operators" },
-  { icon: Wallet, label: "Pay On Delivery" },
   { icon: Clock3, label: "24/7 Live Dispatch" },
+  { icon: Truck, label: "Light, Medium and Heavy Duty" },
+  { icon: ShieldCheck, label: "Flatbed and EV Towing" },
+  { icon: BadgeCheck, label: "Under 15 Min Avg Dispatch After Quote Approval" },
 ] as const;
 
 interface LocationTrustStripProps {
@@ -18,9 +16,9 @@ const LocationTrustStrip = ({ className }: LocationTrustStripProps) => {
     <section className={`py-6 bg-card border-y border-border ${className ?? ""}`.trim()}>
       <div className="container mx-auto px-4">
         <p className="text-center text-foreground/80 text-xs uppercase tracking-widest mb-4">
-          Operating Standards You Can Verify
+          How We Work
         </p>
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
           {TRUST_PILLARS.map((pillar) => (
             <div
               key={pillar.label}

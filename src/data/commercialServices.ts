@@ -91,7 +91,7 @@ const ALL_SERVICES: CommercialService[] = [
     faqs: [
       { q: "How fast can you get to a semi truck breakdown?", a: "It depends on where the truck is and what traffic is doing, so dispatch gives you a real arrival estimate on the phone instead of a promise. Having hubs in Brisbane, Hayward, San Leandro, San Jose, Redwood City, San Mateo, Concord and Stockton keeps the closest heavy unit as short a drive away as we can make it." },
       { q: "Can you tow a loaded trailer?", a: "Yes. We tow loaded combinations regularly. Tell dispatch the approximate weight and what is inside so we send a unit rated for it." },
-      { q: "What does semi truck towing cost?", a: "Price depends on distance, the equipment needed, time on scene and whether recovery work is involved. We quote over the phone before we roll whenever the situation allows it, and fleet accounts get agreed rates." },
+      { q: "What does semi truck towing cost?", a: "Price depends on distance, the equipment needed, time on scene and whether recovery work is involved. We quote over the phone before we roll whenever the situation allows it." },
       { q: "Do you work with fleets and brokers?", a: "Yes. We set up accounts for carriers, owner operators, leasing companies and brokers so drivers can call one number and billing goes where it should." },
     ],
     related: [

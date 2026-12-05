@@ -10,7 +10,7 @@ const FAQ = () => {
   const faqs = [
     {
       question: "How quickly can you respond to emergency calls?",
-      answer: "We typically respond within 15-30 minutes in our primary service areas. Emergency situations receive priority dispatch, and our 24/7 dispatch team is always standing by to help."
+      answer: "Once you approve the quote, our average dispatch time is under 15 minutes in our typical service area under normal conditions. Remote or unusual calls can take longer, and your dispatcher gives you an ETA on the call. Our dispatch team is available 24/7."
     },
     {
       question: "What types of vehicles can you tow?",
@@ -26,7 +26,7 @@ const FAQ = () => {
     },
     {
       question: "Do you offer fleet services for businesses?",
-      answer: "Yes, we provide comprehensive fleet contracts with priority dispatch, volume pricing, and dedicated account management. Our B2B solutions include service level agreements tailored to your business needs."
+      answer: "Yes. We tow commercial vehicles and work trucks for businesses through the same 24/7 dispatch line. Call us to talk through your vehicles and how often you need service."
     },
     {
       question: "Are you available 24/7?",

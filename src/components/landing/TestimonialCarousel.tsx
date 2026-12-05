@@ -54,7 +54,7 @@ const TestimonialCarousel = () => {
             Trusted by Bay Area Drivers — Here&apos;s What They Say
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Over 50,000 tows. Real customers, real experiences.
+            Real customers, real experiences.
           </p>
         </div>
 

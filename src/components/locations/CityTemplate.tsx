@@ -131,7 +131,7 @@ const CityTemplate = ({ data }: CityTemplateProps) => {
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <BadgeCheck className="w-4 h-4 text-primary" aria-hidden />
-                  CTTA / DOT-minded crews
+                  Light to heavy duty crews
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <ShieldCheck className="w-4 h-4 text-primary" aria-hidden />
@@ -146,7 +146,7 @@ const CityTemplate = ({ data }: CityTemplateProps) => {
                   </a>
                 </Button>
                 <Button variant="secondary" size="lg" asChild className="w-full sm:w-auto">
-                  <a href="#location-quick-quote">Get a 60-Second Quote</a>
+                  <a href="#location-quick-quote">Get a Quick Quote</a>
                 </Button>
               </div>
             </div>

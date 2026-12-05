@@ -165,7 +165,7 @@ const CountyTemplate = ({ data }: CountyTemplateProps) => {
                   </Button>
                 )}
                 <Button variant="secondary" size="lg" asChild className="w-full sm:w-auto">
-                  <a href="#county-quick-quote">Get a 60-Second County Quote</a>
+                  <a href="#county-quick-quote">Get a Quick County Quote</a>
                 </Button>
               </div>
             </div>
@@ -208,7 +208,7 @@ const CountyTemplate = ({ data }: CountyTemplateProps) => {
                 signatureHeadingClass(data.signatureColor),
               )}
             >
-              Why fleets & drivers choose Heavy Tow Pro in {data.city}
+              Why fleets & drivers choose Heavy Haulers in {data.city}
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {data.confidencePoints.map((point) => (

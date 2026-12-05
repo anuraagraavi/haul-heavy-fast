@@ -29,7 +29,7 @@ const HEAVY_FAQ_SCHEMA = {
       name: "What is your maximum recovery weight?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Our rotator fleet handles recoveries up to 75+ tons. This covers Class 8 semis, loaded trailers, large construction equipment, and multi-vehicle incidents. For extremely complex recoveries, we can assess on-site and bring additional equipment if required.",
+        text: "We handle heavy duty recoveries including Class 8 semis, loaded trailers, large construction equipment and multi vehicle incidents. Tell dispatch the vehicle, load and scene, and we confirm on the call which unit fits the job. For complex recoveries we assess on site and bring more equipment if needed.",
       },
     },
     {
@@ -50,22 +50,6 @@ const HEAVY_FAQ_SCHEMA = {
     },
     {
       "@type": "Question",
-      name: "Do you offer fleet or SLA towing contracts?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. We offer dedicated fleet contracts for commercial operators with monthly invoicing, priority dispatch, volume pricing, dedicated account management, and SLA response time commitments.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Are you DOT compliant and certified?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes — we are fully DOT compliant and hold CTTA (California Tow Truck Association), ITRA (International Towing & Recovery Association), and OSHA training certifications. Our Certificate of Insurance is available on request for fleet onboarding.",
-      },
-    },
-    {
-      "@type": "Question",
       name: "Do you cover interstate routes and long-distance hauls?",
       acceptedAnswer: {
         "@type": "Answer",
@@ -77,7 +61,7 @@ const HEAVY_FAQ_SCHEMA = {
       name: "How do you handle after-hours commercial emergencies?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "We dispatch 24/7, including holidays. Commercial emergencies do not wait for business hours, and neither do we. Fleet account holders receive priority dispatch at any hour and speak with commercial-capable dispatchers, not an answering service.",
+        text: "We dispatch 24/7, including holidays. Commercial emergencies do not wait for business hours, and neither do we. You speak with a live dispatcher who handles commercial calls, not an answering service.",
       },
     },
     {
@@ -117,7 +101,6 @@ const LandingHeavyDuty = () => {
         geo: { "@type": "GeoCoordinates", latitude: REGISTERED_HQ.latitude, longitude: REGISTERED_HQ.longitude },
         url: canonicalUrl,
         priceRange: "$$",
-        aggregateRating: { "@type": "AggregateRating", ratingValue: "4.9", reviewCount: "500" },
         openingHoursSpecification: {
           "@type": "OpeningHoursSpecification",
           dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
@@ -138,7 +121,7 @@ const LandingHeavyDuty = () => {
         provider: { "@id": `${BASE_URL}/#organization` },
         areaServed: "San Francisco Bay Area",
         description:
-          "Heavy duty towing and recovery for Class 7–8 trucks, semi-trucks, buses, and heavy construction equipment with 75+ ton rotators.",
+          "Heavy duty towing and recovery for Class 7–8 trucks, semi-trucks, buses, and heavy construction equipment.",
       },
       {
         "@type": "Service",
@@ -147,14 +130,6 @@ const LandingHeavyDuty = () => {
         areaServed: "San Francisco Bay Area",
         description:
           "Semi truck and 18-wheeler recovery, including jackknifes, rollovers, and loaded trailer towing on all major Bay Area corridors.",
-      },
-      {
-        "@type": "Service",
-        serviceType: "Fleet Towing Contracts",
-        provider: { "@id": `${BASE_URL}/#organization` },
-        areaServed: "San Francisco Bay Area & Central Valley",
-        description:
-          "Fleet towing contracts with SLA response guarantees, priority dispatch, monthly invoicing, and fleet reporting for commercial operators.",
       },
       HEAVY_FAQ_SCHEMA,
     ],
@@ -171,7 +146,7 @@ const LandingHeavyDuty = () => {
         <meta name="description" content={description} />
         <meta
           name="keywords"
-          content="heavy duty towing bay area, semi truck towing bay area, rotator recovery, fleet towing contracts, commercial towing, heavy equipment transport"
+          content="heavy duty towing bay area, semi truck towing bay area, rotator recovery, commercial towing, heavy equipment transport"
         />
         <link rel="canonical" href={canonicalUrl} />
         <meta property="og:title" content={title} />
@@ -202,9 +177,9 @@ const LandingHeavyDuty = () => {
                     pricing, and ETA. Built for fleet managers and logistics teams.
                   </p>
                   <ul className="space-y-2 text-sm text-muted-foreground max-w-md mx-auto lg:mx-0">
-                    <li>• Priority dispatch for commercial incidents</li>
+                    <li>• 24/7 dispatch for commercial incidents</li>
                     <li>• Rotators, heavy wreckers, and lowboys available 24/7</li>
-                    <li>• Pricing and SLA options for repeat fleet work</li>
+                    <li>• A clear quote before anything moves</li>
                   </ul>
                 </div>
               </div>
@@ -217,8 +192,6 @@ const LandingHeavyDuty = () => {
         <HeavyCapabilityBar />
         <HeavyServiceCapabilitiesSection />
         <HeavyProcessSection />
-        <FleetContractsSection />
-        <CertificationsSection />
         <CommercialTestimonialsSection />
         <HeavyWorkGallerySection />
         <HeavyCoverageSection />
@@ -239,15 +212,15 @@ const HEAVY_SERVICE_CARDS = [
   },
   {
     title: "Heavy Recovery & Rotator Service",
-    body: "75+ ton rotators for rollovers, jackknifes, off-road recoveries, and hard-to-access incidents. We handle complex recoveries other companies refuse.",
+    body: "Rotator and heavy wrecker work for rollovers, jackknifes, off road recoveries and hard to reach incidents.",
   },
   {
     title: "Bus & Transit Vehicle Towing",
     body: "Municipal buses, charter coaches, and school buses. Correct towing points, safe driveline handling, and experienced operators who understand transit agency requirements.",
   },
   {
-    title: "Fleet & Commercial Contract Towing",
-    body: "Priority-dispatch contracts for logistics, delivery, utility, and municipal fleets. One vendor, one invoice, one accountable partner.",
+    title: "Fleet & Commercial Towing",
+    body: "Towing for logistics, delivery, utility and municipal vehicles through the same 24/7 dispatch line. Call to talk through repeat work.",
   },
   {
     title: "Construction & Heavy Equipment Transport",
@@ -295,7 +268,7 @@ const HEAVY_PROCESS_STEPS = [
   {
     step: "1",
     title: "Call Dispatch — 24/7",
-    body: "One call reaches a commercial-capable dispatcher who understands weight classes, equipment types, and incident command. ETA confirmed within 60 seconds.",
+    body: "One call reaches a commercial-capable dispatcher who understands weight classes, equipment types, and incident command. You get an ETA on the call.",
   },
   {
     step: "2",
@@ -310,7 +283,7 @@ const HEAVY_PROCESS_STEPS = [
   {
     step: "4",
     title: "Transport & Delivery",
-    body: "We tow or haul to your yard, shop, or preferred facility. DOT-compliant tie-downs, documentation, and delivery confirmations for fleet accounts.",
+    body: "We tow or haul to your yard, shop, or preferred facility. DOT-compliant tie-downs, documentation, and delivery confirmation.",
   },
 ];
 
@@ -345,153 +318,6 @@ const HeavyProcessSection = () => {
   );
 };
 
-const FleetContractsSection = () => {
-  return (
-    <section className="py-16 bg-background">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            Fleet Towing Contracts — Built for Operations
-          </h2>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-            Stop calling a different towing company every time something breaks.
-            Lock in a single, accountable partner for every incident.
-          </p>
-        </div>
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 max-w-5xl mx-auto">
-          <div className="space-y-3">
-            <h3 className="text-xl font-semibold text-foreground mb-2">
-              What Fleet Accounts Include
-            </h3>
-            <ul className="space-y-2">
-              {[
-                "Priority dispatch — fleet calls jump the queue ahead of retail work.",
-                "Volume-based pricing with monthly invoicing and clear rate schedules.",
-                "Dedicated account manager for scheduling, invoicing, and incident reports.",
-                "SLA response guarantees written into your agreement for key coverage areas.",
-                "Fleet reporting with tow logs, cost breakdowns, and incident summaries.",
-                "Multi-county coverage under one contract — Bay Area plus Central Valley corridor.",
-              ].map((item) => (
-                <li key={item} className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 text-success mt-0.5 flex-shrink-0" />
-                  <span className="text-muted-foreground">{item}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="space-y-3">
-            <h3 className="text-xl font-semibold text-foreground mb-2">
-              Who We Work With
-            </h3>
-            <ul className="space-y-2">
-              {[
-                "Logistics & freight carriers running regional and long-haul routes.",
-                "Parcel & delivery fleets operating dense urban and suburban routes.",
-                "Construction and heavy equipment contractors with rotating job sites.",
-                "Municipal and transit agencies with bus and refuse fleets.",
-                "Corporate and utility fleets that need a single towing partner.",
-              ].map((item) => (
-                <li key={item} className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 text-success mt-0.5 flex-shrink-0" />
-                  <span className="text-muted-foreground">{item}</span>
-                </li>
-              ))}
-            </ul>
-            <div className="mt-6 space-y-2">
-              <Button asChild className="w-full sm:w-auto">
-                <a href="#heavy-quick-quote">Request Fleet Contract Quote</a>
-              </Button>
-              <p className="text-sm text-muted-foreground">
-                Prefer email? Contact{" "}
-                <a
-                  href="mailto:dispatch@heavytowpro.com"
-                  className="text-primary hover:underline"
-                >
-                  dispatch@heavytowpro.com
-                </a>{" "}
-                to start your vendor onboarding.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-};
-
-const CERTS = [
-  {
-    code: "CTTA",
-    name: "California Tow Truck Association",
-    body: "State-level professional towing certification. Confirms training, equipment standards, and compliant business practices in California.",
-  },
-  {
-    code: "ITRA",
-    name: "International Towing & Recovery Association",
-    body: "Heavy-duty recovery credentials for complex incidents including rollovers, jackknifes, and multi-vehicle scenes.",
-  },
-  {
-    code: "DOT",
-    name: "Department of Transportation Compliant",
-    body: "Full DOT compliance for commercial vehicles — driver logs, inspections, weight limits, and securement.",
-  },
-  {
-    code: "OSHA",
-    name: "OSHA-Trained Operators",
-    body: "Operators trained on hazard recognition, PPE, and incident scene safety to protect your people and ours.",
-  },
-];
-
-const CertificationsSection = () => {
-  return (
-    <section className="py-16 bg-muted/30">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            Certified. Compliant. Insured.
-          </h2>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-            The credentials fleet managers and procurement teams need to check off
-            before approving a vendor.
-          </p>
-        </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-          {CERTS.map((cert) => (
-            <div
-              key={cert.code}
-              className="bg-card border border-border rounded-2xl p-6 md:p-8 shadow-sm flex gap-4"
-            >
-              <div className="flex-shrink-0 w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center">
-                <span className="text-primary font-bold text-lg">{cert.code}</span>
-              </div>
-              <div>
-                <h3 className="text-lg font-semibold text-foreground mb-1">
-                  {cert.name}
-                </h3>
-                <p className="text-muted-foreground text-sm md:text-base">
-                  {cert.body}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
-        <div className="text-center mt-8">
-          <p className="text-sm text-muted-foreground">
-            Need documentation for onboarding? Request our Certificate of Insurance at{" "}
-            <a
-              href="mailto:dispatch@heavytowpro.com"
-              className="text-primary hover:underline"
-            >
-              dispatch@heavytowpro.com
-            </a>
-            .
-          </p>
-        </div>
-      </div>
-    </section>
-  );
-};
-
 const CommercialTestimonialsSection = () => {
   return (
     <section className="py-16 bg-background">
@@ -513,13 +339,6 @@ const CommercialTestimonialsSection = () => {
               name: "Robert M.",
               role: "Construction Project Manager",
               context: "Excavator Rollover Recovery",
-            },
-            {
-              quote:
-                "We run 45 delivery trucks across the Bay Area. With a fleet contract, every call is handled the same way: priority dispatch, clear ETAs, and one invoice at month end. No surprises.",
-              name: "David K.",
-              role: "Fleet Operations Manager",
-              context: "Fleet Contract — Delivery Company",
             },
             {
               quote:
@@ -654,7 +473,7 @@ const HeavyCoverageSection = () => {
 const HEAVY_FAQS = [
   {
     q: "What is your maximum recovery weight?",
-    a: "Our rotator fleet handles recoveries up to 75+ tons, covering Class 8 semis, loaded trailers, large construction equipment, and multi-vehicle incidents.",
+    a: "We handle heavy duty recoveries including Class 8 semis, loaded trailers, large construction equipment and multi vehicle incidents. Dispatch confirms on the call which unit fits your job.",
   },
   {
     q: "Do you handle jackknifed semis and rollover recoveries?",
@@ -665,20 +484,12 @@ const HEAVY_FAQS = [
     a: "Yes. We tow loaded trailers with or without the tractor attached. For oversize or overweight loads, we advise on and coordinate permits where needed.",
   },
   {
-    q: "Do you offer fleet/SLA towing contracts?",
-    a: "Yes. We provide fleet contracts with priority dispatch, volume pricing, dedicated account management, SLA response guarantees, and monthly invoicing.",
-  },
-  {
-    q: "Are you DOT compliant and insured?",
-    a: "Yes. Our operations are fully DOT compliant, CTTA and ITRA certified, and supported by comprehensive cargo liability insurance. COI is available on request.",
-  },
-  {
     q: "Do you cover interstate routes and long-distance hauls?",
     a: "Yes. We regularly operate on I-80, I-880, I-101, I-580, and I-680, and can haul to Sacramento, Stockton, Modesto, and other regional destinations.",
   },
   {
     q: "How do you handle after-hours commercial emergencies?",
-    a: "We dispatch 24/7, including nights, weekends, and holidays. Fleet accounts receive priority at all hours.",
+    a: "We dispatch 24/7, including nights, weekends, and holidays.",
   },
   {
     q: "Can you work within incident command and with CHP?",
@@ -760,23 +571,23 @@ const HeavyDualConversionSection = () => {
                 </Button>
               </a>
               <p className="text-xs text-muted-foreground">
-                24/7 commercial dispatch. ETA confirmed in 60 seconds for most calls.
+                24/7 commercial dispatch. You get an ETA on the call.
               </p>
             </div>
           </div>
           <div className="bg-card rounded-2xl border border-border p-6 md:p-8 flex flex-col justify-between">
             <div>
               <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-3">
-                Fleet Contract Inquiry
+                Repeat or Multi Vehicle Work
               </h2>
               <p className="text-muted-foreground mb-6">
-                Multiple vehicles. Recurring needs. Want priority dispatch, predictable
-                pricing, and SLA accountability in writing.
+                Multiple vehicles or recurring needs? Send us the details and we will
+                talk through how we can help.
               </p>
             </div>
             <div className="space-y-3">
               <Button asChild size="lg" variant="secondary" className="w-full sm:w-auto">
-                <a href="#heavy-quick-quote">Request Fleet Quote</a>
+                <a href="#heavy-quick-quote">Request a Quote</a>
               </Button>
               <p className="text-xs text-muted-foreground">
                 Or email{" "}
@@ -803,16 +614,8 @@ const CommercialGuaranteesSection = () => {
       body: "We assess your situation correctly on the first call and send the right heavy unit. If we cannot handle it, we tell you immediately — not after wasting hours.",
     },
     {
-      title: "Full Cargo Liability Insurance",
-      body: "Comprehensive cargo liability insurance on every commercial tow and haul. COI provided for your vendor files on request.",
-    },
-    {
-      title: "DOT-Compliant Operations",
-      body: "Every run is executed under full DOT compliance — logs, inspections, weight limits, and securement — protecting your company from avoidable exposure.",
-    },
-    {
-      title: "SLA Accountability for Fleet Accounts",
-      body: "Fleet contracts include written response-time SLAs. If we miss one, we document it and make it right on your account.",
+      title: "Fast Dispatch After You Approve",
+      body: "Once you approve the quote, our average dispatch time is under 15 minutes in our typical service area under normal conditions. Remote or unusual calls can take longer, and we tell you if they will.",
     },
   ];
 
@@ -824,7 +627,7 @@ const CommercialGuaranteesSection = () => {
             Our Commercial Promise
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Guarantees written for fleet managers, not just stranded motorists.
+            What you can expect on every commercial call.
           </p>
         </div>
         <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
@@ -874,7 +677,7 @@ const FinalHeavyCTASection = () => {
               </Button>
             </a>
             <Button variant="outline" size="lg" asChild>
-              <a href="#heavy-quick-quote">Request Fleet Quote</a>
+              <a href="#heavy-quick-quote">Request a Quote</a>
             </Button>
           </div>
         </div>

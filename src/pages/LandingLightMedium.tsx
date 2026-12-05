@@ -25,14 +25,13 @@ const HERO_IMAGE_URL = `${BASE_URL}${HERO_IMAGE_PATH}`;
 const FAQ_SCHEMA = {
   "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "How fast can you get to me?", acceptedAnswer: { "@type": "Answer", text: "Our average response time is 15 minutes across the Bay Area. We'll give you a confirmed ETA within 60 seconds of your call. If we ever run late, your dispatcher calls you proactively — you're never left wondering." } },
+    { "@type": "Question", name: "How fast can you get to me?", acceptedAnswer: { "@type": "Answer", text: "Once you approve the quote, our average dispatch time is under 15 minutes in our typical service area under normal conditions. Remote or unusual calls can take longer. Your dispatcher gives you an ETA on the call and lets you know if anything changes." } },
     { "@type": "Question", name: "Do you cover my area?", acceptedAnswer: { "@type": "Answer", text: "We cover 5 Bay Area counties: San Francisco, San Mateo, Alameda, Santa Clara, and Contra Costa — 60+ cities total. If you're on a highway, bridge, or anywhere in the greater Bay Area, we can almost certainly reach you. Call and we'll confirm in 30 seconds." } },
-    { "@type": "Question", name: "Will you damage my car?", acceptedAnswer: { "@type": "Answer", text: "No. We use the right equipment for every vehicle type. AWD and luxury cars get flatbed-only treatment. Motorcycles go on dedicated chock rigs with soft tie-downs. EVs are transported per manufacturer protocol. We've completed 50,000+ tows with a near-zero damage claim rate." } },
+    { "@type": "Question", name: "Will you damage my car?", acceptedAnswer: { "@type": "Answer", text: "No. We use the right equipment for every vehicle type. AWD and luxury cars get flatbed-only treatment. Motorcycles go on dedicated chock rigs with soft tie-downs. EVs are transported per manufacturer protocol." } },
     { "@type": "Question", name: "Do you do jump-starts, lockouts, or tire changes?", acceptedAnswer: { "@type": "Answer", text: "No — we are a dedicated towing and recovery company only. We don't offer roadside assistance services. This is intentional: being specialists in towing means we're exceptional at it, with the right equipment for every scenario." } },
     { "@type": "Question", name: "Can you tow my Tesla / electric vehicle?", acceptedAnswer: { "@type": "Answer", text: "Yes, absolutely. All EVs must be transported on flatbeds — we never wheel-lift electric vehicles. Our drivers are trained on EV-specific protocols: transport in neutral/tow mode, battery access procedures, and manufacturer guidelines for Tesla, Rivian, Lucid, and other EVs." } },
     { "@type": "Question", name: "How do I pay?", acceptedAnswer: { "@type": "Answer", text: "Credit card or cash on delivery. No payment is required to dispatch — we collect at the drop-off location. You'll know the total before anything is loaded." } },
     { "@type": "Question", name: "What if I need towing at 3am or on a holiday?", acceptedAnswer: { "@type": "Answer", text: "We answer 24/7, 365 days a year. Live dispatcher. Real truck. Real driver. No extra charge for after-hours or holiday calls — ever. Breakdowns don't keep business hours, and neither do we." } },
-    { "@type": "Question", name: "Are you licensed and insured?", acceptedAnswer: { "@type": "Answer", text: "Yes. CTTA (California Tow Truck Association) certified, ITRA (International Towing & Recovery Association) member, DOT compliant, OSHA-trained operators, and fully insured with cargo liability coverage. We carry the certifications required for professional towing — not just a truck and a hook." } },
   ],
 };
 
@@ -69,7 +68,6 @@ const LandingLightMedium = () => {
           opens: "00:00",
           closes: "23:59",
         },
-        aggregateRating: { "@type": "AggregateRating", ratingValue: "4.9", reviewCount: "500" },
         areaServed: [
           { "@type": "AdministrativeArea", name: "San Francisco County" },
           { "@type": "AdministrativeArea", name: "San Mateo County" },
@@ -97,9 +95,11 @@ const LandingLightMedium = () => {
   };
 
   const title = isC1KeywordUrl
-    ? "Bay Area Towing in 15 Minutes | Flatbed Emergency 24/7 | Heavy Haulers"
+    ? "Bay Area Towing 24/7 | Flatbed and EV Towing | Heavy Haulers"
     : "Car & Truck Towing San Francisco | 24/7 Emergency Service | Heavy Haulers";
-  const description = `Professional flatbed towing for cars, motorcycles, luxury vehicles & RVs across 5 Bay Area counties. 24/7 live dispatch. 4.9 stars. Call ${PRIMARY_DISPATCH_PHONE_DISPLAY}.`;
+  const description = isC1KeywordUrl
+    ? `24/7 flatbed and EV towing across 5 Bay Area counties. Average dispatch under 15 minutes after quote approval in our typical area. Call ${PRIMARY_DISPATCH_PHONE_DISPLAY}.`
+    : `Professional flatbed towing for cars, motorcycles, luxury vehicles & RVs across 5 Bay Area counties. 24/7 live dispatch. Call ${PRIMARY_DISPATCH_PHONE_DISPLAY}.`;
 
   return (
     <>

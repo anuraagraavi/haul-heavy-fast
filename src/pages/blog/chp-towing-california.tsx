@@ -23,7 +23,7 @@ const blogData: BlogPostData = {
   primaryKeyword: 'CHP towing California',
   secondaryKeywords: ['police ordered towing', 'CHP rotation list', 'California tow fees', 'impound towing'],
   category: 'Legal & Regulations',
-  author: 'Heavy Tow Pro Team',
+  author: 'Heavy Haulers Team',
   publishDate: '2025-10-28',
   dateModified: '2025-10-28',
   excerpt: 'When CHP orders a tow, you may not have a choice of company. Learn how CHP towing works in California, what it costs, and how to retrieve your vehicle from impound.',

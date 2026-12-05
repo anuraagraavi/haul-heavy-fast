@@ -57,7 +57,7 @@ const blogData: BlogPostData = {
     { question: 'How do you handle cargo during commercial recovery?', answer: 'We can arrange cargo transloading to another trailer, provide secure storage, or coordinate with your logistics team for cargo handling and transfer.' },
     { question: 'Do you work with fleet management companies?', answer: 'Yes, we have partnerships with major fleet management companies and can integrate with your existing protocols for seamless service.' },
     { question: 'What insurance coverage do you carry?', answer: 'We maintain $1M+ liability coverage, cargo insurance, and on-hook coverage that meets or exceeds DOT and industry requirements.' },
-    { question: 'Can you provide 24/7 priority response for our fleet?', answer: 'Absolutely. Our fleet partnership programs include priority dispatch, dedicated commercial lines, and guaranteed response times.' }
+    { question: 'Can you provide 24/7 priority response for our fleet?', answer: 'Yes. Our dispatch line runs 24/7 for commercial trucks. Once you approve the quote, average dispatch is under 15 minutes in our typical service area under normal conditions; remote interstate locations can take longer.' }
   ],
   relatedPosts: ['fleet-management-towing', 'heavy-equipment-transport', 'accident-scene-management'],
   relatedServices: [

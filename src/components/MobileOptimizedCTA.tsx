@@ -76,7 +76,7 @@ export default function MobileOptimizedCTA() {
             className="border-primary/30 text-primary hover:bg-primary/10"
             asChild
           >
-            <Link to="/get-quote" className="flex items-center justify-center">
+            <Link to="/get-a-quote" className="flex items-center justify-center">
               <MessageCircle className="w-4 h-4 mr-2" />
               Get Quote
             </Link>

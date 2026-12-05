@@ -12,6 +12,15 @@ declare global {
   }
 }
 
+if (window.__PRERENDER_INJECTED) {
+  // Headless prerender tabs throttle requestAnimationFrame, and react-helmet-async writes
+  // head tags inside rAF. Without this, some routes were captured before their Helmet
+  // title and description landed, so crawlers saw fallback metadata.
+  window.requestAnimationFrame = (cb: FrameRequestCallback) =>
+    window.setTimeout(() => cb(performance.now()), 0) as unknown as number;
+  window.cancelAnimationFrame = (id: number) => window.clearTimeout(id);
+}
+
 if (window.__PRERENDER_INJECTED?.diagnostics) {
   window.addEventListener("error", (event) => {
     console.error(

@@ -19,7 +19,7 @@ const NOT_FOUND_HTML = `<!DOCTYPE html>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex, nofollow" />
-    <title>Page Not Found (404) | Heavy Tow Pro</title>
+    <title>Page Not Found (404) | Heavy Haulers</title>
     <meta name="description" content="The page you requested was not found. Contact Heavy Haulers for 24/7 Bay Area towing or return to the homepage." />
     <link rel="icon" href="/lovable-uploads/a43ad238-af3b-47a8-962f-32c9da2fc727.png" type="image/png" />
     <style>

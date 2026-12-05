@@ -25,7 +25,7 @@ const blogData: BlogPostData = {
   primaryKeyword: 'underground garage towing San Francisco',
   secondaryKeywords: ['parking garage towing', 'low clearance towing SF', 'tight space towing'],
   category: 'Specialty',
-  author: 'Heavy Tow Pro Team',
+  author: 'Heavy Haulers Team',
   publishDate: '2025-10-17',
   dateModified: '2025-10-17',
   excerpt: 'Complete guide to underground garage towing in San Francisco covering low-clearance recovery and specialized equipment.',

@@ -25,7 +25,7 @@ const blogData: BlogPostData = {
   primaryKeyword: 'box truck towing San Francisco',
   secondaryKeywords: ['commercial vehicle towing', 'medium duty towing SF', 'delivery truck towing'],
   category: 'Commercial',
-  author: 'Heavy Tow Pro Team',
+  author: 'Heavy Haulers Team',
   publishDate: '2025-10-11',
   dateModified: '2025-10-11',
   excerpt: 'Complete guide to box truck towing in San Francisco covering equipment requirements, costs, and tips for minimizing downtime.',
@@ -78,7 +78,7 @@ const BoxTruckTowingSanFrancisco = () => {
       <MidArticleCTA />
 
       <SectionHeading id="towing-equipment-needed">Towing Equipment Needed</SectionHeading>
-      <p>Box trucks require <Link to="/medium-duty" className="text-primary hover:underline">medium-duty towing equipment</Link>.</p>
+      <p>Box trucks require <Link to="/services/medium-duty" className="text-primary hover:underline">medium-duty towing equipment</Link>.</p>
       <InfoListBox title="Medium-Duty Towing Equipment" items={[
         { text: 'Medium-duty wrecker (25,000+ lb capacity)', included: true },
         { text: 'Flatbed carrier for non-running vehicles', included: true },
@@ -115,7 +115,7 @@ const BoxTruckTowingSanFrancisco = () => {
         'Company name and fleet number if applicable'
       ]} />
       <CalloutBox type="tip" title="Fleet Managers">
-        We offer priority service and fleet accounts for businesses with multiple vehicles. <Link to="/get-quote" className="text-primary hover:underline">Contact us</Link> to set up an account.
+        Running several box trucks? <Link to="/get-a-quote" className="text-primary hover:underline">Contact us</Link> to talk through your vehicles and how often you need service.
       </CalloutBox>
     </BlogPostTemplate>
   );

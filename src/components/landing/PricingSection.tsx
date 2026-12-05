@@ -83,7 +83,7 @@ const PricingSection = () => {
         </div>
 
         <div className="mt-6 text-center">
-          <p className="text-muted-foreground mb-4">Get an instant quote — we&apos;ll quote your specific tow in under 60 seconds. No obligation.</p>
+          <p className="text-muted-foreground mb-4">Call for a quote on your specific tow. No obligation.</p>
           <a href={PRIMARY_DISPATCH_TEL_HREF}>
             <Button size="lg" className="bg-primary hover:bg-primary/90">
               <Phone className="w-4 h-4 mr-2" />

@@ -24,7 +24,7 @@ const blogData: BlogPostData = {
   primaryKeyword: 'towing cost San Francisco',
   secondaryKeywords: ['SF tow fees', 'towing rates Bay Area', 'how much does towing cost', 'tow truck prices SF'],
   category: 'Education',
-  author: 'Heavy Tow Pro Team',
+  author: 'Heavy Haulers Team',
   publishDate: '2025-10-08',
   dateModified: '2025-10-08',
   excerpt: 'Understand the true cost of towing in San Francisco with our comprehensive 2025 price guide covering city impounds, private towing, and hidden fees.',
@@ -80,7 +80,7 @@ const TowingCostSanFrancisco = () => {
       <MidArticleCTA />
 
       <SectionHeading id="private-towing-rates">Private Towing Rates</SectionHeading>
-      <p>Private towing services like <Link to="/services" className="text-primary hover:underline">Heavy Tow Pro</Link> offer competitive rates for voluntary towing.</p>
+      <p>Private towing services like <Link to="/services" className="text-primary hover:underline">Heavy Haulers</Link> offer competitive rates for voluntary towing.</p>
       <TwoColumnGrid items={[
         { title: 'Light Duty (Cars)', content: '$150-$250' },
         { title: 'Medium Duty (Box Trucks)', content: '$250-$450' },

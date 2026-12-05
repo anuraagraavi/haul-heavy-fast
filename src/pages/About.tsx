@@ -168,7 +168,7 @@ const About = () => {
                     <ul className="text-sm text-muted-foreground space-y-1">
                       <li>• Fleet-grade towing</li>
                       <li>• Long-distance jobs</li>
-                      <li>• Corporate contracts</li>
+                      <li>• Commercial and fleet vehicles</li>
                       <li>• Heavy equipment transport</li>
                     </ul>
                   </div>

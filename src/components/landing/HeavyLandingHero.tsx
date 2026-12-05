@@ -59,17 +59,17 @@ const HeavyLandingHero = () => {
           {/* Main headline */}
           <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-3 leading-tight">
             <span className="text-white">
-              Bay Area&apos;s #1 Semi Truck Towing.
+              Semi Truck Towing in the Bay Area.
             </span>{" "}
             <span className="bg-gradient-primary bg-clip-text text-transparent">
-              75+ Ton Heavy Recovery.
+              Heavy Duty Recovery, 24/7.
             </span>
           </h1>
 
           {/* Subheadline from Campaign 2 hero */}
           <p className="text-lg md:text-xl text-white/90 mb-4 max-w-3xl mx-auto">
-            Semi-truck, 18-wheeler &amp; heavy equipment recovery — fleet contracts, rotator
-            service, 5 Bay Area counties. Built for fleet managers, logistics coordinators,
+            Semi-truck, 18-wheeler &amp; heavy equipment recovery across
+            5 Bay Area counties. Built for fleet managers, logistics coordinators,
             and construction firms who can&apos;t afford downtime.
           </p>
 
@@ -101,7 +101,7 @@ const HeavyLandingHero = () => {
             <div className="flex items-center gap-2 bg-card/20 backdrop-blur-sm rounded-lg px-4 py-2">
               <Shield className="w-5 h-5 text-secondary" />
               <span className="text-white font-medium text-sm">
-                DOT / CTTA / ITRA Certified
+                Light to Heavy Duty
               </span>
             </div>
             <div className="flex items-center gap-2 bg-card/20 backdrop-blur-sm rounded-lg px-4 py-2">
@@ -149,19 +149,10 @@ const HeavyLandingHero = () => {
           {/* Capability trust chips */}
           <div className="flex flex-wrap justify-center gap-3">
             <span className="px-4 py-2.5 rounded-full bg-white/10 text-white text-sm font-medium">
-              75+ Tons Rotator Capacity
-            </span>
-            <span className="px-4 py-2.5 rounded-full bg-white/10 text-white text-sm font-medium">
               Rotator Fleet On Call
             </span>
             <span className="px-4 py-2.5 rounded-full bg-white/10 text-white text-sm font-medium">
-              DOT Compliant
-            </span>
-            <span className="px-4 py-2.5 rounded-full bg-white/10 text-white text-sm font-medium">
-              CTTA + ITRA Certified
-            </span>
-            <span className="px-4 py-2.5 rounded-full bg-white/10 text-white text-sm font-medium">
-              SLA Contracts Available
+              Heavy Equipment Transport
             </span>
             <span className="px-4 py-2.5 rounded-full bg-white/10 text-white text-sm font-medium">
               24/7 Commercial Dispatch

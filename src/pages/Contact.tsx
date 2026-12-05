@@ -128,7 +128,7 @@ const Contact = () => {
     {
       icon: Mail,
       title: "Email Support",
-      description: "General inquiries and fleet contracts",
+      description: "General and commercial inquiries",
       action: "mailto:dispatch@heavytowpro.com",
       label: "dispatch@heavytowpro.com",
       urgent: false
@@ -145,22 +145,22 @@ const Contact = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>{`Contact Heavy Tow Pro - 24/7 Emergency Towing San Francisco Bay Area | Call ${PRIMARY_DISPATCH_PHONE_DISPLAY}`}</title>
-        <meta name="description" content="Contact Heavy Tow Pro for immediate 24/7 emergency towing, commercial fleet services, and professional vehicle recovery throughout San Francisco, San Mateo, Alameda, Santa Clara, and San Joaquin counties." />
-        <meta name="keywords" content="contact emergency towing San Francisco, 24/7 towing dispatch Bay Area, Heavy Tow Pro contact information, professional towing company San Francisco, fleet towing contracts, emergency roadside assistance contact" />
+        <title>{`Contact Heavy Haulers - 24/7 Emergency Towing San Francisco Bay Area | Call ${PRIMARY_DISPATCH_PHONE_DISPLAY}`}</title>
+        <meta name="description" content="Contact Heavy Haulers for immediate 24/7 emergency towing, commercial fleet services, and professional vehicle recovery throughout San Francisco, San Mateo, Alameda, Santa Clara, and San Joaquin counties." />
+        <meta name="keywords" content="contact emergency towing San Francisco, 24/7 towing dispatch Bay Area, Heavy Haulers contact information, professional towing company San Francisco, fleet towing contracts, emergency roadside assistance contact" />
         <link rel="canonical" href="https://heavytowpro.com/contact" />
         
         {/* Open Graph tags */}
-        <meta property="og:title" content="Contact Heavy Tow Pro - 24/7 Towing Services San Francisco" />
-        <meta property="og:description" content="Contact Heavy Tow Pro for professional towing services in San Francisco Bay Area. 24/7 emergency dispatch, fleet contracts, and transparent pricing." />
+        <meta property="og:title" content="Contact Heavy Haulers - 24/7 Towing Services San Francisco" />
+        <meta property="og:description" content="Contact Heavy Haulers for professional towing services in San Francisco Bay Area. 24/7 emergency dispatch and transparent pricing." />
         <meta property="og:url" content="https://heavytowpro.com/contact" />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_US" />
         
         {/* Twitter Card tags */}
         <meta name="twitter:card" content="summary" />
-        <meta name="twitter:title" content="Contact Heavy Tow Pro - 24/7 Towing Services San Francisco" />
-        <meta name="twitter:description" content="Contact Heavy Tow Pro for professional towing services in San Francisco Bay Area. 24/7 emergency dispatch available." />
+        <meta name="twitter:title" content="Contact Heavy Haulers - 24/7 Towing Services San Francisco" />
+        <meta name="twitter:description" content="Contact Heavy Haulers for professional towing services in San Francisco Bay Area. 24/7 emergency dispatch available." />
         
         {/* Local business geo-targeting */}
         <meta name="geo.region" content="US-CA" />
@@ -175,7 +175,7 @@ const Contact = () => {
             "@type": "ContactPage",
             "mainEntity": {
               "@type": "LocalBusiness",
-              "name": "Heavy Tow Pro",
+              "name": "Heavy Haulers",
               "description": "Professional 24/7 emergency towing and recovery services in San Francisco Bay Area",
               "url": "https://heavytowpro.com",
               "telephone": PRIMARY_DISPATCH_E164,
@@ -203,13 +203,8 @@ const Contact = () => {
               ],
               "serviceType": ["Emergency Towing", "Heavy Duty Towing", "Light Duty Towing", "Medium Duty Towing", "Fleet Services", "Vehicle Recovery"],
               "openingHours": "Mo-Su 00:00-24:00",
-              "paymentAccepted": ["Cash", "Credit Card", "Insurance", "Fleet Contract"],
-              "priceRange": "$$",
-              "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.8",
-                "reviewCount": "150"
-              }
+              "paymentAccepted": ["Cash", "Credit Card", "Insurance"],
+              "priceRange": "$$"
             }
           })}
         </script>
@@ -225,7 +220,7 @@ const Contact = () => {
                 "position": 1,
                 "item": {
                   "@id": "https://heavytowpro.com",
-                  "name": "Heavy Tow Pro"
+                  "name": "Heavy Haulers"
                 }
               },
               {
@@ -249,12 +244,12 @@ const Contact = () => {
               <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
                 Contact
                 <span className="bg-gradient-primary bg-clip-text text-transparent ml-2">
-                  Heavy Tow Pro
+                  Heavy Haulers
                 </span>
               </h1>
               <p className="text-xl text-muted-foreground leading-relaxed mb-8">
                 Need immediate help? Call our main Bay Area line or your nearest hub below. For general inquiries,
-                fleet contracts, or to schedule non-emergency services, we&apos;re here to help.
+                commercial work, or to schedule non-emergency services, we&apos;re here to help.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
                 <Button variant="hero" size="lg" asChild>
@@ -354,7 +349,7 @@ const Contact = () => {
               <div>
                 <h2 className="text-3xl font-bold text-foreground mb-6">Send Us a Message</h2>
                 <p className="text-muted-foreground mb-8">
-                  Use this form for general inquiries, fleet contracts, or to schedule non-emergency services. 
+                  Use this form for general inquiries, commercial work, or to schedule non-emergency services. 
                   For immediate assistance, please call your area's dispatch line.
                 </p>
                 
@@ -493,18 +488,9 @@ const Contact = () => {
               <h2 className="text-3xl font-bold text-foreground mb-6 text-center">Fleet Inquiries</h2>
               <div className="bg-card border border-border rounded-xl p-8">
                 <p className="text-muted-foreground mb-6 text-center">
-                  Looking for fleet contracts or commercial towing agreements? We offer:
+                  Need towing for several business vehicles or repeat work? Email us the
+                  vehicles, locations and how often you need service, and we will talk it through.
                 </p>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-                  <ul className="text-muted-foreground space-y-2">
-                    <li>• Priority dispatch for business vehicles</li>
-                    <li>• Volume pricing for fleet operations</li>
-                  </ul>
-                  <ul className="text-muted-foreground space-y-2">
-                    <li>• Service level agreements (SLAs)</li>
-                    <li>• Dedicated account management</li>
-                  </ul>
-                </div>
                 <div className="text-center">
                   <Button variant='outline' size='lg' asChild>
                     <a href='mailto:dispatch@heavytowpro.com'>

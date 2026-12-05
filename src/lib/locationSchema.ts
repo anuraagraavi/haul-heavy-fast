@@ -41,12 +41,6 @@ export function buildLocationSchemaJsonLd(params: {
         },
       };
 
-  const reviews = data.testimonials.map((t) => ({
-    "@type": "Review",
-    author: { "@type": "Person", name: t.name },
-    reviewRating: { "@type": "Rating", ratingValue: t.rating, bestRating: 5 },
-    reviewBody: t.quote,
-  }));
 
   const orgId = `${canonicalUrl}#localBusiness`;
 
@@ -56,20 +50,13 @@ export function buildLocationSchemaJsonLd(params: {
       {
         "@type": ["LocalBusiness", "AutomotiveBusiness", "EmergencyService"],
         "@id": orgId,
-        name: "Heavy Tow Pro",
+        name: "Heavy Haulers",
+        alternateName: "H&H Towing",
         url: canonicalUrl,
         telephone,
         priceRange: "$$",
         image: imageUrls,
         serviceType: SERVICE_TYPES,
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: data.aggregateRating.ratingValue,
-          reviewCount: data.aggregateRating.reviewCount,
-          bestRating: 5,
-          worstRating: 1,
-        },
-        review: reviews,
         openingHoursSpecification: [
           {
             "@type": "OpeningHoursSpecification",
