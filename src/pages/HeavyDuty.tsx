@@ -119,7 +119,7 @@ const HeavyDuty = () => {
             "description": "Professional heavy-duty towing for semi-trucks, construction equipment, and commercial vehicles in San Francisco Bay Area",
             "provider": {
               "@type": "LocalBusiness",
-              "name": "Heavy Haulers San Francisco",
+              "name": "Heavy Haulers",
               "telephone": PRIMARY_DISPATCH_E164,
               "address": {
                 "@type": "PostalAddress",

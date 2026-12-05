@@ -113,10 +113,10 @@ const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
           <div className="flex items-center space-x-2">
-            <TransitionLink to="/" title="Heavy Haulers Transport Co." aria-label="Heavy Haulers San Francisco homepage">
+            <TransitionLink to="/" title="Heavy Haulers Transport Co." aria-label="Heavy Haulers homepage">
               <img
                 src="/lovable-uploads/a43ad238-af3b-47a8-962f-32c9da2fc727.png"
-                alt="Heavy Haulers San Francisco professional towing company logo"
+                alt="Heavy Haulers towing company logo"
                 className="h-10 w-auto"
                 width={160}
                 height={40}

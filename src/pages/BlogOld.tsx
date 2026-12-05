@@ -73,7 +73,7 @@ const Blog = () => {
   return (
     <>
       <Helmet>
-        <title>Towing Blog & Guides | Heavy Haulers San Francisco</title>
+        <title>Towing Blog & Guides | Heavy Haulers</title>
         <meta name="description" content="Expert towing advice, emergency guides, and fleet management tips from Heavy Haulers. Stay informed with our professional insights and local knowledge." />
         <meta name="keywords" content="towing blog, emergency guides, vehicle care, fleet advice, San Francisco towing tips" />
         <link rel="canonical" href={absoluteUrl("/blog")} />

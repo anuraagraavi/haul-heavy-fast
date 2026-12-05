@@ -41,7 +41,7 @@ const BlogTemplate = ({
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>{title} | Heavy Haulers San Francisco</title>
+        <title>{title} | Heavy Haulers</title>
         <meta name="description" content={description} />
         <meta name="keywords" content={keywords} />
         <link rel="canonical" href={canonicalUrl} />
@@ -67,7 +67,7 @@ const BlogTemplate = ({
             },
             "publisher": {
               "@type": "Organization",
-              "name": "Heavy Haulers San Francisco",
+              "name": "Heavy Haulers",
               "url": "https://heavytowpro.com"
             },
             "datePublished": publishDate,

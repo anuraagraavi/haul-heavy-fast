@@ -29,7 +29,7 @@ const Index = () => {
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    name: "Heavy Haulers San Francisco",
+    name: "Heavy Haulers",
     description:
       "Professional towing and recovery services in the San Francisco Bay Area and Central Valley (Stockton). Eight official dispatch hubs, 24/7 emergency response.",
     url: "https://heavytowpro.com",
@@ -152,16 +152,16 @@ const Index = () => {
         <link rel="canonical" href="https://heavytowpro.com/" />
         
         {/* Enhanced Open Graph tags */}
-        <meta property="og:title" content="Heavy Haulers San Francisco - Professional Towing & Recovery Services" />
+        <meta property="og:title" content="Heavy Haulers | Towing &amp; Recovery in the San Francisco Bay Area" />
         <meta property="og:description" content="Professional 24/7 towing services in San Francisco Bay Area. Light, medium & heavy-duty towing with transparent pricing and fast response." />
         <meta property="og:url" content="https://heavytowpro.com/" />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_US" />
-        <meta property="og:site_name" content="Heavy Haulers San Francisco" />
+        <meta property="og:site_name" content="Heavy Haulers" />
         
         {/* Twitter Card tags */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Heavy Haulers San Francisco - Professional Towing Services" />
+        <meta name="twitter:title" content="Heavy Haulers | Towing &amp; Recovery in the San Francisco Bay Area" />
         <meta name="twitter:description" content="24/7 professional towing services in San Francisco Bay Area. Emergency response, transparent pricing." />
         
         {/* Local business geo-targeting */}

@@ -22,6 +22,7 @@ const HOMEPAGE_ONLY_TITLES = new Set([
   "Heavy Haulers San Francisco - 24/7 Towing & Recovery | Bay Area",
   "Heavy Haulers - Professional Towing Services | San Francisco Bay Area",
   "Heavy Haulers San Francisco - Professional Towing & Recovery Services | Bay Area 24/7",
+  "Heavy Haulers | Towing & Recovery in the San Francisco Bay Area",
 ]);
 
 function toTitleFromSlug(slug) {

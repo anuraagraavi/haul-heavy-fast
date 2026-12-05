@@ -50,7 +50,7 @@ const Services = () => {
       "Complete towing services in San Francisco Bay Area: light-duty car towing, medium-duty truck recovery, heavy-duty equipment transport",
     provider: {
       "@type": "LocalBusiness",
-      name: "Heavy Haulers San Francisco",
+      name: "Heavy Haulers",
       telephone: PRIMARY_DISPATCH_E164,
       url: "https://heavytowpro.com",
       address: {
@@ -125,7 +125,7 @@ const Services = () => {
         position: 1,
         item: {
           "@id": "https://heavytowpro.com",
-          name: "Heavy Haulers San Francisco",
+          name: "Heavy Haulers",
         },
       },
       {

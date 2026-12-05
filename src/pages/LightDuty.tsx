@@ -108,7 +108,7 @@ const LightDuty = () => {
             "description": "Professional car towing and light-duty vehicle services in San Francisco Bay Area",
             "provider": {
               "@type": "LocalBusiness", 
-              "name": "Heavy Haulers San Francisco",
+              "name": "Heavy Haulers",
               "telephone": PRIMARY_DISPATCH_E164,
               "address": {
                 "@type": "PostalAddress",

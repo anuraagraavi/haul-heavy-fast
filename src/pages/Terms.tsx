@@ -7,7 +7,7 @@ const Terms = () => {
   return (
     <>
       <Helmet>
-        <title>Terms of Service | Heavy Haulers San Francisco</title>
+        <title>Terms of Service | Heavy Haulers</title>
         <meta name="description" content="Terms of service for Heavy Haulers towing company. Review our service agreements, policies, and customer obligations." />
         <link rel="canonical" href={absoluteUrl("/terms")} />
       </Helmet>

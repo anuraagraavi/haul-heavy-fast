@@ -92,7 +92,7 @@ const Sitemap = () => {
   return (
     <>
       <Helmet>
-        <title>HTML Sitemap | Heavy Haulers San Francisco</title>
+        <title>HTML Sitemap | Heavy Haulers</title>
         <meta name="description" content="Complete sitemap of Heavy Haulers website. Find all pages including services, locations, resources, and contact information." />
         <meta name="robots" content="noindex, follow" />
       </Helmet>

@@ -51,7 +51,7 @@ const StructuredData = ({ type, data }: StructuredDataProps) => {
           },
           publisher: {
             "@type": "Organization",
-            name: "Heavy Haulers San Francisco",
+            name: "Heavy Haulers",
             url: "https://heavytowpro.com",
           },
           datePublished: data.datePublished,
@@ -66,7 +66,7 @@ const StructuredData = ({ type, data }: StructuredDataProps) => {
         return {
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
-          name: "Heavy Haulers San Francisco",
+          name: "Heavy Haulers",
           description:
             "Professional towing and recovery services in San Francisco Bay Area",
           url: "https://heavytowpro.com",
@@ -94,7 +94,7 @@ const StructuredData = ({ type, data }: StructuredDataProps) => {
           description: data.description,
           provider: {
             "@type": "Organization",
-            name: "Heavy Haulers San Francisco",
+            name: "Heavy Haulers",
           },
           serviceType: data.serviceType,
           areaServed: data.areaServed,

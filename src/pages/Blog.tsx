@@ -88,7 +88,7 @@ const BlogNew = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Heavy Haulers Blog - Towing Industry Insights & Expert Guides | San Francisco Bay Area</title>
-        <meta name="description" content="Expert insights on towing, heavy hauling, and fleet management. Stay informed with the latest industry news, safety tips, and best practices from Heavy Haulers San Francisco." />
+        <meta name="description" content="Expert insights on towing, heavy hauling, and fleet management. Stay informed with the latest industry news, safety tips, and best practices from Heavy Haulers." />
         <meta name="keywords" content="towing blog San Francisco, heavy hauling insights, fleet management tips, towing industry news, emergency towing guides, Bay Area towing experts" />
         <link rel="canonical" href="https://heavytowpro.com/blog" />
         
@@ -108,7 +108,7 @@ const BlogNew = () => {
             "url": "https://heavytowpro.com/blog",
             "publisher": {
               "@type": "Organization",
-              "name": "Heavy Haulers San Francisco",
+              "name": "Heavy Haulers",
               "url": "https://heavytowpro.com"
             },
             "inLanguage": "en-US"

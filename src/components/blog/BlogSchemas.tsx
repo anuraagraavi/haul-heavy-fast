@@ -43,7 +43,7 @@ const BlogSchemas = ({ data }: BlogSchemasProps) => {
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Heavy Haulers San Francisco",
+      "name": "Heavy Haulers",
       "url": "https://heavytowpro.com",
       "logo": {
         "@type": "ImageObject",
@@ -93,8 +93,8 @@ const BlogSchemas = ({ data }: BlogSchemasProps) => {
   return (
     <Helmet>
       {/* Primary Meta Tags */}
-      <title>{data.metaTitle} | Heavy Haulers San Francisco</title>
-      <meta name="title" content={`${data.metaTitle} | Heavy Haulers San Francisco`} />
+      <title>{data.metaTitle} | Heavy Haulers</title>
+      <meta name="title" content={`${data.metaTitle} | Heavy Haulers`} />
       <meta name="description" content={data.metaDescription} />
       <meta name="keywords" content={[data.primaryKeyword, ...data.secondaryKeywords].join(', ')} />
       <link rel="canonical" href={data.canonicalUrl} />
@@ -107,7 +107,7 @@ const BlogSchemas = ({ data }: BlogSchemasProps) => {
       <meta property="og:image" content={absoluteImageUrl} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
-      <meta property="og:site_name" content="Heavy Haulers San Francisco" />
+      <meta property="og:site_name" content="Heavy Haulers" />
       <meta property="article:published_time" content={formatISO8601(data.publishDate)} />
       <meta property="article:modified_time" content={formatISO8601(data.dateModified || data.publishDate)} />
       <meta property="article:author" content={data.author} />

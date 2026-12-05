@@ -176,7 +176,7 @@ const GetQuote = () => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Free Towing Quote San Francisco | Heavy Haulers Bay Area</title>
-        <meta name="description" content="Get a free, transparent towing quote in San Francisco Bay Area. No hidden fees, fast response within 15 minutes. Light, medium, and heavy-duty towing quotes available 24/7." />
+        <meta name="description" content="Get a free, transparent towing quote in San Francisco Bay Area. No hidden fees. Light, medium and heavy duty towing quotes available 24/7 from Heavy Haulers." />
         <meta name="keywords" content="free towing quote San Francisco, towing price estimate Bay Area, transparent towing pricing, emergency towing quote, heavy duty towing quote, commercial towing estimate" />
         <link rel="canonical" href="https://heavytowpro.com/get-a-quote" />
         
@@ -205,7 +205,7 @@ const GetQuote = () => {
             "description": "Free, transparent towing quotes for San Francisco Bay Area",
             "provider": {
               "@type": "LocalBusiness",
-              "name": "Heavy Haulers San Francisco",
+              "name": "Heavy Haulers",
               "telephone": PRIMARY_DISPATCH_E164,
               "address": {
                 "@type": "PostalAddress",
