@@ -13,3 +13,5 @@
 - Prerendered dist/index.html ("/") carries no canonical or og:url. Why: hosting serves it as the fallback for unknown URLs, which must not claim to be the homepage.
 - Sitemap lastmod only from real content dates (blog publish or rewrite dates); generators never stamp the build date. scripts/sitemap.test.cjs guards routes, host and noindex pages. Why: lastmod must mean a content change.
 - Use react-helmet-async everywhere, never react-helmet. Why: mixing the two duplicates head tags.
+- During prerender, main.tsx swaps requestAnimationFrame for setTimeout. Why: headless tabs throttle rAF and Helmet writes head tags in rAF, so pages shipped fallback titles.
+- scripts/prerender.test.cjs (run after build) gates raw metadata, brand labels and held claims; .lovable/claim-register.md lists held claims. Why: unverified claims must not return silently.
