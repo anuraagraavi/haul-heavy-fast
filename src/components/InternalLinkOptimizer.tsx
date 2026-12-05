@@ -71,7 +71,7 @@ const allInternalLinks: InternalLink[] = [
     category: "conversion"
   },
   {
-    title: "Contact Heavy Haulers San Francisco",
+    title: "Contact Heavy Haulers",
     description: "24/7 emergency dispatch and professional towing services contact information.",
     href: "/contact",
     category: "contact"

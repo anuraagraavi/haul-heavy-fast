@@ -140,7 +140,7 @@ export default function BlogWidget() {
             Latest Towing <span className="bg-gradient-primary bg-clip-text text-transparent">Insights</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Stay informed with expert advice, safety tips, and industry insights from Heavy Haulers San Francisco.
+            Stay informed with expert advice, safety tips, and industry insights from Heavy Haulers.
           </p>
         </div>
 

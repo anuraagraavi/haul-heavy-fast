@@ -62,11 +62,10 @@ const ThankYou = () => {
       case "quick-quote-c2":
         return {
           title: "Quote Request Received",
-          message: "Thank you for your quote request! Our team is reviewing your information and will provide a detailed estimate within 15 minutes during business hours.",
+          message: "Thank you for your quote request! Our team is reviewing your information and will contact you shortly with a detailed estimate.",
           nextSteps: [
             "Our dispatch team is reviewing your request",
             "You'll receive a detailed quote via phone or email",
-            "Average response time: 15 minutes",
             "For urgent needs, call us directly",
           ],
         };

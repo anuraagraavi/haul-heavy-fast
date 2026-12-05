@@ -8,3 +8,9 @@ Search Console figures were supplied by the owner through 3 Dec 2026. Page, coun
 - 2026-12-05: Phase 1 committed in preview, not yet published (raw metadata fix, brand labels, claim removals, quote link fix). Record the publish time here when published.
 - 2026-12-05: Owner confirmed the displayed testimonials are genuine. Kept testimonial names and quotes, removed all visible ratings and review counts, deleted unused rating data, and removed a fleet contract testimonial whose terms remain unconfirmed. Deleted `/dg-seo-report`, its route and active references. Preview only, not published.
 - 2026-12-05: Approved final polish in preview only: shortened the Not Found title to the approved brand, removed Instant Pricing from the quote document and social titles, and removed the decorative five star cluster from Final CTA. Documented the owner accepted homepage raw canonical exception and corrected the sitemap count explanation. Not published; Phase 2 not started.
+
+## 2026-12-05 Phase 1 close-out (preview)
+- "Heavy Haulers San Francisco" business name changed to "Heavy Haulers" in Terms, Privacy, HTML sitemap, blog widget and the services contact card.
+- Quote turnaround promises removed: GetQuote toast ("We'll get back to you within 15 minutes"), quote info line ("Most quotes processed within 15 minutes during business hours"), form note ("Get your detailed quote within 15 minutes"); ThankYou message and "Average response time: 15 minutes" step. Replaced with wording that makes no time promise.
+- prerender.test.cjs now holds 15 minute quote turnaround, the brand variant and Instant Pricing.
+- Not changed, awaiting owner: "rotator fleet" (heavy duty), "15 to 30 minute response" (light duty).

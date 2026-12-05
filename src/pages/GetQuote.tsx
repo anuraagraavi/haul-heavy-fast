@@ -140,7 +140,7 @@ const GetQuote = () => {
       }
       toast({
         title: "Quote Request Submitted!",
-        description: "We'll get back to you within 15 minutes. Check your email for confirmation.",
+        description: "We will contact you shortly to confirm your quote. Check your email for confirmation.",
       });
       navigate('/thank-you?type=quote');
     } catch (error) {
@@ -163,7 +163,7 @@ const GetQuote = () => {
     {
       icon: Clock,
       title: "Fast Response",
-      description: "Most quotes processed within 15 minutes during business hours."
+      description: "Our team reviews each request and contacts you to confirm the quote."
     },
     {
       icon: Shield,
@@ -512,7 +512,7 @@ const GetQuote = () => {
                       <div className="w-6 h-6 bg-primary rounded-full flex items-center justify-center text-white text-sm font-bold">3</div>
                       <div>
                         <p className="text-sm font-medium text-foreground">Receive Quote</p>
-                        <p className="text-xs text-muted-foreground">Get your detailed quote within 15 minutes</p>
+                        <p className="text-xs text-muted-foreground">We will contact you to confirm your quote</p>
                       </div>
                     </div>
                   </div>

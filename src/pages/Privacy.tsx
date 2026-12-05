@@ -152,7 +152,7 @@ const Privacy = () => {
                       If you have questions about this privacy policy, please contact us:
                     </p>
                     <div className="space-y-2 text-muted-foreground">
-                      <p>Heavy Haulers San Francisco</p>
+                      <p>Heavy Haulers</p>
                       <p>Email: dispatch@heavytowpro.com</p>
                       <p>Phone: {PRIMARY_DISPATCH_PHONE_DISPLAY}</p>
                       <p>Address: 351 Industrial Way, Brisbane, CA 94005</p>

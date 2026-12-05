@@ -102,6 +102,9 @@ const HELD = [
   [/fleet contracts?\b|corporate contracts?\b/i, 'fleet contract'],
   [/priority dispatch/i, 'priority dispatch'],
   [/arrive (with)?in 15|towing in 15 minutes|respond within 15/i, '15 minutes as arrival'],
+  [/quotes? (?:processed )?within 15 minutes|get back to you within 15|estimate within 15 minutes/i, '15 minute quote turnaround'],
+  [/Heavy Haulers San Francisco/, 'unapproved brand variant'],
+  [/Instant Pricing/i, 'instant pricing'],
 ];
 // Blog articles are reviewed separately in the claim register; this gate covers service,
 // landing, city, county and core pages.

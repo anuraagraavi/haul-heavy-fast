@@ -24,7 +24,7 @@ const Sitemap = () => {
     {
       category: "Main Pages",
       pages: [
-        { name: "Home", url: "/", description: "Heavy Haulers San Francisco homepage" },
+        { name: "Home", url: "/", description: "Heavy Haulers homepage" },
         { name: "About Us", url: "/about", description: "Learn about our company and mission" },
         { name: "Get a Quote", url: "/get-a-quote", description: "Request a free towing quote" },
         { name: "Contact Us", url: "/contact", description: "Contact information and inquiry form" }
