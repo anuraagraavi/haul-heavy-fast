@@ -28,7 +28,10 @@ const slugTitle = (r) => r.split('/').pop().split('-').filter(Boolean).map((w) =
 
 const built = existsSync(join(DIST, 'index.html'));
 
-test('build output exists', { skip: !built && 'run npm run build first' }, () => {});
+// Missing build output must fail the run, not pass it with skipped checks.
+test('build output exists', () => {
+  assert.ok(built, 'dist/index.html not found: run npm run build before this suite');
+});
 
 test('every sitemap route has its own title and one real description', { skip: !built }, () => {
   const bad = [];
