@@ -10,3 +10,25 @@
 1.8 Legacy sitemap.xml: unchanged. Owner to check Search Console Sitemaps for which files are submitted.
 
 Verification update: 27 robots, sitemap and testimonial tests pass. Browser checks at 390 px confirmed the removed URL shows Page Not Found with no report text or report links; homepage, light/medium landing and San Jose testimonials show genuine customer names and quotes with zero star icons or rating labels and no horizontal overflow. Desktop homepage at 1280 px also shows no stars or overflow. No browser page errors occurred in the completed city and desktop checks. Production removal is not verified; it requires publish.
+
+## Owner accepted exception and sitemap reconciliation (5 Dec 2026)
+
+The owner accepted the homepage raw canonical exception as a hosting limitation. `dist/index.html` is the shared static fallback for `/` and unknown paths. Raw `/` therefore intentionally has no canonical or `og:url`; rendered `/` has the self canonical `https://heavytowpro.com/`. Raw unknown routes have no homepage canonical, and rendered unknown routes have no canonical plus `noindex, nofollow`. Dedicated prerendered pages retain raw and rendered metadata parity. Raw and rendered metadata parity has only this documented homepage raw fallback exception. This is not a claim that the homepage raw response contains a canonical.
+
+The earlier 129/130 explanation was a count/transcription error, not a mismatch in the live XML. Production sitemap reconciliation accepted by the owner: 6 page URLs + 13 service URLs + 31 location URLs + 79 blog URLs = 129 unique indexable URLs, with zero duplicates. `/locations` appears only in `sitemap-locations.xml`. `/sitemap` is an HTML utility page with `noindex, follow` and is excluded from XML sitemaps. Legacy `sitemap.xml` contains the same 129 unique URLs.
+
+## Approved final polish (preview only; not published)
+
+| Item | Before | After |
+| --- | --- | --- |
+| Not Found document title | `Page Not Found (404) \| Heavy Haulers San Francisco` | `Page Not Found (404) \| Heavy Haulers` |
+| Quote document title | `Free Towing Quote San Francisco - Instant Pricing \| Heavy Haulers Bay Area` | `Free Towing Quote San Francisco \| Heavy Haulers Bay Area` |
+| Quote Open Graph title | `Free Towing Quote San Francisco - Instant Pricing \| Heavy Haulers` | `Free Towing Quote San Francisco \| Heavy Haulers Bay Area` |
+| Quote Twitter title | `Free Towing Quote San Francisco - Instant Pricing` | `Free Towing Quote San Francisco \| Heavy Haulers Bay Area` |
+| Final CTA decorative rating | Five decorative star icons | Cluster and unused Star import removed; all other Final CTA content preserved |
+
+Changed website files: `src/pages/NotFound.tsx`, `src/pages/GetQuote.tsx`, `src/components/landing/FinalCTA.tsx`. No forms, analytics, URLs, phone numbers, descriptions, canonicals, testimonials, routes, hosting settings, or other page content changed.
+
+Preview verification on 5 Dec 2026: all 27 robots, sitemap and testimonial tests passed. At 390 px, `/get-a-quote` rendered the exact three new titles above, retained `https://heavytowpro.com/get-a-quote` as its only canonical, contained no Instant Pricing metadata, and had no horizontal overflow. `/towing-services` rendered zero star icons in Final CTA while retaining its heading, two action links and four reassurance items. A random nonexistent URL rendered `Page Not Found (404) | Heavy Haulers`, one `noindex, nofollow` directive, no canonical and the Page Not Found view. Rendered `/` retained its self canonical. The development server returned HTTP 200 with no raw canonical for both `/` and the random path; this is preview development server evidence, not production prerender evidence. No browser page errors occurred on the completed checks. Quote, Final CTA and Not Found had no horizontal overflow. The known homepage animation overflow remained at 390 px and was not changed because it is outside this approved scope.
+
+The latest preview build check passed. `scripts/prerender.test.cjs` was not run because fresh local `dist` output was not available. Production raw and rendered checks for the homepage, quote page, Not Found page and representative prerendered pages remain pending owner publication. Phase 1 is not reported as fully production verified, and Phase 2 has not started.

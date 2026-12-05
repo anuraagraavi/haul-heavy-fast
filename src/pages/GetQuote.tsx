@@ -175,20 +175,20 @@ const GetQuote = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Free Towing Quote San Francisco - Instant Pricing | Heavy Haulers Bay Area</title>
+        <title>Free Towing Quote San Francisco | Heavy Haulers Bay Area</title>
         <meta name="description" content="Get a free, transparent towing quote in San Francisco Bay Area. No hidden fees, fast response within 15 minutes. Light, medium, and heavy-duty towing quotes available 24/7." />
         <meta name="keywords" content="free towing quote San Francisco, towing price estimate Bay Area, transparent towing pricing, emergency towing quote, heavy duty towing quote, commercial towing estimate" />
         <link rel="canonical" href="https://heavytowpro.com/get-a-quote" />
         
         {/* Open Graph tags */}
-        <meta property="og:title" content="Free Towing Quote San Francisco - Instant Pricing | Heavy Haulers" />
+        <meta property="og:title" content="Free Towing Quote San Francisco | Heavy Haulers Bay Area" />
         <meta property="og:description" content="Get transparent, upfront towing pricing in San Francisco Bay Area. No hidden fees, fast quotes, professional service." />
         <meta property="og:url" content="https://heavytowpro.com/get-a-quote" />
         <meta property="og:type" content="website" />
         
         {/* Twitter Card tags */}
         <meta name="twitter:card" content="summary" />
-        <meta name="twitter:title" content="Free Towing Quote San Francisco - Instant Pricing" />
+        <meta name="twitter:title" content="Free Towing Quote San Francisco | Heavy Haulers Bay Area" />
         <meta name="twitter:description" content="Get transparent towing quotes in San Francisco Bay Area. No hidden fees, professional service." />
         
         {/* Local business geo-targeting */}

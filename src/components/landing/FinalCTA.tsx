@@ -1,4 +1,4 @@
-import { Phone, Star, ArrowRight } from "lucide-react";
+import { Phone, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { PRIMARY_DISPATCH_PHONE_DISPLAY, PRIMARY_DISPATCH_TEL_HREF } from "@/data/screenshotDispatchHubs";
@@ -87,13 +87,6 @@ const FinalCTA = ({
             ))}
           </ul>
 
-          <div className="flex flex-wrap justify-center gap-4 items-center">
-            <div className="flex items-center gap-1">
-              {[...Array(5)].map((_, i) => (
-                <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
-              ))}
-            </div>
-          </div>
         </div>
       </div>
     </section>

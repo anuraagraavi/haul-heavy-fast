@@ -104,6 +104,8 @@ Phase 2 depends on correct raw metadata (1.2) and the claim register (1.4). Phas
 ### Phase 1 exit gate
 As written in the owner's brief: raw and rendered metadata agree with tests covering the defect; canonicals, robots, redirects, sitemaps consistent; high risk claims removed or held; unknown route decision documented; no valid route lost; tests pass; production verified after owner publishes.
 
+Owner approved exception on 5 Dec 2026: the shared raw `dist/index.html` fallback intentionally omits the homepage canonical and `og:url` so unknown paths do not inherit them. Rendered `/` retains its self canonical; rendered unknown routes retain `noindex, nofollow` and no canonical. Raw and rendered parity therefore has this homepage raw fallback exception only. The accepted live sitemap reconciliation is 129 unique indexable URLs across four child sitemaps, zero duplicates, `/locations` only in the locations sitemap, and `/sitemap` excluded as `noindex, follow`. The earlier 129/130 wording was a count/transcription error, not a live XML mismatch.
+
 ## Phase 2 summary (detailed after gate 1)
 Keyword to page map (or "mapping unknown" without query by page data); distinct roles for `/towing-services` vs flatbed landing page and `/towing-san-mateo` vs `/locations/san-mateo-county` with no merges without history review; heavy duty page improvements using client photos with factual alt text; reduce repeated city and county boilerplate; hub and number alignment only with owner hub data; internal links; blog accuracy review by topic; raw plus rendered verification on every changed page.
 

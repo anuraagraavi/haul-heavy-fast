@@ -19,7 +19,7 @@ const NotFound = () => {
   return (
     <>
       <Helmet>
-        <title>Page Not Found (404) | Heavy Haulers San Francisco</title>
+        <title>Page Not Found (404) | Heavy Haulers</title>
         <meta name="description" content="The page you're looking for doesn't exist. Contact Heavy Haulers for emergency towing services or browse our main pages." />
         <meta name="robots" content="noindex, nofollow" />
       </Helmet>
