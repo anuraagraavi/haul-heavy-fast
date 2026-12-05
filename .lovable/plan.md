@@ -8,6 +8,9 @@ No website code, content, settings, domains, robots, sitemap, analytics or forms
 - `.lovable/seo-site-inventory.json`: `{meta, project, routes[], sitemaps, robots, hostChecks[], claims[], conversion, media, limitations}`.
 - Copies go in `/mnt/documents/` so you can download them from Files. The `.lovable/` folder is private metadata and does not offer downloads.
 
+## Output
+The three reports contain the actual findings, not just the method. Each finding is marked as coming from source, preview or production, and anything that could not be verified is marked unknown.
+
 ## Evidence labels
 Every finding carries one of the seven labels you specified, plus its source (file and component, preview, production URL, hosting tool, or unavailable), the check date (5 Dec 2026) and the environment.
 
@@ -36,7 +39,8 @@ Every finding carries one of the seven labels you specified, plus its source (fi
 6. **Claim register**
    - Search all visible copy, data files and schema for brand names, phones, hubs, 24/7, cities, vehicle classes, capacity and rotators, ETAs, superlatives, certifications, contracts and reviews.
    - Record each claim's location.
-   - No project file is a business approved source. The chat confirmations (brand, 24/7 dispatch, flatbed, EV, 15 minute reply) are noted as user statements in chat, not attributable documents, so these claims still read "needs business confirmation". Inconsistencies are flagged, such as 24/7 service versus 24/7 dispatch, and differing phone numbers.
+   - Brand relationship (Heavy Tow Pro vs Heavy Haulers / Heavy Haulers Transport Inc), 24/7 dispatch, flatbed, EV and any "15 minute reply" claim are all marked "needs business confirmation". Neither chat history nor project memory counts as owner approval. A claim is marked supported only if an explicit owner approved source is found in the project.
+   - Inconsistencies are flagged, such as 24/7 service versus 24/7 dispatch, and differing phone numbers.
 7. **Conversion**
    - Record form fields, validation, the submit target (edge function name) and the success and error UI from source.
    - No submissions are made, because the forms send real email. Delivery is marked unverified.
