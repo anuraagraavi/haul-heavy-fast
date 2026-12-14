@@ -103,7 +103,7 @@ const CityTemplate = ({ data }: CityTemplateProps) => {
       <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
       <main className="pt-16">
         <section className="relative min-h-[70vh] flex items-center">
-          <img src={hero.src} alt={`${data.city} towing and recovery service`} className="absolute inset-0 w-full h-full object-cover" />
+          <img src={hero.src} alt={hero.alt} className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-black/55" />
           <div className="container mx-auto px-4 relative z-10 py-12">
             <div className="max-w-4xl mx-auto text-center">

@@ -316,45 +316,122 @@ export const peninsulaCityLocations: LocationData[] = [
   },
   {
     ...baseCity("san-mateo", "San Mateo"),
-    heroKicker: "Hillsdale, Bay Meadows & 101/92 merge experts",
-    metaTitle: "San Mateo Towing | Hillsdale, 92 Bridge & Flatbed EV",
-    metaDescription:
-      "San Mateo tow trucks for US-101, I-280, and CA-92 bridge traffic. Live dispatch, flatbed-first EV moves, and downtown Caltrain-adjacent pickups.",
-    h1: "San Mateo Towing at the Peninsula’s 92 / 101 Crossroads",
-    heroSubhead: "From Hillsdale to Bay Meadows, dispatch routes crews who know bridge queues, Caltrain traffic, and downtown parking pinch points.",
-    neighborhoodIntro:
-      "San Mateo sits where commuters hit CA-92 toward the East Bay and US-101 toward SF or Silicon Valley. We plan for bridge backup detours and downtown curb scarcity.",
-    localIntro:
-      "A dead battery at Hillsdale or a transmission fault near the 101/92 interchange can strand you in moving traffic. Heavy Haulers treats San Mateo as a hub city: we cache knowledge about which pickups need flatbed-first for AWD crossovers, where U-turns are legal for heavy wreckers, and how to reach Bay Meadows without scraping air dams.",
-    primaryKeyword: "san mateo towing",
-    secondaryKeywords: ["tow truck san mateo", "ca-92 towing", "flatbed san mateo", "hillsdale towing"],
-    longTailKeywords: ["tow truck near san mateo caltrain", "bay meadows towing", "us-101 san mateo tow", "ev flatbed san mateo"],
-    lsiTerms: ["caltrain", "ca-92", "us-101", "flatbed", "dispatch", "bridge traffic"],
-    neighborhoodsServed: ["Bay Meadows", "Hillsdale", "Shoreview", "San Mateo Park", "Aragon", "Beresford", "Hayward Park", "Lauriedale", "Western Hills", "Downtown San Mateo"],
-    freeways: ["US-101", "I-280", "CA-92"],
-    landmarks: ["Hillsdale Shopping Center", "San Mateo Caltrain", "Coyote Point", "San Mateo Bridge approaches", "Central Park", "Bay Meadows retail"],
+    heroKicker: "Dispatched from First Avenue in downtown San Mateo",
+    metaTitle: "San Mateo Towing | 24/7 Tow Trucks and Flatbeds | Heavy Haulers",
+    metaDescription: "Heavy Haulers tows cars, EVs, vans and heavy trucks in San Mateo 24 hours a day from First Avenue downtown, covering US 101, Highway 92 and El Camino Real.",
+    h1: "San Mateo Towing, Based Downtown on First Avenue",
+    heroSubhead: "A local crew for breakdowns on 101 and 92, cars that will not start at home, and trucks that need a bigger wrecker.",
+    localIntro: "Heavy Haulers works San Mateo from 403 1st Avenue downtown, a few blocks from the Caltrain station and about a mile from US 101. San Mateo is where Highway 92 crosses 101 on its way to the San Mateo Bridge, so we see a steady mix of freeway breakdowns, commuter cars and delivery vehicles, along with tows from apartment garages and the residential streets west of El Camino Real. Call the San Mateo line and the dispatcher will match the truck to the vehicle and give you a quote before anything moves.",
+    neighborhoodIntro: "We tow across San Mateo: downtown, Hillsdale and Bay Meadows, Shoreview, the Baywood and Aragon neighborhoods, the hills near the College of San Mateo and the office parks east of 101. We pick up on US 101, Highway 92 and I-280 where they pass the city and deliver to shops anywhere on the Peninsula or across the bay.",
     confidencePoints: [
-      { title: "Bridge-backup aware dispatch", body: "When CA-92 queues spike, we adjust ETAs honestly and route from the nearest available Peninsula hub." },
-      { title: "Downtown curb strategy", body: "Caltrain-adjacent streets need quick staging — we coordinate walk-outs to avoid double parking." },
-      { title: "Flatbed-first for EV & AWD", body: "Protective loading for Teslas, Rivians, and Subaru commuters." },
-      { title: "Commercial van coverage", body: "Contractor vans and small box trucks route to medium-duty-capable crews when needed." },
-      { title: "Live dispatcher ownership", body: "You are not transferred to silence — we track the driver until release." },
+      {
+        "title": "Downtown base",
+        "body": "Trucks leave from First Avenue, so downtown, the Caltrain corridor and the 101 on ramps at 3rd Avenue are very close."
+      },
+      {
+        "title": "Flatbeds for city cars",
+        "body": "Many cars here are electric, all wheel drive or low to the ground. Those go on a flatbed rather than being pulled on two wheels."
+      },
+      {
+        "title": "Bigger trucks when needed",
+        "body": "Delivery vans, box trucks, buses and tractor trailers are handled with medium and heavy duty wreckers from the same dispatch."
+      }
+    ],
+    serviceHighlights: [
+      {
+        "title": "Light duty and flatbed towing",
+        "body": "Sedans, SUVs and pickups from driveways, apartment garages, Hillsdale Shopping Center and the freeway shoulder, towed to your shop, dealer or home.",
+        "imageId": "light_suv_tree_lined",
+        "featured": true
+      },
+      {
+        "title": "EV towing",
+        "body": "Electric vehicles are loaded on a flatbed with all four wheels off the road. Tell dispatch if the car will not shift into neutral or tow mode.",
+        "imageId": "light_luxury_flatbed"
+      },
+      {
+        "title": "Medium duty towing",
+        "body": "Delivery vans, utility trucks and box trucks that serve downtown businesses and the office parks along 101.",
+        "imageId": "medium_att_service_truck"
+      },
+      {
+        "title": "Heavy duty towing and recovery",
+        "body": "Buses, motorhomes and tractor trailers on US 101 and Highway 92, including the tight ramps where the two freeways meet.",
+        "imageId": "heavy_semi_box_trailer"
+      },
+      {
+        "title": "Equipment transport",
+        "body": "Construction machines, lifts and generators moved to and from job sites around San Mateo.",
+        "imageId": "heavy_cat_dozer_golden_hour"
+      }
+    ],
+    commercialIntro: "Commercial drivers should know two things about San Mateo. Caltrans notes that the loop from westbound 92 to southbound 101 is a tight turn for trucks, and it is a common place for trouble. And the city does not allow commercial or oversized vehicles to be parked on residential streets, though an oversized vehicle waiting for a tow or an emergency repair is allowed up to eight hours. If a work truck is down, call with its weight and location and we will send a wrecker that fits.",
+    localGuide: [
+      {
+        "title": "Breakdowns on 101, 92 and the bridge",
+        "body": "The Freeway Service Patrol covers US 101 and the Highway 92 freeway approach through San Mateo on weekdays from 5:30 a.m. to 7:30 p.m. Dial 511 and say \"Freeway Assist\" for a free tire change, jump start, water or a gallon of fuel. If the car still will not run, the patrol tows it to the nearest safe place off the freeway picked by CHP, not to a repair shop. The San Mateo Bridge is handled separately by Caltrans. After the vehicle is off the freeway or bridge, call us to take it where it needs to go.",
+        "source": {
+          "label": "511.org Freeway Service Patrol",
+          "url": "https://511.org/511phone/fsp/faq"
+        }
+      },
+      {
+        "title": "If San Mateo Police had your vehicle towed",
+        "body": "Contact the San Mateo Police Department at 200 Franklin Parkway, 650-522-7700, during business hours, Monday through Friday from 8 a.m. to 5 p.m. You will need proof of current registration, and depending on why the vehicle was towed you may need to show a valid license or other paperwork, so ask before you go. You can request a hearing on the tow in person, in writing or by phone within 10 days of the date on the notice.",
+        "source": {
+          "label": "San Mateo Police Department",
+          "url": "https://cityofsanmateo.org/662/Contact-Us"
+        }
+      },
+      {
+        "title": "The 72 hour rule has a distance test",
+        "body": "San Mateo can remove a vehicle parked on the street for 72 hours in a row. To count as moved, the vehicle has to be driven at least one city block, about a tenth of a mile. Pushing or rolling it a few feet does not count. That catches people whose car has stopped running. If yours will not start, having it towed to your driveway or a shop resets the problem for good.",
+        "source": {
+          "label": "City of San Mateo, Abandoned Vehicles",
+          "url": "https://www.cityofsanmateo.org/685/Abandoned-Vehicles"
+        }
+      },
+      {
+        "title": "Downtown garages close overnight",
+        "body": "The city's downtown garages and lots are closed from 2 a.m. to 5 a.m. If your car is in one and will not start late at night, plan the tow for before 2 or after 5. On US 101 the express lanes charge tolls on weekdays from 5 a.m. to 8 p.m.",
+        "source": {
+          "label": "City of San Mateo, Downtown Parking Facilities",
+          "url": "https://www.cityofsanmateo.org/4123/Downtown-Parking-Facilities"
+        }
+      }
     ],
     commonScenarios: [
-      "CA-92 bridge approach overheating",
-      "US-101 shoulder loss near 3rd Ave",
-      "Flatbed EV requests from Hillsdale charging",
-      "Residential winch-outs in San Mateo Park",
-      "Fleet vans at Bay Meadows offices",
+      "Stalls on US 101 near the 92 interchange",
+      "Overheated cars on the Highway 92 grade",
+      "Electric cars that will not wake up in a garage",
+      "Collision tows from El Camino Real",
+      "Dead batteries at Caltrain and shopping center lots",
+      "Delivery vans and box trucks downtown"
     ],
+    responseNote: "San Mateo calls are dispatched from First Avenue. Response time usually starts at about 15 minutes and can be shorter for downtown and nearby streets when a truck is free. Backups on 92 toward the bridge, calls up in the hills and heavy duty jobs add time. Dispatch gives you an estimate when you call, and it is an estimate rather than a guarantee.",
     faqs: [
-      { q: "How fast can you reach Hillsdale?", a: "Dispatch assigns the closest rig and quotes a live ETA based on 101/92 traffic and active calls." },
-      { q: "Do you tow EVs?", a: "Yes — flatbed-first is our default for EVs to protect high-voltage systems." },
-      { q: "Can you pick up near Caltrain?", a: "Yes — we will guide you to the nearest safe staging spot and watch for pedestrian traffic." },
-      { q: "What if I am on the San Mateo Bridge?", a: "Safety first — follow CHP direction, then call us with the nearest mile marker or exit name." },
-      { q: "Do you handle commercial vehicles?", a: "Yes — describe height, weight, and cargo; we scale equipment accordingly." },
-      { q: "Are you available weekends?", a: "24/7 live dispatch — weekends included." },
+      {
+        "q": "Can you tow me off the San Mateo Bridge?",
+        "a": "Caltrans responds to stalls on the bridge itself; dial 511 for Freeway Assist or 911 if you are in danger. Once your vehicle has been moved off the span, we can tow it from there to a shop or home."
+      },
+      {
+        "q": "My car is in a downtown San Mateo garage and will not start. Can you get it out?",
+        "a": "Usually, yes. Tell us which garage and level. City garages are closed between 2 and 5 a.m., so we schedule around that."
+      },
+      {
+        "q": "Do you tow from the Hillsdale or downtown Caltrain stations?",
+        "a": "Yes. Give dispatch the station and where in the lot the car is parked."
+      },
+      {
+        "q": "Will you take my car to a shop outside San Mateo?",
+        "a": "Yes. We tow to shops and dealers in Burlingame, Belmont, Redwood City and anywhere else on the Peninsula, and across the bridge to the East Bay."
+      },
+      {
+        "q": "Can a broken down RV wait on the street for a tow?",
+        "a": "San Mateo does not allow oversized vehicles on residential streets, but its code makes an exception of up to eight hours for emergency repairs or waiting for a tow. Call early so we can get there inside that window."
+      }
     ],
+    primaryKeyword: "san mateo towing",
     images: { hero: img("light_suv_tree_lined"), services: [img("light_luxury_flatbed"), img("light_rivian_ev"), img("medium_att_service_truck")], finalCta: img("light_suv_highway") },
     relatedCities: [
       { slug: "burlingame", anchorBlurb: "Broadway / Rollins & Millbrae ave" },
@@ -370,23 +447,6 @@ export const peninsulaCityLocations: LocationData[] = [
       { slug: "flatbed-ev-towing-san-mateo-checklist", title: "Flatbed EV towing checklist" },
       { slug: "san-mateo-caltrain-tow-truck-pickup", title: "Caltrain San Mateo tow pickup" },
     ],
-    serviceHighlights: [
-      { title: "92 / 101 interchange recovery", body: "Heat and traffic jams cause cooling failures — we stage safely and load fast.", imageId: "light_suv_highway", featured: true },
-      { title: "Retail corridor flatbed", body: "Hillsdale and Delaware Street pickups with tight parking awareness.", imageId: "light_luxury_flatbed" },
-      { title: "EV commuter protection", body: "Flatbed securement tuned for low-clearance EVs.", imageId: "light_rivian_ev" },
-    ],
-    localKnowledge: [
-      { icon: "Route", title: "Merge hot spots", body: "CA-92 eastbound climb and US-101 / Poplar Ave see frequent stalls." },
-      { icon: "MapPin", title: "Downtown pickups", body: "B Street and 2nd Ave have different curb rules — we pick the legal pocket first." },
-      { icon: "Clock", title: "Rush reality", body: "We set expectations when bridge traffic balloons ETAs — honesty builds trust." },
-      { icon: "ShieldCheck", title: "Fleet confidence", body: "Documentation-friendly crews for corporate driver reimbursement packets." },
-    ],
-    stats: [
-      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
-      { value: "92/101", label: "Interchange expertise" },
-      { value: "24/7", label: "Live dispatch" },
-      { value: "Flatbed", label: "EV & AWD standard" },
-    ],
     testimonials: [
       { name: "Lauren B.", neighborhood: "Bay Meadows", vehicle: "Tesla Model Y", quote: "Charging fault stranded me near Whole Foods — flatbed was there before rush hour exploded." },
       { name: "Omar N.", neighborhood: "Hillsdale", vehicle: "Honda Odyssey", quote: "Transmission gave out in the parking structure ramp. Driver knew exactly how to angle the winch." },
@@ -396,45 +456,122 @@ export const peninsulaCityLocations: LocationData[] = [
   },
   {
     ...baseCity("redwood-city", "Redwood City"),
-    heroKicker: "Seaport, El Camino & Woodside Rd corridor",
-    metaTitle: "Redwood City Towing | Port, Sequoia & 101 Service",
-    metaDescription:
-      "Redwood City tow trucks for US-101, Woodside Rd, and downtown. Live dispatch, flatbed EV transport, and industrial port-aware routing.",
-    h1: "Redwood City Towing from the Port to Woodside Road",
-    heroSubhead: "Dispatch routes crews who know Seaport Blvd logistics, El Camino retail strips, and the climb toward Woodside.",
-    neighborhoodIntro:
-      "Redwood City blends marine industrial traffic with dense residential pockets. We plan for port trucks, hospital traffic near Sequoia, and narrow driveways in Edgewood.",
-    localIntro:
-      "Whether you are stuck on Seaport with a sprinter van or dealing with a dead hybrid near El Camino Real, Redwood City needs crews who understand mixed industrial and residential streets. Heavy Haulers asks about dock numbers, low-hanging branches, and drivetrain type so we do not send a rig that cannot finish the job.",
-    primaryKeyword: "redwood city towing",
-    secondaryKeywords: ["tow truck redwood city", "us-101 redwood city", "port of redwood city tow", "flatbed redwood city"],
-    longTailKeywords: ["sequoia hospital towing", "woodside rd tow truck", "seaport blvd towing", "ev towing redwood city"],
-    lsiTerms: ["port", "el camino", "woodside", "flatbed", "dispatch", "industrial"],
-    neighborhoodsServed: ["Downtown Redwood City", "Edgewood", "Farm Hills", "North Fair Oaks", "Redwood Shores", "Woodside Plaza", "Kentfield", "Eagle Hill", "Stambaugh-Heller", "Dumbarton corridor approaches"],
-    freeways: ["US-101", "I-280", "CA-84"],
-    landmarks: ["Port of Redwood City", "Sequoia Hospital", "Courthouse Square", "Redwood City Caltrain", "Woodside Plaza", "Marine Parkway"],
+    heroKicker: "Dispatched from Marshall Street in downtown Redwood City",
+    metaTitle: "Redwood City Towing | 24/7 Tow Trucks and Flatbeds | Heavy Haulers",
+    metaDescription: "24/7 towing in Redwood City from the Heavy Haulers base on Marshall Street. Flatbeds for cars and EVs, wreckers for work trucks, and service to the port area.",
+    h1: "Redwood City Towing From Marshall Street to the Port",
+    heroSubhead: "Cars, EVs and commercial trucks towed across Redwood City by a crew based downtown.",
+    localIntro: "Heavy Haulers is based at 1320 Marshall Street in downtown Redwood City, close to the county government center and a short drive from US 101. Redwood City has two sides. West of the freeway are downtown, El Camino Real and neighborhoods that climb toward I-280. East of it are Seaport Boulevard, the Port of Redwood City and Redwood Shores. We tow on both sides, with flatbeds for passenger cars and wreckers for the commercial trucks that work the port and industrial area.",
+    neighborhoodIntro: "We tow throughout Redwood City, including downtown, Mount Carmel, Woodside Plaza, Farm Hill, Emerald Hills, Redwood Shores and the Seaport area, along with neighboring North Fair Oaks. We pick up on US 101, Woodside Road and I-280 and take vehicles to shops anywhere on the Peninsula.",
     confidencePoints: [
-      { title: "Port & industrial literacy", body: "We understand Seaport Blvd traffic, wide turns, and yard entry protocols." },
-      { title: "Hospital-adjacent courtesy", body: "Near Sequoia, we prioritize calm communication and discreet staging when families are involved." },
-      { title: "Woodside Rd grade awareness", body: "Climbing toward the hills needs brake and cooling checks — we plan securement for grade." },
-      { title: "Flatbed-first for EV & luxury", body: "Silicon Valley commuters expect white-glove handling — we deliver." },
-      { title: "Transparent updates", body: "ETA changes when 101 backs up — dispatch tells you why, not excuses." },
+      {
+        "title": "A downtown address",
+        "body": "Starting from Marshall Street puts our trucks a few blocks from most downtown calls and a few minutes from the Whipple Avenue and Woodside Road ramps to 101."
+      },
+      {
+        "title": "Used to the port",
+        "body": "Seaport Boulevard is a working truck route. We send medium and heavy duty wreckers there for vans, dump trucks and tractor trailers."
+      },
+      {
+        "title": "Careful in the hills",
+        "body": "Streets in Emerald Hills are narrow and steep. Tell dispatch the slope and the driveway and we send a truck that can work in the space."
+      }
+    ],
+    serviceHighlights: [
+      {
+        "title": "Light duty and flatbed towing",
+        "body": "Cars, SUVs and pickups from homes, downtown garages, El Camino Real and the 101 shoulder, taken to the shop, dealer or address you name.",
+        "imageId": "light_suv_highway",
+        "featured": true
+      },
+      {
+        "title": "EV towing",
+        "body": "Electric cars are carried on a flatbed. Let the dispatcher know the model and whether it will go into neutral or tow mode.",
+        "imageId": "light_luxury_flatbed"
+      },
+      {
+        "title": "Medium duty towing",
+        "body": "Cargo vans, service trucks and box trucks from downtown businesses and the industrial streets east of 101.",
+        "imageId": "medium_att_service_truck"
+      },
+      {
+        "title": "Heavy duty towing and recovery",
+        "body": "Tractor trailers, dump trucks and buses on US 101, Woodside Road and Seaport Boulevard.",
+        "imageId": "heavy_semi_box_trailer"
+      },
+      {
+        "title": "Equipment transport",
+        "body": "Pumps, generators, forklifts and construction machines moved between yards and job sites around the port and the Peninsula.",
+        "imageId": "medium_industrial_pump"
+      }
+    ],
+    commercialIntro: "The Port of Redwood City covers about 120 acres off Seaport Boulevard, and trucks reach it through the interchange where US 101 meets Seaport Boulevard and Woodside Road. That interchange backs up, sometimes onto the freeway, and a truck that stalls there needs to be cleared quickly. Call with the truck's weight, its load and exactly where it is, and we send a wrecker to match.",
+    localGuide: [
+      {
+        "title": "Broken down on 101 or 280",
+        "body": "The Freeway Service Patrol covers US 101 through Redwood City and I-280 to the west on weekdays from 5:30 a.m. to 7:30 p.m. Dial 511 and say \"Freeway Assist\". Help is free and covers quick fixes such as a tire change or a jump start. If the vehicle cannot be fixed on the spot it is moved to the nearest safe location chosen by CHP, not to a shop. From there, or any time outside those hours, we can tow it where you want it to go.",
+        "source": {
+          "label": "511.org Freeway Service Patrol",
+          "url": "https://511.org/511phone/fsp/faq"
+        }
+      },
+      {
+        "title": "If Redwood City Police had your car towed",
+        "body": "Vehicle releases are issued by the Redwood City Police Records Unit, Monday through Friday from 8 a.m. to 5:30 p.m. except city holidays. The department is at 1301 Maple Street and the number is 650-780-7100. Ask what documents your case needs before you go. State law also gives the owner 10 days from the date on the notice to request a hearing on the tow.",
+        "source": {
+          "label": "Redwood City Police Records Unit",
+          "url": "https://www.redwoodcity.org/departments/police-department/police-divisions/administration-division/records-unit"
+        }
+      },
+      {
+        "title": "Street cleaning downtown",
+        "body": "Most Redwood City neighborhoods are swept every two weeks. On parts of Douglas Avenue, Broadway, Beech Street, Marshall Street and Maple Street, parking is not allowed from 7 to 9 a.m. on cleaning days and the rule is enforced. If your car has broken down on one of those blocks, have it moved before the morning window.",
+        "source": {
+          "label": "Redwood City street cleaning",
+          "url": "https://www.redwoodcity.org/departments/public-works/streets/street-cleaning-services"
+        }
+      },
+      {
+        "title": "Parking at the county center",
+        "body": "Visitors and jurors at the San Mateo County government center park at 440 Middlefield Road and jurors have to use the designated spaces and display a permit; cars parked without authorization can be ticketed or towed. On US 101 the express lanes charge tolls on weekdays from 5 a.m. to 8 p.m.",
+        "source": {
+          "label": "San Mateo County Superior Court juror parking",
+          "url": "https://sanmateo.courts.ca.gov/system/files/jury/juryparking.pdf"
+        }
+      }
     ],
     commonScenarios: [
-      "US-101 incidents near Woodside Rd / Farm Hill Blvd",
-      "Seaport industrial yard winch-outs",
-      "EV flatbed from downtown charging hubs",
-      "El Camino Real breakdowns at Walgreens strips",
-      "Caltrain-adjacent pickups",
+      "Stalls on US 101 near Woodside Road and Whipple Avenue",
+      "Trucks and vans down on Seaport Boulevard",
+      "Cars that will not start in downtown garages",
+      "Electric cars with a dead battery in Redwood Shores",
+      "Collision tows from El Camino Real",
+      "Vehicles stuck on steep driveways in Emerald Hills"
     ],
+    responseNote: "Redwood City trucks start from Marshall Street. Response time usually starts at about 15 minutes and can be less downtown when a truck is available. Traffic at the Woodside Road interchange, calls in the hills or in Redwood Shores, and heavy duty jobs take longer. The dispatcher tells you what to expect before you agree, and that figure is an estimate, not a guarantee.",
     faqs: [
-      { q: "Do you tow near the Port of Redwood City?", a: "Yes — share gate or berth instructions when allowed and any height restrictions for our rig." },
-      { q: "Can you handle EVs?", a: "Flatbed-first is standard for EVs; we confirm neutral tow mode steps with you when applicable." },
-      { q: "What about Woodside Road hills?", a: "Tell us if brakes smell hot or if the vehicle rolled backward — we may add chocks and winch assist." },
-      { q: "Do you service Redwood Shores?", a: "Yes — include levee road context and HOA gate codes if relevant." },
-      { q: "How fast is ETA downtown?", a: "Usually competitive with mid-Peninsula traffic — live dispatch quotes based on current 101 flow." },
-      { q: "Are you available nights?", a: "24/7 live dispatch." },
+      {
+        "q": "Do you tow trucks at the Port of Redwood City?",
+        "a": "Yes. Tell us which terminal or business on Seaport Boulevard you are at and any gate instructions, along with the truck's weight and load."
+      },
+      {
+        "q": "Can you get up the narrow streets in Emerald Hills?",
+        "a": "Yes. Describe the street and driveway when you call so we send a truck that fits and bring what is needed for a steep pull."
+      },
+      {
+        "q": "Do you serve Redwood Shores?",
+        "a": "Yes. It is part of Redwood City even though you reach it from Ralston Avenue or Holly Street, so tell dispatch you are in the Shores to get an accurate time."
+      },
+      {
+        "q": "My car is in the Marshall or Jefferson garage downtown. Can you tow it?",
+        "a": "Tell us the garage and level. The dispatcher will ask about the height at the entrance and plan how to bring the car out."
+      },
+      {
+        "q": "Where can you take my car from Redwood City?",
+        "a": "To any shop, dealer or home on the Peninsula, in San Jose or across the Dumbarton Bridge. Give us the address for a quote."
+      }
     ],
+    primaryKeyword: "redwood city towing",
     images: { hero: img("medium_industrial_pump"), services: [img("light_luxury_flatbed"), img("light_rivian_ev"), img("light_suv_highway")], finalCta: img("light_ram_truck") },
     relatedCities: [
       { slug: "san-mateo", anchorBlurb: "Hillsdale & 92 bridge routing" },
@@ -447,23 +584,6 @@ export const peninsulaCityLocations: LocationData[] = [
     relatedGuides: [
       { slug: "commercial-towing-redwood-city-seaport", title: "Redwood City Seaport commercial towing" },
       { slug: "san-mateo-county-vehicle-release", title: "San Mateo County vehicle release" },
-    ],
-    serviceHighlights: [
-      { title: "Seaport industrial recovery", body: "Pump skids, gensets, and work trucks — coordinated flatbed securement.", imageId: "medium_industrial_pump", featured: true },
-      { title: "El Camino commuter flatbed", body: "Luxury and EV commuters protected with soft-strap patterns.", imageId: "light_luxury_flatbed" },
-      { title: "101 corridor rapid response", body: "Shoulder staging with CHP awareness when needed.", imageId: "light_suv_highway" },
-    ],
-    localKnowledge: [
-      { icon: "Building2", title: "Industrial vs retail", body: "Seaport Blvd rigs differ from El Camino curb pickups — we ask which world you are in." },
-      { icon: "Route", title: "101 choke points", body: "Woodside Rd merge and Whipple Ave see frequent overheating calls in summer." },
-      { icon: "Car", title: "EV nuances", body: "We confirm parking gear, e-brake release, and whether wheels are locked." },
-      { icon: "ShieldCheck", title: "Professional standard", body: "Uniformed operators and photo-ready securement for insurance." },
-    ],
-    stats: [
-      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
-      { value: "Port-ready", label: "Industrial experience" },
-      { value: "24/7", label: "Live dispatch" },
-      { value: "Flatbed", label: "EV standard" },
     ],
     testimonials: [
       { name: "Hector S.", neighborhood: "North Fair Oaks", vehicle: "Ford F-150", quote: "Seaport detour killed my radiator — they navigated industrial traffic like locals." },

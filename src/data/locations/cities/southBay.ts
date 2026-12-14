@@ -24,47 +24,134 @@ const img = (id: LandingImageId) => id;
 export const southBayCityLocations: LocationData[] = [
   {
     ...baseCity("san-jose", "San Jose"),
-    heroKicker: "Capital of Silicon Valley — 101 / 87 / 280 mesh",
-    metaTitle: "San Jose Towing | 24/7 Flatbed & EV Towing on 101 and 87",
-    metaDescription:
-      "Towing San Jose CA for US-101, I-880, CA-87, and I-280. Live 24/7 dispatch, flatbed-first EV transport, and fleet routing near SJC and downtown towers.",
-    h1: "San Jose Towing Across 101, 87, and the Downtown Tower Canyons",
-    heroSubhead: "From Santana Row to North San Jose logistics parks, dispatch routes South Bay crews who understand SJC traffic and EV-dense arterials.",
-    neighborhoodIntro:
-      "San Jose is the South Bay’s volume king — stacked freeways, airport traffic, and tech-campus density. We plan for 87 merges, 101 express lane pressure, and garage clearances downtown.",
-    localIntro:
-      "A rideshare dead-on at SJC curbside or a Model 3 with a bricked 12V in Willow Glen needs operators who speak San Jose’s map. Heavy Haulers triages with terminal door, garage height, and tow mode state — then sends a crew sized for the job, not guesswork.",
-    primaryKeyword: "san jose towing",
-    secondaryKeywords: ["tow truck san jose", "us-101 san jose", "ca-87 towing", "flatbed san jose"],
-    longTailKeywords: ["sjc airport tow truck", "santana row towing", "downtown san jose garage tow", "ev towing san jose"],
-    lsiTerms: ["101", "87", "280", "ev", "flatbed", "dispatch"],
-    neighborhoodsServed: ["Downtown San Jose", "Willow Glen", "Rose Garden", "Almaden Valley", "Berryessa", "North San Jose", "West San Jose", "Evergreen", "Silver Creek", "Japantown", "Little Portugal", "Santana Row area"],
-    freeways: ["US-101", "I-880", "I-280", "CA-87", "CA-85"],
-    landmarks: ["Mineta SJC Airport", "SAP Center", "Santana Row", "San Pedro Square", "Diridon Station area", "Great Mall (nearby)", "Valley Fair vicinity"],
+    heroKicker: "Dispatched from our yard on North Sunset Avenue",
+    metaTitle: "San Jose Towing | 24/7 Tow Trucks and Flatbeds | Heavy Haulers",
+    metaDescription: "Heavy Haulers tows cars, EVs, work trucks and semis in San Jose around the clock from our yard on North Sunset Avenue. Call for a quote and a real time estimate.",
+    h1: "Towing in San Jose, Day or Night",
+    heroSubhead: "Cars, EVs, work trucks and big rigs, towed anywhere in San Jose by a crew that is based in the city.",
+    localIntro: "Heavy Haulers keeps trucks at 50 N Sunset Avenue in East San Jose, a short drive from where 101, 680 and 280 meet. From there we tow for drivers, repair shops, dealerships and fleets across the city, from Alviso down to Almaden Valley. When you call, a dispatcher asks where the vehicle is, what it is and where it needs to go, then sends the truck that fits the job: a flatbed for most cars and for EVs, a medium duty wrecker for vans and box trucks, a heavy wrecker for buses and semis.",
+    neighborhoodIntro: "We cover all of San Jose, including downtown, Willow Glen, the Rose Garden, Berryessa, Evergreen, North San Jose and Almaden Valley, and the freeway shoulders in between. San Jose is a big city, and a tow from the south end to a shop in the north end can run 15 miles, so give dispatch both addresses and the quote will cover the whole trip.",
     confidencePoints: [
-      { title: "SJC curbside fluency", body: "We coordinate terminal loops, rideshare islands, and airport police patterns." },
-      { title: "EV-dense corridor expertise", body: "Flatbed-first for Tesla-heavy traffic and campus shuttles." },
-      { title: "87 / 101 merge discipline", body: "Express lane incidents need smart staging — we bring cones and patience." },
-      { title: "Downtown garage literacy", body: "We ask ceiling height and ramp pitch before rolling deep." },
-      { title: "Fleet & medium-duty depth", body: "Box trucks and work vans route to GVWR-matched wreckers." },
+      {
+        "title": "A yard inside the city",
+        "body": "Our trucks start from North Sunset Avenue, not from another county. That keeps the drive short for calls in East San Jose, downtown and along 101."
+      },
+      {
+        "title": "The right truck the first time",
+        "body": "Dispatch asks about drivetrain, ground clearance and weight before anyone rolls, so a lowered car or a loaded work van is not left waiting for a second truck."
+      },
+      {
+        "title": "A person answers",
+        "body": "The San Jose line reaches live dispatch at any hour, weekends and holidays included."
+      }
+    ],
+    serviceHighlights: [
+      {
+        "title": "Flatbed and EV towing",
+        "body": "Teslas, Rivians and other electric cars ride on a flatbed with all four wheels off the ground. If the 12 volt battery is dead and the car will not go into tow mode, say so on the call and the driver will come prepared to move it.",
+        "imageId": "light_luxury_flatbed",
+        "featured": true
+      },
+      {
+        "title": "Light duty towing",
+        "body": "Sedans, SUVs and pickups from a driveway in Willow Glen, a parking structure downtown or the shoulder of Highway 87, delivered to the shop, dealer or address you choose.",
+        "imageId": "light_suv_highway"
+      },
+      {
+        "title": "Medium duty towing",
+        "body": "Utility trucks, cargo vans, box trucks and shuttle buses, the kind of vehicles that work the warehouses and office campuses of North San Jose.",
+        "imageId": "medium_att_service_truck"
+      },
+      {
+        "title": "Heavy duty towing and recovery",
+        "body": "Tractor trailers, buses and motorhomes on 101, 880 and 680, including loaded trucks and vehicles that have left the roadway.",
+        "imageId": "heavy_semi_box_trailer"
+      },
+      {
+        "title": "Equipment transport",
+        "body": "Excavators, loaders, forklifts and other machinery moved by lowboy between job sites, yards and rental companies around the South Bay.",
+        "imageId": "heavy_wheel_loader"
+      }
+    ],
+    commercialIntro: "Fleet managers and owner operators call us when a truck goes down in San Jose. Tell dispatch the gross weight, what the truck is carrying and whether it can still roll, and we send a wrecker sized for it. Keep the Highway 85 weight limit in mind when you plan where the truck is going next; the details are in the local notes above.",
+    localGuide: [
+      {
+        "title": "Broken down on a San Jose freeway",
+        "body": "The Freeway Service Patrol covers stretches of 101, 280, 680, 880, 17, 85, 87 and 237 around San Jose on weekdays from 5:30 a.m. to 7:30 p.m. Dial 511 and say \"Freeway Assist\". The service is free and can change a tire, jump a battery or add a gallon of fuel. If that does not get you moving, it tows you only as far as a safe spot off the freeway chosen by CHP, not to your shop or your home. From that drop point, we can take the vehicle the rest of the way.",
+        "source": {
+          "label": "511.org Freeway Service Patrol",
+          "url": "https://511.org/511phone/fsp/faq"
+        }
+      },
+      {
+        "title": "If San Jose Police had your car towed",
+        "body": "For most San Jose Police impounds you need a release from the SJPD Auto Desk at 201 W. Mission Street before the storage yard will hand the vehicle over. Call (408) 277-4263 first with your plate, VIN or case number. You must be the registered or legal owner and the registration has to be current. State law also lets you ask for a hearing on the tow within 10 days of the date on the notice. Once the car is released, we can tow it from the yard if it cannot be driven.",
+        "source": {
+          "label": "San Jose Police Department",
+          "url": "https://www.sjpd.org/i-want-to/contact-us/recover-towed-vehicle"
+        }
+      },
+      {
+        "title": "Street parking rules that lead to tows",
+        "body": "A vehicle stored on a San Jose street for more than 72 hours can be cited and removed under city code section 11.36.220. Street sweeping signs apply for the full posted hours, even after the sweeper has gone by, and cars in posted tow zones are towed. If a car that does not run is sitting at the curb, having it moved to a driveway or a shop before the 72 hours are up avoids an impound.",
+        "source": {
+          "label": "City of San Jose parking regulations",
+          "url": "https://www.sanjoseca.gov/your-government/departments-offices/transportation/parking/parking-compliance/parking-regulations"
+        }
+      },
+      {
+        "title": "Trucks are restricted on Highway 85",
+        "body": "Trucks over 9,000 pounds gross weight are not allowed on Highway 85 between US 101 in south San Jose and I-280 in Cupertino, with limited exceptions. Heavy vehicles use 101, 280 or 17 instead. The same limit shapes the route when a heavy truck has to be towed across the South Bay.",
+        "source": {
+          "label": "Caltrans truck restrictions, Route 85",
+          "url": "https://dot.ca.gov/programs/traffic-operations/legal-truck-access/restrict-route-85"
+        }
+      },
+      {
+        "title": "Downtown garages and the airport",
+        "body": "Some downtown garages are too low for a standard tow truck. The Market and San Pedro Square Garage, for example, posts a clearance of 6 feet 3 inches. Give us the garage name and level so we can plan how to bring the car out. At Mineta San Jose Airport, vehicles left blocking drive lanes can be towed by the airport, so call as soon as a car will not start at the curb.",
+        "source": {
+          "label": "ParkSJ garage information",
+          "url": "https://parksj.org/market-san-pedro-square-garage/"
+        }
+      }
     ],
     commonScenarios: [
-      "CA-87 shoulder stalls near Julian St",
-      "US-101 incidents near 280 interchange",
-      "SJC terminal loop jump-starts",
-      "Santana Row retail lot flatbeds",
-      "North San Jose logistics van breakdowns",
-      "Downtown garage extractions",
+      "Stalls on Highway 87 and US 101",
+      "Electric cars with a dead 12 volt battery at home",
+      "Cars that will not start at the airport",
+      "Collision tows to body shops",
+      "Delivery vans and box trucks down in North San Jose",
+      "Vehicles stuck in downtown parking garages"
     ],
+    responseNote: "Our San Jose trucks leave from North Sunset Avenue. Response time usually starts at about 15 minutes and can be shorter when a truck is already near you. Calls from the far ends of the city, such as Almaden Valley or Alviso, and jobs that need a heavy wrecker or a lowboy take longer. Dispatch gives you a real estimate on the phone before you agree to anything, and it is an estimate, not a guarantee.",
     faqs: [
-      { q: "Can you tow at SJC?", a: "Yes — share terminal, door, and whether you are in arrivals vs cell phone lot." },
-      { q: "Do you handle EVs?", a: "Flatbed-first standard with tow mode guidance." },
-      { q: "How fast downtown?", a: "Live ETA based on 87/280 stack and active units." },
-      { q: "Do you tow box trucks?", a: "Yes — GVWR and height first." },
-      { q: "Are you 24/7?", a: "Live dispatch always." },
-      { q: "What about Santana Row on weekends?", a: "Busy lots — we coordinate staging to keep lanes clear." },
-      { q: "Can you pick up on 880?", a: "Yes — mile marker and direction help CHP coordination." },
+      {
+        "q": "Can you tow my car from San Jose airport?",
+        "a": "Yes. Tell us the terminal and whether the car is at the curb, in a garage or in an economy lot. Airport garages have height limits, so give dispatch the level and we will plan how to bring the car out."
+      },
+      {
+        "q": "Where in San Jose will you take my vehicle?",
+        "a": "Wherever you choose: a repair shop, a dealership, a body shop or your home, in San Jose or elsewhere in the Bay Area. If you have not picked a shop yet, we can take the car home first."
+      },
+      {
+        "q": "My electric car is completely dead. Can you still move it?",
+        "a": "Yes. EVs go on a flatbed. Tell dispatch the make and whether the car will shift into neutral or tow mode, because that decides what the driver brings."
+      },
+      {
+        "q": "Do you tow box trucks and semis in San Jose?",
+        "a": "Yes, with medium and heavy duty wreckers. Have the gross weight and load ready when you call. Trucks over 9,000 pounds cannot use Highway 85 between 101 and 280, so we route around it."
+      },
+      {
+        "q": "San Jose Police impounded my car. Can you get it out for me?",
+        "a": "No one but the registered or legal owner can get the release, and that goes through the SJPD Auto Desk. After the car is released we can tow it from the storage yard if it does not run."
+      },
+      {
+        "q": "Is anyone working in San Jose in the middle of the night?",
+        "a": "Yes. Dispatch is live 24 hours a day and trucks run from the San Jose yard overnight."
+      }
     ],
+    primaryKeyword: "san jose towing",
     images: { hero: img("light_rivian_ev"), services: [img("light_luxury_flatbed"), img("light_suv_highway"), img("medium_att_service_truck")], finalCta: img("light_ram_truck") },
     relatedCities: [
       { slug: "santa-clara", anchorBlurb: "Levi's & central expressway" },
@@ -79,23 +166,6 @@ export const southBayCityLocations: LocationData[] = [
       { slug: "ca-87-breakdown-san-jose-guide", title: "CA-87 breakdown guide" },
       { slug: "san-jose-tow-hearing-request", title: "San Jose tow hearing request" },
       { slug: "sjc-cell-phone-lot-towing-rules", title: "SJC cell phone lot rules" },
-    ],
-    serviceHighlights: [
-      { title: "SJC & downtown EV flatbed", body: "Airport loops and tower garages with height-aware ramps.", imageId: "light_rivian_ev", featured: true },
-      { title: "101 / 87 commuter rescue", body: "Express lane and shoulder staging with CHP awareness.", imageId: "light_suv_highway" },
-      { title: "Luxury & exotic care", body: "Santana Row and Westfield pickups with soft straps.", imageId: "light_luxury_flatbed" },
-    ],
-    localKnowledge: [
-      { icon: "Route", title: "Freeway mesh", body: "We pick 101 vs 87 vs 280 based on live closures — dispatch explains the choice." },
-      { icon: "Building2", title: "Logistics parks", body: "North San Jose yards need dock numbers and GVWR honesty." },
-      { icon: "Car", title: "EV volume", body: "Assume flatbed unless cleared for 2WD neutral tow." },
-      { icon: "ShieldCheck", title: "Fleet trust", body: "Documentation-friendly for corporate pools." },
-    ],
-    stats: [
-      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
-      { value: "SJC-smart", label: "Airport fluency" },
-      { value: "24/7", label: "Live dispatch" },
-      { value: "EV-first", label: "Flatbed standard" },
     ],
     testimonials: [
       { name: "Michelle T.", neighborhood: "Willow Glen", vehicle: "Tesla Model Y", quote: "Bricked 12V at home — they talked me through tow mode calmly on the phone." },

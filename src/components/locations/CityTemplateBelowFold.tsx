@@ -1,4 +1,4 @@
-import { CheckCircle, MapPin, Route, BookOpen } from "lucide-react";
+import { CheckCircle, BookOpen, ExternalLink } from "lucide-react";
 import { Link } from "react-router-dom";
 import ProcessSteps from "@/components/landing/ProcessSteps";
 import FinalCTA from "@/components/landing/FinalCTA";
@@ -6,7 +6,6 @@ import StickyMobileCTA from "@/components/landing/StickyMobileCTA";
 import LocationTrustStrip from "@/components/locations/LocationTrustStrip";
 import LocationsCarousel from "@/components/locations/LocationsCarousel";
 import LocalKnowledgePanel from "@/components/locations/LocalKnowledgePanel";
-import LocationStatsBand from "@/components/locations/LocationStatsBand";
 import LocationTestimonials from "@/components/locations/LocationTestimonials";
 import OurServiceStandard from "@/components/locations/OurServiceStandard";
 import { landingImagesById } from "@/data/landingImages";
@@ -32,16 +31,43 @@ export default function CityTemplateBelowFold({
     <>
       <LocationTrustStrip />
 
-      <LocationStatsBand stats={data.stats} locationLabel={data.city} />
-
       <section className="py-16 bg-background">
         <div className="container mx-auto px-4 max-w-4xl">
           <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4 text-center">
-            Why {data.city} calls feel different with Heavy Haulers
+            Towing in {data.city} with Heavy Haulers
           </h2>
           <p className="text-muted-foreground leading-relaxed text-center md:text-lg">{data.localIntro}</p>
         </div>
       </section>
+
+      {data.localGuide && data.localGuide.length > 0 && (
+        <section className="py-16 border-t border-border">
+          <div className="container mx-auto px-4 max-w-5xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-8 text-center">
+              Good to know before you need a tow in {data.city}
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {data.localGuide.map((item) => (
+                <article key={item.title} className="bg-card border border-border rounded-2xl p-6">
+                  <h3 className="text-lg font-semibold text-foreground mb-2">{item.title}</h3>
+                  <p className="text-sm text-muted-foreground leading-relaxed">{item.body}</p>
+                  {item.source && (
+                    <a
+                      href={item.source.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-3 inline-flex items-center gap-1 text-xs text-primary hover:underline"
+                    >
+                      Source: {item.source.label}
+                      <ExternalLink className="w-3 h-3" aria-hidden />
+                    </a>
+                  )}
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="py-16 bg-muted/20">
         <div className="container mx-auto px-4">
@@ -78,10 +104,10 @@ export default function CityTemplateBelowFold({
                     h.featured && "md:col-span-2 lg:col-span-2",
                   )}
                 >
-                  <div className={cn("relative", h.featured && "md:flex md:items-stretch")}>
+                  <div className={cn("relative", h.featured && "md:flex md:items-stretch flex-1")}>
                     <img
                       src={image.src}
-                      alt={`${data.city} — ${h.title}`}
+                      alt={image.alt}
                       className={cn("w-full object-cover", h.featured ? "md:w-1/2 h-56 md:h-auto md:min-h-[220px]" : "h-44")}
                       loading="lazy"
                       decoding="async"
@@ -105,15 +131,19 @@ export default function CityTemplateBelowFold({
             Commercial and heavy duty towing in {data.city}
           </h2>
           <p className="text-muted-foreground leading-relaxed text-center max-w-3xl mx-auto mb-8">
-            Trucks that break down in {data.city} usually do it on the roads freight actually uses
-            {data.freeways.length > 0 ? `, like ${data.freeways.slice(0, 2).join(" and ")}` : ""}. We send heavy wreckers and
-            rotators for semi trucks, box trucks, buses and motorhomes, and we can recover vehicles that left the pavement.
-            Call {data.phone} and dispatch will route the closest heavy unit to you.
+            {data.commercialIntro ?? (
+              <>
+                Trucks that break down in {data.city} usually do it on the roads freight actually uses
+                {data.freeways && data.freeways.length > 0 ? `, like ${data.freeways.slice(0, 2).join(" and ")}` : ""}. We send heavy wreckers and
+                rotators for semi trucks, box trucks, buses and motorhomes, and we can recover vehicles that left the pavement.
+                Call {data.phone} and dispatch will route the closest heavy unit to you.
+              </>
+            )}
           </p>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
             {COMMERCIAL_SERVICES.map((c) => (
               <Link key={c.slug} to={c.path} className="rounded-xl border border-border bg-card p-4 hover:border-primary transition-colors">
-                <span className="block font-semibold text-foreground">{c.navLabel} in {data.city}</span>
+                <span className="block font-semibold text-foreground">{c.navLabel}</span>
                 <span className="block text-xs text-muted-foreground mt-1">{c.navBlurb}</span>
               </Link>
             ))}
@@ -121,48 +151,22 @@ export default function CityTemplateBelowFold({
         </div>
       </section>
 
-      <LocalKnowledgePanel city={data.city} items={data.localKnowledge} />
+      {data.localKnowledge && data.localKnowledge.length > 0 && (
+        <LocalKnowledgePanel city={data.city} items={data.localKnowledge} />
+      )}
 
       <section className="py-16 bg-muted/20">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-bold text-foreground mb-4 text-center">Coverage: neighborhoods, freeways & common scenarios</h2>
-          <p className="text-muted-foreground max-w-3xl mx-auto mb-8 text-center leading-relaxed">{data.neighborhoodIntro}</p>
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            <div>
-              <h3 className="text-lg font-semibold text-foreground mb-3 flex items-center gap-2 justify-center lg:justify-start">
-                <MapPin className="w-4 h-4 text-primary shrink-0" /> Neighborhoods
-              </h3>
-              <ul className="space-y-2">
-                {data.neighborhoodsServed.map((n) => (
-                  <li key={n} className="text-sm text-muted-foreground flex items-center gap-2">
-                    <CheckCircle className="w-3 h-3 text-success shrink-0" /> {n}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <h3 className="text-lg font-semibold text-foreground mb-3 flex items-center gap-2 justify-center lg:justify-start">
-                <Route className="w-4 h-4 text-primary shrink-0" /> Freeways & landmarks
-              </h3>
-              <ul className="space-y-2">
-                {[...data.freeways, ...data.landmarks].map((item) => (
-                  <li key={item} className="text-sm text-muted-foreground flex items-center gap-2">
-                    <CheckCircle className="w-3 h-3 text-success shrink-0" /> {item}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <h3 className="text-lg font-semibold text-foreground mb-3 text-center lg:text-left">Common scenarios in {data.city}</h3>
-              <ul className="space-y-2">
-                {data.commonScenarios.map((scenario) => (
-                  <li key={scenario} className="text-sm text-muted-foreground flex items-center gap-2">
-                    <CheckCircle className="w-3 h-3 text-success shrink-0" /> {scenario}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
+        <div className="container mx-auto px-4 max-w-4xl">
+          <h2 className="text-3xl font-bold text-foreground mb-4 text-center">Where we tow in {data.city}</h2>
+          <p className="text-muted-foreground mb-8 text-center leading-relaxed md:text-lg">{data.neighborhoodIntro}</p>
+          <h3 className="text-lg font-semibold text-foreground mb-3 text-center">Calls we get most in {data.city}</h3>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-2 max-w-3xl mx-auto">
+            {data.commonScenarios.map((scenario) => (
+              <li key={scenario} className="text-sm text-muted-foreground flex items-start gap-2">
+                <CheckCircle className="w-3 h-3 text-success shrink-0 mt-1" aria-hidden /> {scenario}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -173,14 +177,23 @@ export default function CityTemplateBelowFold({
         phoneGtagSource="location_process_steps_phone"
       />
 
-      <OurServiceStandard locationLabel={data.city} />
+      {data.responseNote ? (
+        <section className="py-16 bg-muted/20">
+          <div className="container mx-auto px-4 max-w-3xl text-center">
+            <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4">How soon we can reach you in {data.city}</h2>
+            <p className="text-muted-foreground leading-relaxed md:text-lg">{data.responseNote}</p>
+          </div>
+        </section>
+      ) : (
+        <OurServiceStandard locationLabel={data.city} />
+      )}
 
       {data.relatedGuides && data.relatedGuides.length > 0 && (
         <section className="py-12 bg-muted/30">
           <div className="container mx-auto px-4 max-w-4xl">
             <h2 className="text-2xl font-bold text-foreground mb-4 text-center flex items-center justify-center gap-2">
               <BookOpen className="w-5 h-5 text-primary" aria-hidden />
-              Local towing guides — {data.city}
+              Local towing guides for {data.city}
             </h2>
             <ul className="space-y-2">
               {data.relatedGuides.map((guide) => (
@@ -200,7 +213,7 @@ export default function CityTemplateBelowFold({
 
       <section className="py-16">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl font-bold text-foreground mb-8 text-center">Frequently asked questions — {data.city}</h2>
+          <h2 className="text-3xl font-bold text-foreground mb-8 text-center">{data.city} towing questions</h2>
           <div className="space-y-4">
             {data.faqs.map((faq) => (
               <details key={faq.q} className="bg-card border border-border rounded-xl p-5">

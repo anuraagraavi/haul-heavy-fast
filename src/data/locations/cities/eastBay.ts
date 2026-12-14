@@ -105,45 +105,122 @@ export const eastBayCityLocations: LocationData[] = [
   },
   {
     ...baseCity("hayward", "Hayward"),
-    heroKicker: "Mission Blvd, 880 & San Mateo Bridge approaches",
-    metaTitle: "Hayward Towing | 880, 92 Bridge & Flatbed EV",
-    metaDescription:
-      "Hayward tow trucks for I-880, I-580, and CA-92 bridge traffic. Live dispatch, flatbed-first EV moves, and industrial routing toward Union City.",
-    h1: "Hayward Towing at the East Bay’s 880 / 92 Pressure Point",
-    heroSubhead: "From Mission Boulevard retail to industrial strips near the San Mateo Bridge, dispatch routes crews who understand merge heat and heavy traffic.",
-    neighborhoodIntro:
-      "Hayward is where East Bay commuters stack toward the bridge or dive south on 880. We plan for shoulder-less segments, big-box parking lots, and tight industrial entries.",
-    localIntro:
-      "Cooling system failures on the climb toward the bridge and fender-benders near Winton are daily realities. Heavy Haulers asks about steam, smoke, and wheel lock so we do not send a crew under-gunned for a loaded truck or a locked AWD SUV.",
-    primaryKeyword: "hayward towing",
-    secondaryKeywords: ["tow truck hayward", "i-880 hayward", "ca-92 tow hayward", "flatbed hayward"],
-    longTailKeywords: ["san mateo bridge tow truck hayward", "mission blvd towing", "south hayward tow", "industrial hayward towing"],
-    lsiTerms: ["880", "92", "mission", "flatbed", "dispatch", "industrial"],
-    neighborhoodsServed: ["Downtown Hayward", "Fairview", "Glen Eden", "Jackson Triangle", "South Hayward", "North Hayward", "Mission-Garin", "Mt. Eden", "Harder-Tennyson", "Burbank"],
-    freeways: ["I-880", "I-580", "CA-92", "CA-238"],
-    landmarks: ["Hayward City Hall", "Southland Mall", "Cal State East Bay", "San Mateo Bridge approaches", "Hayward Executive Airport", "Mission Boulevard corridor"],
+    heroKicker: "Dispatched from our yard on Whipple Road",
+    metaTitle: "Hayward Towing | 24/7 Flatbed and Heavy Duty | Heavy Haulers",
+    metaDescription: "Heavy Haulers tows cars, EVs, work trucks and semis in Hayward 24 hours a day from our yard on Whipple Road, including I-880 and the Highway 92 bridge approach.",
+    h1: "Towing in Hayward From Our Whipple Road Yard",
+    heroSubhead: "Cars, work trucks and big rigs towed across Hayward, from the hills to the industrial area west of 880.",
+    localIntro: "Heavy Haulers runs trucks out of 2454 Whipple Road at the south end of Hayward, close to I-880. That puts us near the two places most Hayward calls come from: the 880 corridor and the warehouses and plants on the west side of town. We also tow in the neighborhoods along Mission Boulevard, downtown and up in the hills around Cal State East Bay. Tell the dispatcher what you drive and where it has to go, and they will send a flatbed, a medium duty wrecker or a heavy wrecker to match.",
+    neighborhoodIntro: "We tow throughout Hayward: downtown, South Hayward, the Tennyson and Jackson corridors, the hills, the industrial district near the bay and the unincorporated pockets next door such as Fairview and Cherryland. Calls on I-880 and on the Highway 92 approach to the San Mateo Bridge are a regular part of the day.",
     confidencePoints: [
-      { title: "Bridge-queue aware ETAs", body: "When CA-92 backs up, we reset expectations honestly." },
-      { title: "880 shoulder expertise", body: "Active-lane incidents get priority routing and CHP-aware staging." },
-      { title: "Flatbed-first for commuters", body: "EV and AWD daily drivers get protective loading." },
-      { title: "Industrial yard literacy", body: "We ask about dock height, forklift assist, and GVWR before rolling." },
-      { title: "Live dispatcher continuity", body: "Same voice from quote to hookup." },
+      {
+        "title": "Close to 880",
+        "body": "The Whipple Road yard sits beside the freeway, so a stall between Union City and San Lorenzo is a short run for us in either direction."
+      },
+      {
+        "title": "Set up for work trucks",
+        "body": "Hayward has a lot of freight. We keep medium and heavy duty wreckers available for vans, box trucks, tractors and trailers, not only passenger cars."
+      },
+      {
+        "title": "Straight answers on timing",
+        "body": "When the bridge approach or 880 is backed up, dispatch tells you so and gives you an estimate based on where the truck actually is."
+      }
+    ],
+    serviceHighlights: [
+      {
+        "title": "Light duty and flatbed towing",
+        "body": "Commuter cars, SUVs and pickups from home driveways, BART parking lots, shopping centers and the freeway shoulder, taken to any shop or address you name.",
+        "imageId": "light_suv_highway",
+        "featured": true
+      },
+      {
+        "title": "EV towing",
+        "body": "Electric and all wheel drive vehicles are loaded on a flatbed so no wheels turn on the road. Let dispatch know if the car will not shift out of park.",
+        "imageId": "light_luxury_flatbed"
+      },
+      {
+        "title": "Medium duty towing",
+        "body": "Cargo vans, service trucks, box trucks and small buses, including vehicles that are loaded when they break down.",
+        "imageId": "medium_commercial_truck_recovery"
+      },
+      {
+        "title": "Heavy duty towing and recovery",
+        "body": "Tractor trailers and other heavy trucks on 880 and 92 and in the industrial district, including trucks that are jackknifed or off the pavement.",
+        "imageId": "heavy_semi_box_trailer"
+      },
+      {
+        "title": "Equipment transport",
+        "body": "Forklifts, loaders, generators and other machinery moved between Hayward yards, plants and job sites.",
+        "imageId": "heavy_wheel_loader"
+      }
+    ],
+    commercialIntro: "Much of our Hayward work is commercial: delivery fleets, contractors and carriers running in and out of the industrial district. Hayward requires vehicles over three tons to stay on designated truck routes except for direct access to a pickup or delivery, and our wreckers follow the same routes when towing a heavy truck. Give dispatch the weight, the load and the yard or dock where the truck is sitting.",
+    localGuide: [
+      {
+        "title": "Stalled on 880 or the bridge approach",
+        "body": "On weekdays from 5:30 a.m. to 7:30 p.m. the Freeway Service Patrol covers I-880 and the Highway 92 approach through Hayward. Dial 511 and say \"Freeway Assist\" for free help with a flat, a dead battery or an empty tank. If the vehicle still will not run, the patrol tows it only to a safe drop spot off the freeway, not to a shop. On the San Mateo Bridge itself, Caltrans handles the response. Once you are off the freeway or the bridge, we can tow the vehicle to where it needs to go.",
+        "source": {
+          "label": "511.org Freeway Assist",
+          "url": "https://511.org/511phone/assist"
+        }
+      },
+      {
+        "title": "If Hayward Police had your vehicle towed",
+        "body": "The Hayward Police front counter is at 300 W. Winton Avenue. If you believe the tow was not valid, the registered or legal owner can ask for a hearing by calling 510-293-7223 and leaving a name, plate number and callback number. State law gives you 10 days from the date on the notice to ask. After the release is sorted out, we can move the vehicle from the storage yard if it does not run.",
+        "source": {
+          "label": "City of Hayward tow hearings",
+          "url": "https://www.hayward-ca.gov/services/city-services/towed-or-impounded-vehicle-hearings"
+        }
+      },
+      {
+        "title": "The 72 hour rule and commercial parking",
+        "body": "Hayward's traffic code does not allow a vehicle to be stored on a street or alley for more than 72 hours in a row, and it can be removed after that. Commercial vehicles are also restricted on residential streets except while making a pickup, a delivery or working at a job. If a broken down car or work truck is sitting at the curb, getting it moved within the 72 hours keeps it out of impound.",
+        "source": {
+          "label": "Hayward Traffic Code",
+          "url": "https://www.hayward-ca.gov/sites/default/files/documents/Web-TrafficCode.pdf"
+        }
+      },
+      {
+        "title": "Express lanes and the downtown loop",
+        "body": "The I-880 express lanes through Hayward operate on weekdays from 5 a.m. to 8 p.m. Downtown, traffic moves one way around a loop: north on Foothill Boulevard, south on Mission Boulevard and west on A Street. If you break down on the loop, tell us which of the three streets you are on so the truck comes around the right way the first time.",
+        "source": {
+          "label": "511.org I-880 Express Lanes",
+          "url": "https://511.org/travel/express-lanes/i-880-express-lanes"
+        }
+      }
     ],
     commonScenarios: [
-      "I-880 overheating near Tennyson Rd",
-      "CA-92 bridge approach tire blowouts",
-      "Mission Blvd retail lot jump-starts gone wrong",
-      "Industrial apron winch-outs",
-      "CSU East Bay area pickups",
+      "Overheated and stalled cars on I-880",
+      "Breakdowns on the Highway 92 approach to the bridge",
+      "Box trucks and vans down in the industrial district",
+      "Cars that will not start at BART parking lots",
+      "Collision tows from Mission Boulevard and Foothill Boulevard",
+      "Forklift and equipment moves between yards"
     ],
+    responseNote: "Hayward calls are covered from Whipple Road. Response time usually starts at about 15 minutes and can be less when a truck is already working nearby. It runs longer when 880 or the bridge approach is jammed, for calls up in the hills, and for jobs that need a heavy wrecker. You get an estimate from dispatch before you commit, and it is an estimate rather than a promise.",
     faqs: [
-      { q: "How fast near the San Mateo Bridge?", a: "ETA depends on 92 queue length — dispatch quotes live based on traffic radar and active units." },
-      { q: "Do you tow EVs?", a: "Flatbed-first standard for EVs." },
-      { q: "Can you handle work trucks?", a: "Yes — describe GVWR and cargo; medium-duty when needed." },
-      { q: "What if I am on 880 with no shoulder?", a: "Stay belted, hazards on, and follow CHP — we stage as soon as it is safe." },
-      { q: "Are you 24/7?", a: "Yes — live dispatch." },
-      { q: "Do you service Fairview?", a: "Yes — unincorporated pockets included in our Hayward zone routing." },
+      {
+        "q": "Can you tow me off the San Mateo Bridge?",
+        "a": "On the bridge itself, call 911 if you are in danger or dial 511 for Freeway Assist; Caltrans responds to stalls on the span. Once the vehicle is off the bridge, call us and we will tow it from the drop point to your shop or home."
+      },
+      {
+        "q": "Do you tow from the hills near Cal State East Bay?",
+        "a": "Yes. Tell dispatch if the vehicle is on a steep driveway or a narrow street so the driver knows what to expect before arriving."
+      },
+      {
+        "q": "Can you pick up a truck at a warehouse dock in Hayward?",
+        "a": "Yes. Give us the business name, the dock or gate, the weight of the truck and whether it is loaded."
+      },
+      {
+        "q": "My car broke down at a Hayward BART lot. What should I tell you?",
+        "a": "Which station, Hayward or South Hayward, and roughly where in the lot the car is parked. If it is in a garage, tell us the level."
+      },
+      {
+        "q": "Do you take vehicles from Hayward to other cities?",
+        "a": "Yes. We tow from Hayward to shops and homes anywhere in the Bay Area, and farther when needed. Give dispatch the destination for a quote."
+      }
     ],
+    primaryKeyword: "hayward towing",
     images: { hero: img("light_suv_highway"), services: [img("light_rivian_ev"), img("medium_commercial_truck_recovery"), img("light_accident_recovery")], finalCta: img("light_ram_truck") },
     relatedCities: [
       { slug: "san-leandro", anchorBlurb: "Marina & Davis St" },
@@ -156,23 +233,6 @@ export const eastBayCityLocations: LocationData[] = [
     relatedGuides: [
       { slug: "i-880-breakdown-hayward-guide", title: "I-880 breakdown Hayward guide" },
       { slug: "511-freeway-assist-vs-tow-truck-bay-area", title: "511 FSP vs tow truck" },
-    ],
-    serviceHighlights: [
-      { title: "880 / 92 merge rescue", body: "Cooling failures and fender-benders in high-stress merge zones.", imageId: "light_suv_highway", featured: true },
-      { title: "EV commuter flatbed", body: "Flatbed-first for bridge commuters and rideshare EVs.", imageId: "light_rivian_ev" },
-      { title: "Commercial truck assist", body: "Medium-duty options for loaded vans and small box trucks.", imageId: "medium_commercial_truck_recovery" },
-    ],
-    localKnowledge: [
-      { icon: "Route", title: "Heat + grade", body: "Summer climb toward 92 tests cooling — we ask if steam is visible." },
-      { icon: "MapPin", title: "Retail lots", body: "Southland and big-box lots need cone discipline — we bring them." },
-      { icon: "Car", title: "AWD density", body: "Flatbed default when driveline is questionable." },
-      { icon: "ShieldCheck", title: "Accountability", body: "Photo-ready securement for insurance." },
-    ],
-    stats: [
-      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
-      { value: "92/880", label: "Bridge & freeway fluency" },
-      { value: "24/7", label: "Live dispatch" },
-      { value: "Flatbed", label: "EV standard" },
     ],
     testimonials: [
       { name: "Rosa E.", neighborhood: "Fairview", vehicle: "Toyota RAV4 Hybrid", quote: "Bridge traffic was insane — dispatcher kept updating me without me having to ask." },
@@ -335,45 +395,122 @@ export const eastBayCityLocations: LocationData[] = [
   },
   {
     ...baseCity("san-leandro", "San Leandro"),
-    heroKicker: "Marina, Davis St industrial & 880 corridor",
-    metaTitle: "San Leandro Towing | 880, Marina & Industrial Fleet",
-    metaDescription:
-      "San Leandro tow trucks for I-880, Davis St, and Bayfair. Live dispatch, flatbed EV moves, and medium-duty for industrial fleets.",
-    h1: "San Leandro Towing Along 880, the Marina & Davis Street Industry",
-    heroSubhead: "Dispatch routes crews who know Bayfair traffic, marina wind exposure, and warehouse aprons along Davis.",
-    neighborhoodIntro:
-      "San Leandro connects Oakland airport logistics with East Bay commuters. We plan for 880 shoulder pressure, marina salt air breakdowns, and industrial GVWR realities.",
-    localIntro:
-      "Sprinter vans at Davis St yards and dead alternators at Bayfair need different trucks. Heavy Haulers triages with weight class, dock codes, and whether you need flatbed-first for AWD — so the first arrival can finish.",
-    primaryKeyword: "san leandro towing",
-    secondaryKeywords: ["tow truck san leandro", "i-880 san leandro", "davis st towing", "flatbed san leandro"],
-    longTailKeywords: ["bayfair towing", "marina san leandro tow truck", "industrial san leandro towing", "ev towing san leandro"],
-    lsiTerms: ["880", "marina", "industrial", "flatbed", "fleet", "dispatch"],
-    neighborhoodsServed: ["Broadmoor", "Estudillo Estates", "Washington Manor", "Mulford Gardens", "Bay-O-Vista", "Davis West", "Florence", "Halcyon", "Marina Faire", "Downtown San Leandro"],
-    freeways: ["I-880", "I-580", "CA-61 / Marina Blvd approaches"],
-    landmarks: ["San Leandro Marina", "Bayfair Center", "Davis St industrial corridor", "San Leandro BART", "Marina Blvd", "Parrott St retail"],
+    heroKicker: "Dispatched from our yard on Washington Avenue",
+    metaTitle: "San Leandro Towing | 24/7 Cars and Trucks | Heavy Haulers",
+    metaDescription: "24/7 towing in San Leandro from the Heavy Haulers yard on Washington Avenue. Flatbeds for cars and EVs, medium and heavy duty wreckers for work trucks and semis.",
+    h1: "San Leandro Towing, Based on Washington Avenue",
+    heroSubhead: "Flatbeds for cars and EVs and wreckers for work trucks, sent from inside San Leandro at any hour.",
+    localIntro: "Our San Leandro yard is at 14305 Washington Avenue, between I-880 and East 14th Street. From there Heavy Haulers tows for residents, body shops, dealerships and the many warehouses and manufacturers on the west side of the city. San Leandro sits between I-880 and I-580, and the two freeways have very different rules for trucks, which matters when a commercial vehicle has to be towed. Whatever you drive, the dispatcher will ask a few questions and send the truck suited to it.",
+    neighborhoodIntro: "We tow everywhere in San Leandro, from the hills east of 580 to the shoreline, including downtown, the Bayfair area, Washington Manor and the industrial streets around Davis Street and Marina Boulevard. We also pick up on I-880, I-580 and I-238 where they pass the city.",
     confidencePoints: [
-      { title: "880 shoulder expertise", body: "Merge-heavy segments near 238 and Davis need smart staging." },
-      { title: "Marina wind & salt awareness", body: "We check for slick surfaces and crosswind push on flatbeds." },
-      { title: "Industrial GVWR literacy", body: "Medium-duty routing for loaded work trucks." },
-      { title: "Flatbed-first for commuters", body: "EV and AWD Bayfair shoppers protected." },
-      { title: "Live dispatcher continuity", body: "No call-center bounce." },
+      {
+        "title": "In town, not across the bay",
+        "body": "Trucks are parked on Washington Avenue, a few blocks from 880, so most San Leandro addresses are a short drive away."
+      },
+      {
+        "title": "Know the truck rules",
+        "body": "Heavy trucks are banned from I-580 here. We plan heavy tows on 880 and 238 from the start so the job is legal."
+      },
+      {
+        "title": "Equipment for industry",
+        "body": "Medium and heavy duty wreckers and trailers are part of the fleet for the plants and warehouses that make up much of the city's west side."
+      }
+    ],
+    serviceHighlights: [
+      {
+        "title": "Light duty and flatbed towing",
+        "body": "Cars, SUVs and pickups from driveways, apartment lots, Bayfair and the two BART stations, delivered to the shop or address you choose.",
+        "imageId": "light_suv_highway",
+        "featured": true
+      },
+      {
+        "title": "EV towing",
+        "body": "Electric vehicles are carried on a flatbed. Tell us the make and whether the car can be put in neutral or tow mode.",
+        "imageId": "light_luxury_flatbed"
+      },
+      {
+        "title": "Medium duty towing",
+        "body": "Step vans, utility trucks and box trucks that work the industrial streets off Davis Street and Marina Boulevard.",
+        "imageId": "medium_att_service_truck"
+      },
+      {
+        "title": "Heavy duty towing and recovery",
+        "body": "Tractor trailers and other heavy trucks on I-880 and I-238 and at warehouse yards, loaded or empty.",
+        "imageId": "medium_commercial_truck_recovery"
+      },
+      {
+        "title": "Equipment transport",
+        "body": "Forklifts, compressors, generators and construction machines moved between San Leandro facilities and job sites.",
+        "imageId": "medium_industrial_pump"
+      }
+    ],
+    commercialIntro: "For carriers and fleet managers the key fact in San Leandro is the I-580 truck ban: trucks over 9,000 pounds are not allowed on 580 from Foothill Boulevard in San Leandro to Grand Avenue in Oakland. Freight moves on I-880 and I-238 instead, and inside the city through trucks have to stay on the designated truck routes, which include Davis Street, Merced Street and Teagarden Street. When one of your trucks is down, give us its weight and location and we will route the tow the same way.",
+    localGuide: [
+      {
+        "title": "Freeway breakdowns near San Leandro",
+        "body": "The Freeway Service Patrol covers I-880, I-580 and I-238 around San Leandro on weekdays from 5:30 a.m. to 7:30 p.m. Dial 511 and say \"Freeway Assist\". It is free for small fixes such as a flat or a jump start. If the car still will not go, the patrol tows it only to an approved drop spot off the freeway, not to a shop or your home. Outside those hours, or to get the vehicle to a repair shop, you need a tow company.",
+        "source": {
+          "label": "511.org Freeway Assist",
+          "url": "https://511.org/511phone/assist"
+        }
+      },
+      {
+        "title": "If San Leandro Police towed your vehicle",
+        "body": "The registered owner has to get a release from the San Leandro Police Department at 901 E. 14th Street before the tow yard will give the vehicle back. Bring current registration and a valid driver's license, or come with someone who has one. Fees differ depending on the type of impound, so ask the department which applies to you. You can also request a hearing on the tow within 10 days of the date on the notice.",
+        "source": {
+          "label": "City of San Leandro, Towed Vehicles",
+          "url": "https://www.sanleandro.org/383/Towed-Vehicles"
+        }
+      },
+      {
+        "title": "Cars left on the street",
+        "body": "San Leandro limits street parking to 72 hours in one spot under municipal code section 6-1-820. After a report, the city checks back and can tow a vehicle that has not moved. A car that will not start is better off in your driveway or at a shop than at the curb, and moving it early is simpler than recovering it from impound.",
+        "source": {
+          "label": "City of San Leandro, Abandoned Vehicles",
+          "url": "https://www.sanleandro.org/371/Abandoned-Vehicles"
+        }
+      },
+      {
+        "title": "No heavy trucks on I-580",
+        "body": "Caltrans prohibits trucks over 9,000 pounds on I-580 between Foothill Boulevard in San Leandro and Grand Avenue in Oakland, a stretch of 8.7 miles. Buses are exempt. I-238 and I-880 are the truck route around it. If you are driving a rental box truck, check its weight rating before you take 580.",
+        "source": {
+          "label": "Caltrans truck restrictions, Route 580",
+          "url": "https://dot.ca.gov/programs/traffic-operations/legal-truck-access/restrict-route-580"
+        }
+      }
     ],
     commonScenarios: [
-      "880 overheating near Marina Blvd exits",
-      "Bayfair parking lot winch-outs",
-      "Davis St fleet van no-starts",
-      "Marina lot flat tires",
-      "BART kiss-and-ride pickups",
+      "Stalls and flat tires on I-880",
+      "Work vans that will not start at warehouse yards",
+      "Collision tows from East 14th Street",
+      "Dead batteries at Bayfair and the BART stations",
+      "Rental and delivery box trucks that break down in town",
+      "Forklift and machinery moves between plants"
     ],
+    responseNote: "Because the yard is on Washington Avenue, many San Leandro calls are close by. Response time usually starts at about 15 minutes and can be shorter when a driver is already in the area. Rush hour on 880, calls in the hills east of 580 and heavy duty jobs take longer. Dispatch tells you what to expect when you call; treat it as an estimate, not a guarantee.",
     faqs: [
-      { q: "Do you tow near the marina?", a: "Yes — mention cross-street and whether surface is slick from salt spray." },
-      { q: "Can you handle work trucks?", a: "Yes — GVWR up front." },
-      { q: "Are you 24/7?", a: "Live dispatch always." },
-      { q: "Do you tow EVs?", a: "Flatbed-first standard." },
-      { q: "What about Bayfair on weekends?", a: "Busy lots — we coordinate staging to keep traffic moving." },
-      { q: "Can you pick up on 880?", a: "Yes — mile marker and direction help." },
+      {
+        "q": "Can a tow truck take my box truck on I-580 through San Leandro?",
+        "a": "Not if the combined weight is over the limit. Trucks over 9,000 pounds are banned from 580 between San Leandro and Oakland, so we tow heavy vehicles on 880 and 238."
+      },
+      {
+        "q": "Do you tow to and from Oakland Airport?",
+        "a": "Yes. The airport is just north of San Leandro off I-880 at 98th Avenue. Tell dispatch which lot or terminal curb the vehicle is at."
+      },
+      {
+        "q": "Can you pick up at a warehouse on Davis Street or Marina Boulevard?",
+        "a": "Yes. Give us the business name, the gate to use and whether the vehicle is at a dock, in a yard or on the street."
+      },
+      {
+        "q": "My car was towed by San Leandro Police. Can you bring it home?",
+        "a": "After you have the release from the police department and have settled with the storage yard, yes. We can tow the car home or to a shop if it cannot be driven."
+      },
+      {
+        "q": "Do you work nights and weekends in San Leandro?",
+        "a": "Yes. The San Leandro line is answered by a dispatcher 24 hours a day, every day of the year."
+      }
     ],
+    primaryKeyword: "san leandro towing",
     images: { hero: img("medium_commercial_truck_recovery"), services: [img("light_suv_highway"), img("light_rivian_ev"), img("medium_att_service_truck")], finalCta: img("light_ram_truck") },
     relatedCities: [
       { slug: "hayward", anchorBlurb: "Mission & 92 bridge" },
@@ -382,23 +519,6 @@ export const eastBayCityLocations: LocationData[] = [
       { slug: "berkeley", anchorBlurb: "I-80 & Ashby" },
       { slug: "pleasanton", anchorBlurb: "680 & Hacienda" },
       { slug: "richmond", anchorBlurb: "I-80 toward Carquinez" },
-    ],
-    serviceHighlights: [
-      { title: "880 / marina corridor", body: "Wind, salt, and shoulder-less merges handled with discipline.", imageId: "light_suv_highway", featured: true },
-      { title: "Industrial fleet assist", body: "Davis St yards and medium-duty depth.", imageId: "medium_commercial_truck_recovery" },
-      { title: "EV flatbed", body: "Commuter EV protection standard.", imageId: "light_rivian_ev" },
-    ],
-    localKnowledge: [
-      { icon: "Route", title: "880 choke points", body: "Davis vs Marina exits stack differently at rush — we plan for both." },
-      { icon: "Building2", title: "Yards", body: "Forklift assist questions up front." },
-      { icon: "Car", title: "AWD density", body: "Flatbed default when uncertain." },
-      { icon: "ShieldCheck", title: "Accountability", body: "Photo-ready securement." },
-    ],
-    stats: [
-      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
-      { value: "880", label: "Corridor fluency" },
-      { value: "24/7", label: "Live dispatch" },
-      { value: "Fleet", label: "Medium-duty ready" },
     ],
     testimonials: [
       { name: "Jorge M.", neighborhood: "Davis West", vehicle: "Isuzu NPR", quote: "Right truck, right straps. Yard manager was impressed." },

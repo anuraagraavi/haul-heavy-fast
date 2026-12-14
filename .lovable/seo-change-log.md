@@ -14,3 +14,9 @@ Search Console figures were supplied by the owner through 3 Dec 2026. Page, coun
 - Quote turnaround promises removed: GetQuote toast ("We'll get back to you within 15 minutes"), quote info line ("Most quotes processed within 15 minutes during business hours"), form note ("Get your detailed quote within 15 minutes"); ThankYou message and "Average response time: 15 minutes" step. Replaced with wording that makes no time promise.
 - prerender.test.cjs now holds 15 minute quote turnaround, the brand variant and Instant Pricing.
 - Not changed, awaiting owner: "rotator fleet" (heavy duty), "15 to 30 minute response" (light duty).
+
+## 14 Dec 2026: City pages batch 1 (preview only)
+- New city layout for all 26 cities: place name lists and slogan stats removed, coverage shown as prose, photo alt text describes the photo only.
+- Seven hub cities rewritten with sourced local sections, per city service and commercial copy, local FAQs and the owner's response time wording: San Jose, San Mateo, Redwood City, Hayward, San Leandro, Concord, Stockton. Testimonials, phone numbers, hub routing, forms and tracking unchanged.
+- Unique share of visible text on rewritten pages: 60% to 66% (other cities 30% to 51% until rewritten).
+- Sources: .lovable/research/city-pages-batch-1.md. Test: scripts/content-uniqueness.test.cjs. Fresh build, 38 tests passed.

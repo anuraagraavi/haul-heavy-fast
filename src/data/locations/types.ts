@@ -64,6 +64,14 @@ export interface ConfidencePoint {
   body: string;
 }
 
+/** Sourced, practical local information shown on a rewritten city page. */
+export interface LocalGuideSection {
+  title: string;
+  body: string;
+  /** Official page the facts were checked against */
+  source?: { label: string; url: string };
+}
+
 export interface LocationData {
   slug: string;
   kind: LocationKind;
@@ -75,13 +83,13 @@ export interface LocationData {
   phone: string;
   nearestHub: { city: string; address: string; phone: string };
   geo: { lat: number; lng: number };
-  neighborhoodsServed: string[];
-  freeways: string[];
-  landmarks: string[];
+  neighborhoodsServed?: string[];
+  freeways?: string[];
+  landmarks?: string[];
   primaryKeyword: string;
-  secondaryKeywords: string[];
-  longTailKeywords: string[];
-  lsiTerms: string[];
+  secondaryKeywords?: string[];
+  longTailKeywords?: string[];
+  lsiTerms?: string[];
   metaTitle: string;
   metaDescription: string;
   h1: string;
@@ -104,10 +112,16 @@ export interface LocationData {
   /** Optional localized blog guides for internal linking */
   relatedGuides?: RelatedGuideLink[];
   serviceHighlights: ServiceHighlight[];
-  localKnowledge: LocalKnowledgeItem[];
-  stats: LocationStat[];
+  localKnowledge?: LocalKnowledgeItem[];
+  stats?: LocationStat[];
   testimonials: LocationTestimonial[];
   signatureColor: LocationSignatureColor;
+  /** Rewritten city pages: sourced local sections ("what to know") */
+  localGuide?: LocalGuideSection[];
+  /** Rewritten city pages: commercial and heavy duty paragraph written for this city */
+  commercialIntro?: string;
+  /** Rewritten city pages: how a call works here and the response time statement */
+  responseNote?: string;
   /** County hub pages: major corridor blurbs */
   corridorCoverage?: CorridorCoverageItem[];
 }

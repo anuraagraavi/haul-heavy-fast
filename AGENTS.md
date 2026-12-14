@@ -6,7 +6,7 @@
 - Job gallery uses a uniform 4:3 crop grid (featured 2x2 first tile on "All"), not masonry. Why: mixed photo shapes left ragged dark gaps.
 - Homepage renders the gallery inline above WhyChooseUs (`<GlobalJobGallery inline />`); AppShell copy skips "/". Why: client wanted it higher on home.
 - Commercial service pages (/semi-truck-towing etc.) render from `src/data/commercialServices.ts` through one `CommercialServicePage`; fleet articles from `src/data/fleetArticles.ts`. Why: copy lives in one place and pages stay consistent.
-- Visible copy avoids hyphens and dashes and only states facts the business confirmed. Why: client writing standard and EEAT.
+- Visible copy uses natural punctuation and only states facts the business confirmed or an official source supports. Why: client writing standard and EEAT.
 - Commercial service display order is set by `COMMERCIAL_SERVICE_ORDER` in `src/data/commercialServices.ts`; menus and footer follow it; extra page depth lives in `src/data/commercialServiceExtras.ts`. Why: one place to change order and content.
 - Service page and gallery photos show no visible captions; each photo gets an alt text that describes what is actually in it. Why: client found the visible captions inaccurate.
 - Helmet owns per page head tags; main.tsx strips static description/canonical/og tags without data-rh, and prerender drops static duplicates. Why: one description and one canonical per page.
@@ -15,3 +15,5 @@
 - Use react-helmet-async everywhere, never react-helmet. Why: mixing the two duplicates head tags.
 - During prerender, main.tsx swaps requestAnimationFrame for setTimeout. Why: headless tabs throttle rAF and Helmet writes head tags in rAF, so pages shipped fallback titles.
 - scripts/prerender.test.cjs (run after build) gates raw metadata, brand labels and held claims; .lovable/claim-register.md lists held claims. Why: unverified claims must not return silently.
+- City pages: a rewritten city record carries `localGuide` (sourced local sections), `commercialIntro` and `responseNote`; the template then drops the old shared blocks, and `_shared.ts` applies only hub and phone to it. Sources for each fact go in `.lovable/research/`. Why: each city page must be mostly its own text with checkable facts.
+- City pages show no neighborhood, freeway or landmark lists; coverage is prose in `neighborhoodIntro`. `scripts/content-uniqueness.test.cjs` (run after build) enforces this and the unique text share for cities listed in its `REWRITTEN` array. Why: place name lists read as keyword stuffing.

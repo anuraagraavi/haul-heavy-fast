@@ -24,45 +24,122 @@ const img = (id: LandingImageId) => id;
 export const contraCostaCityLocations: LocationData[] = [
   {
     ...baseCity("concord", "Concord"),
-    heroKicker: "Todos Santos, Sunvalley & I-680 / CA-4 mesh",
-    metaTitle: "Concord Towing | 680, CA-4 & Willow Pass Fleet",
-    metaDescription:
-      "Concord tow trucks for I-680, CA-4, and Sunvalley Mall. Live dispatch, flatbed EV moves, and medium-duty for industrial corridors toward Pittsburg.",
-    h1: "Concord Towing Along I-680, CA-4 & the Sunvalley Retail Belt",
-    heroSubhead: "From Willow Pass industrial yards to Todos Santos dining rows, dispatch routes Contra Costa crews who understand 680 commuter surge.",
-    neighborhoodIntro:
-      "Concord is a 680 spine city with CA-4 freight pressure and dense retail. We plan for Sunvalley weekend traffic, industrial aprons near the refinery row approaches, and BART-adjacent pickups.",
-    localIntro:
-      "A seized caliper on 680 near Willow Pass or a fleet van at a logistics gate needs GVWR honesty before we roll. Heavy Haulers pairs Contra Costa dispatch with flatbed-first defaults for EV-heavy daily drivers and medium-duty depth for work trucks heading toward Antioch on CA-4.",
-    primaryKeyword: "concord towing",
-    secondaryKeywords: ["tow truck concord ca", "i-680 concord towing", "ca-4 tow concord", "flatbed concord"],
-    longTailKeywords: ["sunvalley mall tow truck", "willow pass towing", "ev towing concord", "todos santos tow"],
-    lsiTerms: ["680", "ca-4", "sunvalley", "flatbed", "fleet", "dispatch"],
-    neighborhoodsServed: ["Todos Santos", "Clayton Valley", "North Concord", "Sunvalley", "Holbrook", "Cowell", "Canterbury Village", "Todos Santos Plaza", "Concord Blvd corridor", "Willow Pass area"],
-    freeways: ["I-680", "CA-4", "CA-242"],
-    landmarks: ["Sunvalley Shopping Center", "Todos Santos Plaza", "Concord Pavilion", "Willow Pass Industrial", "Concord BART", "Mt. Diablo approaches"],
+    heroKicker: "Dispatched from our Concord yard on Folsom Court",
+    metaTitle: "Concord Towing | 24/7 Flatbed and Heavy Duty | Heavy Haulers",
+    metaDescription: "Heavy Haulers tows cars, EVs, vans and heavy trucks in Concord, CA 24 hours a day from our yard on Folsom Court, covering I-680, Highway 4 and Highway 242.",
+    h1: "Concord Towing on I-680, Highway 4 and Around Town",
+    heroSubhead: "A Concord based crew for cars, EVs, work trucks and semis, on the freeway or in your driveway.",
+    localIntro: "Heavy Haulers serves Concord from 4075 Folsom Court in the north part of the city, near Highway 4. Concord is where I-680, Highway 4 and Highway 242 come together, so a large share of our calls are freeway breakdowns and collisions. The rest come from neighborhoods off Clayton Road and Willow Pass Road, the shopping areas around Sunvalley, the two BART stations and the businesses in North Concord. One call to dispatch gets you a quote and the right size of truck.",
+    neighborhoodIntro: "We tow across Concord, from downtown and Todos Santos Plaza to the Clayton Road and Monument Boulevard corridors, North Concord and the streets near Buchanan Field. On the freeways we cover I-680, Highway 4 and Highway 242 through the city, and we take vehicles on to Walnut Creek, Pleasant Hill, Martinez, Pittsburg or wherever your shop is.",
     confidencePoints: [
-      { title: "680 commuter surge honesty", body: "We reset ETAs when Pleasant Hill / Walnut Creek stacks ripple north." },
-      { title: "CA-4 freight awareness", body: "Truck-heavy lanes need patient staging and cone discipline." },
-      { title: "Industrial GVWR depth", body: "Medium-duty for loaded vans and small box trucks." },
-      { title: "Flatbed-first for EV & AWD", body: "Protective loading for commuter crossovers." },
-      { title: "Live dispatcher continuity", body: "One owner for your call." },
+      {
+        "title": "Based in Concord",
+        "body": "The trucks are on Folsom Court, minutes from Highway 4 and 242, so help does not have to cross the Caldecott Tunnel or the Benicia Bridge to reach you."
+      },
+      {
+        "title": "Cars through semis",
+        "body": "Flatbeds for passenger cars and EVs, medium duty wreckers for vans and box trucks, and heavy wreckers for tractor trailers are all dispatched from the same number."
+      },
+      {
+        "title": "Clear about timing",
+        "body": "A crash on 680 can slow the whole area. Dispatch tells you where the truck is and when to expect it."
+      }
+    ],
+    serviceHighlights: [
+      {
+        "title": "Light duty and flatbed towing",
+        "body": "Family cars, SUVs and pickups from home, work, Sunvalley or a freeway shoulder, towed to the shop or address you pick.",
+        "imageId": "light_suv_highway",
+        "featured": true
+      },
+      {
+        "title": "EV towing",
+        "body": "Electric cars are moved on a flatbed with every wheel off the ground. Tell the dispatcher the model and whether it will shift into neutral.",
+        "imageId": "light_luxury_flatbed"
+      },
+      {
+        "title": "Medium duty towing",
+        "body": "Delivery vans, contractor trucks, box trucks and shuttle buses from business parks and job sites around Concord.",
+        "imageId": "medium_commercial_truck_recovery"
+      },
+      {
+        "title": "Heavy duty towing and recovery",
+        "body": "Tractor trailers, dump trucks and buses on Highway 4 and I-680, including recoveries after a crash or a rollover.",
+        "imageId": "heavy_semi_box_trailer"
+      },
+      {
+        "title": "Equipment transport",
+        "body": "Excavators, skid steers, lifts and other machinery hauled between Concord job sites, rental yards and shops.",
+        "imageId": "heavy_cat_dozer_golden_hour"
+      }
+    ],
+    commercialIntro: "Highway 4 carries steady truck traffic between I-680 and the industrial waterfront in Pittsburg and Antioch, and when a rig breaks down there we are close. Inside Concord, trucks over five tons have to stay on the city's truck routes unless they are making a pickup or delivery, and we plan heavy tows around that. Call with the weight, the load and the nearest exit or cross street.",
+    localGuide: [
+      {
+        "title": "Freeway breakdowns in Concord",
+        "body": "The Freeway Service Patrol covers I-680, Highway 4 and the Highway 242 corridor on weekdays from 5:30 a.m. to 7:30 p.m. Dial 511 and say \"Freeway Assist\" for a free tire change, a quick repair or a push to safety. It is not a ride to the repair shop: for that, or outside those hours, you need a tow company. When you call us from the freeway, give the route number, your direction and the last exit you passed. Concord has two separate junctions on 680, one with Highway 4 and one with Highway 242, and they are easy to mix up.",
+        "source": {
+          "label": "511.org Freeway Service Patrol",
+          "url": "https://511.org/511phone/fsp/about"
+        }
+      },
+      {
+        "title": "If Concord Police towed your car",
+        "body": "Start with Concord Police Parking Services at (925) 671-3259. Police headquarters is at 1350 Galindo Street. Have your plate number and the details of the tow ready, and ask what you need to bring before you go. Under state law the owner can ask the agency that ordered the tow for a hearing within 10 days of the date on the notice. If California Highway Patrol ordered the tow from the freeway, the hearing request goes to CHP, not to the city.",
+        "source": {
+          "label": "Concord Police Traffic Unit",
+          "url": "https://cityofconcord.org/1343/Traffic-Unit"
+        }
+      },
+      {
+        "title": "Parking at BART",
+        "body": "Concord and North Concord/Martinez stations both have parking, and BART's daily fee parking is for stays of up to 24 hours. Longer trips need one of BART's multi day parking options. If your car will not start when you get back to the station, tell us which station and which lot or garage level.",
+        "source": {
+          "label": "BART parking guide",
+          "url": "https://www.bart.gov/guide/parking"
+        }
+      },
+      {
+        "title": "Truck routes and express lanes",
+        "body": "Concord's truck route map limits trucks over five tons to designated routes, except for necessary access to load or unload. On I-680 the express lanes in Contra Costa County operate Monday through Friday from 5 a.m. to 8 p.m.",
+        "source": {
+          "label": "City of Concord truck route map",
+          "url": "https://www.cityofconcord.org/DocumentCenter/View/470/Truck-Route-Map-PDF"
+        }
+      }
     ],
     commonScenarios: [
-      "680 shoulder stalls near Willow Pass",
-      "CA-4 overheating toward Pittsburg",
-      "Sunvalley lot jump-starts",
-      "Todos Santos curb breakdowns",
-      "BART-adjacent pickups",
+      "Breakdowns on I-680 during the commute",
+      "Trucks stopped on Highway 4",
+      "Collision tows from Clayton Road and Willow Pass Road",
+      "Cars that will not start at BART",
+      "Dead batteries and lockups in the Sunvalley lots",
+      "Contractor trucks and equipment moves"
     ],
+    responseNote: "Concord calls are dispatched from Folsom Court. Response time usually starts at about 15 minutes and can be quicker when a truck is close. Commute hour backups on 680 and 4, calls on the edges of the city and heavy duty work add time. The dispatcher gives you an estimate up front. It is an estimate based on real conditions, not a guaranteed arrival time.",
     faqs: [
-      { q: "How fast on I-680 in Concord?", a: "Live ETA based on Pleasant Hill stack and active units." },
-      { q: "Do you tow on CA-4?", a: "Yes — mile marker and direction help CHP coordination." },
-      { q: "EV towing?", a: "Flatbed-first standard." },
-      { q: "Work trucks?", a: "GVWR first." },
-      { q: "Are you 24/7?", a: "Yes." },
-      { q: "Sunvalley busy day?", a: "We add staging time — honest windows." },
+      {
+        "q": "I am stuck where 680 meets Highway 4. What do you need to know?",
+        "a": "The route you are on, the direction you were heading and the last exit sign you saw. Stay in the vehicle with your seat belt on if you are close to traffic, and call 911 if you are in a lane."
+      },
+      {
+        "q": "Can you tow from the Concord or North Concord BART station?",
+        "a": "Yes. Tell us the station and the lot or garage level. If the car is in a garage, the dispatcher will ask about clearance."
+      },
+      {
+        "q": "Do you tow from Concord over to Walnut Creek or Martinez?",
+        "a": "Yes. We regularly take vehicles to shops and dealers in neighboring cities. Give us the destination for a quote."
+      },
+      {
+        "q": "Can you get into Buchanan Field?",
+        "a": "Areas behind the airport fence are access controlled, so the airport or your hangar operator has to authorize entry. We can meet the vehicle at a public gate or parking area."
+      },
+      {
+        "q": "Do you handle tractor trailers on Highway 4?",
+        "a": "Yes. Tell dispatch the weight, what the trailer is carrying and whether the truck can roll, and we send a heavy wrecker."
+      }
     ],
+    primaryKeyword: "concord towing",
     images: { hero: img("heavy_semi_box_trailer"), services: [img("light_suv_highway"), img("light_rivian_ev"), img("medium_commercial_truck_recovery")], finalCta: img("light_ram_truck") },
     relatedCities: [
       { slug: "walnut-creek", anchorBlurb: "Walnut Creek hub & BART" },
@@ -75,23 +152,6 @@ export const contraCostaCityLocations: LocationData[] = [
     relatedGuides: [
       { slug: "delivery-van-towing-concord-ca", title: "Delivery van towing Concord" },
       { slug: "i-680-breakdown-walnut-creek-checklist", title: "I-680 breakdown checklist" },
-    ],
-    serviceHighlights: [
-      { title: "680 / CA-4 corridor rescue", body: "Commuter and freight lanes with CHP-aware staging.", imageId: "light_suv_highway", featured: true },
-      { title: "Sunvalley retail flatbed", body: "EV shoppers and family SUVs with lot patience.", imageId: "light_rivian_ev" },
-      { title: "Industrial fleet assist", body: "Willow Pass yards and medium-duty depth.", imageId: "medium_commercial_truck_recovery" },
-    ],
-    localKnowledge: [
-      { icon: "Route", title: "680 ripple", body: "Walnut Creek incidents move ETAs in Concord — we monitor live." },
-      { icon: "Truck", title: "GVWR", body: "We avoid underrated wreckers on loaded trucks." },
-      { icon: "Car", title: "EV mix", body: "Flatbed default unless cleared." },
-      { icon: "ShieldCheck", title: "Trust", body: "DOT-compliant securement." },
-    ],
-    stats: [
-      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
-      { value: "680/4", label: "Corridor fluency" },
-      { value: "24/7", label: "Live dispatch" },
-      { value: "Fleet", label: "Medium-duty ready" },
     ],
     testimonials: [
       { name: "Carlos M.", neighborhood: "Sunvalley", vehicle: "Toyota Highlander", quote: "Mall traffic was wild — they still threaded the flatbed in safely." },

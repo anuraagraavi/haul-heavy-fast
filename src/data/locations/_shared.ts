@@ -167,6 +167,15 @@ export function applyScreenshotHubIfNeeded(data: LocationData): LocationData {
         : p,
     );
 
+  // Rewritten city pages carry their own description, subhead and cards; only the hub and phone are applied.
+  if (data.localGuide) {
+    return {
+      ...data,
+      phone: hub.phoneDisplay,
+      nearestHub: { city: hub.city, address: hub.addressLine, phone: hub.phoneDisplay },
+    };
+  }
+
   return {
     ...data,
     phone: hub.phoneDisplay,
