@@ -59,7 +59,7 @@ export const peninsulaCityLocations: LocationData[] = [
       },
       {
         "title": "Garage and tight space recovery",
-        "body": "Cars that will not start in apartment and office garages around SoMa and downtown. Give us the posted clearance and the level so we bring equipment that fits under the beams.",
+        "body": "Cars that will not start in apartment and office garages around SoMa and downtown. Give us the posted clearance and the level so we can plan how to bring the car out.",
         "imageId": "light_hillside_recovery"
       },
       {
@@ -124,7 +124,7 @@ export const peninsulaCityLocations: LocationData[] = [
       },
       {
         "q": "My car is in a garage with a low ceiling. What do you need to know?",
-        "a": "The posted clearance at the entrance, the level the car is on, and whether it rolls and steers. With that we can bring low clearance equipment to bring it up to the street and then load it on the flatbed."
+        "a": "The posted clearance at the entrance, the level the car is on, and whether it rolls and steers. With that we can plan how to bring it up to the street and load it on the flatbed."
       },
       {
         "q": "Can you collect my car from the impound on 7th Street?",
@@ -856,7 +856,7 @@ export const peninsulaCityLocations: LocationData[] = [
     faqs: [
       {
         "q": "My Tesla is locked in park with a dead 12 volt battery. Can you still load it?",
-        "a": "Yes. Tell dispatch the model and year. The driver brings what is needed to power the car enough to release it, or uses wheel skates to slide it onto the flatbed."
+        "a": "Yes. Tell dispatch the model and year. With that the driver comes prepared to release the car or to move it onto the flatbed without rolling it."
       },
       {
         "q": "Do you tow from the streets around Stanford?",
@@ -864,7 +864,7 @@ export const peninsulaCityLocations: LocationData[] = [
       },
       {
         "q": "Can a flatbed get into the downtown Palo Alto garages?",
-        "a": "Usually not, because of the height. Tell us the garage and level and we will bring low clearance equipment to move the car to the street, then load it there."
+        "a": "Usually not, because of the height. Tell us the garage and level and we will plan how to move the car to the street, then load it there."
       },
       {
         "q": "How do I keep the curb clear so the tow truck can load on my narrow street?",
@@ -916,7 +916,7 @@ export const peninsulaCityLocations: LocationData[] = [
       },
       {
         "title": "Easy on nice cars",
-        "body": "A flatbed is standard for low, electric and all wheel drive vehicles, with soft straps on the wheels rather than hooks on the frame."
+        "body": "A flatbed is standard for low, electric and all wheel drive vehicles."
       },
       {
         "title": "Clear before we start",
@@ -1156,7 +1156,7 @@ export const peninsulaCityLocations: LocationData[] = [
       },
       {
         "q": "Do you tow from office garages on Sand Hill Road?",
-        "a": "Yes. Give us the building address, the garage level and the posted clearance. Most of those garages need low clearance equipment to bring the car up to the street."
+        "a": "Yes. Give us the building address, the garage level and the posted clearance. Most of those garages are too low for a flatbed, so we plan how to bring the car up to the street first."
       },
       {
         "q": "Can you reach a car stopped on the Bayfront Expressway?",

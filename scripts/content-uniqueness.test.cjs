@@ -9,13 +9,13 @@ const { resolve, join } = require('node:path');
 const ROOT = resolve(__dirname, '..');
 const DIST = join(ROOT, 'dist');
 
-// Cities rewritten so far. Add each city here when its page is rewritten.
-const REWRITTEN = ['san-jose', 'san-mateo', 'redwood-city', 'hayward', 'san-leandro', 'concord', 'stockton'];
+// All 26 city pages are rewritten, so the distinctness rules cover every city in the sitemap.
 const MIN_UNIQUE_SHARE = 0.5;
 
 const cities = [...readFileSync(join(ROOT, 'public/sitemap.xml'), 'utf8').matchAll(/<loc>\s*https:\/\/heavytowpro\.com\/towing-([a-z-]+)\s*<\/loc>/g)]
   .map((m) => m[1])
   .filter((s) => s !== 'services');
+const REWRITTEN = cities; // every city page is rewritten; the rules apply to all of them
 
 const built = existsSync(join(DIST, 'index.html'));
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&#x27;|&rsquo;|’/g, "'").replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
