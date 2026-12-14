@@ -24,81 +24,126 @@ const img = (id: LandingImageId) => id;
 export const peninsulaCityLocations: LocationData[] = [
   {
     ...baseCity("san-francisco", "San Francisco"),
-    heroKicker: "Embarcadero to Twin Peaks — flatbed-first recovery",
-    metaTitle: "San Francisco Tow Truck & Flatbed Recovery | 24/7 Live Dispatch",
-    metaDescription:
-      "SF towing for hills, tight garages, and busy corridors. Live dispatch, flatbed for EV/AWD, and heavy-capable routing. Call for immediate help.",
-    h1: "San Francisco Towing Built for Hills, Garages & Busy Corridors",
-    heroSubhead: "Live dispatch routes the right rig for steep grades, SOMA garages, and Bay Bridge corridor traffic — day or night.",
-    neighborhoodIntro:
-      "From the Financial District to the Sunset, we coordinate pickups where shoulder space is tight, garages are low-clearance, and traffic moves fast. Tell dispatch your cross streets and vehicle type — we stage the approach before we roll.",
-    localIntro:
-      "San Francisco is not a flat grid. Steep blocks, one-way pinch points, and underground garages mean the wrong truck shows up late — or not at all. Heavy Haulers dispatches with neighborhood context: we ask about clearance, angle, and drivetrain so your vehicle is moved once, safely, with flatbed-first thinking for AWD, EVs, and performance cars.",
-    primaryKeyword: "san francisco towing",
-    secondaryKeywords: ["tow truck san francisco", "flatbed towing sf", "24/7 towing san francisco", "garage towing san francisco"],
-    longTailKeywords: ["ev towing san francisco", "underground garage tow sf", "us-101 tow truck san francisco", "accident recovery financial district"],
-    lsiTerms: ["flatbed", "dispatch", "recovery", "hills", "garage clearance", "ev transport"],
-    neighborhoodsServed: [
-      "SOMA / Yerba Buena",
-      "Financial District",
-      "Mission District",
-      "Marina / Cow Hollow",
-      "Pacific Heights",
-      "Richmond District",
-      "Sunset District",
-      "Bayview / Hunters Point",
-      "North Beach",
-      "Tenderloin",
-      "Potrero Hill",
-      "Hayes Valley",
-    ],
-    freeways: ["US-101", "I-280", "I-80"],
-    landmarks: ["Bay Bridge approaches", "Embarcadero & Ferry Building", "Golden Gate Park", "Salesforce Transit Center", "Moscone Center", "Lombard / Russian Hill", "Treasure Island / Yerba Buena Island"],
+    heroKicker: "Dispatched from our Brisbane yard, just south of the city line",
+    metaTitle: "San Francisco Towing | 24/7 Flatbed and Heavy Duty | Heavy Haulers",
+    metaDescription: "Heavy Haulers tows cars, EVs, vans and trucks in San Francisco at any hour from our yard in Brisbane. Hills, garages and freeway shoulders. Call for a quote and a time estimate.",
+    h1: "Towing in San Francisco, Hills and Garages Included",
+    heroSubhead: "Flatbeds and wreckers for cars, EVs, delivery vans and big trucks anywhere in the city, sent from a yard a few minutes down 101.",
+    localIntro: "Heavy Haulers runs its San Francisco trucks out of 351 Industrial Way in Brisbane, right off US 101 at the southern edge of the city. That puts us close to Bayview, the Mission, Potrero Hill and SoMa, and a straight run up 101 or 280 to the rest of town. San Francisco is hard on vehicles and on tow trucks alike: steep grades, tight garages, double parked streets and almost no shoulder. When you call, dispatch asks what the vehicle is, exactly where it sits and where it is going, then sends a truck that can actually get to it.",
+    neighborhoodIntro: "We tow across all of San Francisco, from the Financial District and SoMa to the Sunset, the Richmond, the Marina, Noe Valley and the Excelsior, plus the 101 and 280 freeway segments inside the city. Tell us if the car is on a hill, in an alley or below ground, because that changes which truck we send.",
     confidencePoints: [
-      { title: "Neighborhood-aware dispatch", body: "We capture garage height, one-way restrictions, and hill grade so the crew arrives with the right equipment plan." },
-      { title: "Flatbed-first for sensitive drivetrains", body: "AWD, EV, and lowered vehicles are protected with transport methods designed to reduce rollback and binding risk." },
-      { title: "One dispatcher, start to finish", body: "You are not bounced between call centers — the same voice tracks ETA, route changes, and on-scene updates." },
-      { title: "Commercial & fleet capable", body: "Service vans, box trucks, and municipal-style units can be routed to medium- and heavy-duty resources when the job demands it." },
-      { title: "Clear scope before hookup", body: "Dispatch confirms what we are doing, where we are going, and what to expect before any loading begins — no surprises at delivery." },
+      {
+        "title": "Close to the city line",
+        "body": "The Brisbane yard sits beside 101, so a truck is on the freeway into San Francisco within a couple of minutes of leaving."
+      },
+      {
+        "title": "Used to San Francisco streets",
+        "body": "Our drivers load on grades, in narrow one way streets and beside streetcar tracks every week, and they know where a flatbed can and cannot stop."
+      },
+      {
+        "title": "You talk to dispatch, not a menu",
+        "body": "The San Francisco line is answered by a dispatcher at any hour, and the quote covers the trip from pickup to drop off."
+      }
+    ],
+    serviceHighlights: [
+      {
+        "title": "Flatbed and EV towing",
+        "body": "Electric cars, all wheel drive cars and anything low rides flat on the deck. On a steep block the driver will usually load from the downhill side, so tell us which way the car is facing.",
+        "imageId": "light_luxury_flatbed",
+        "featured": true
+      },
+      {
+        "title": "Light duty towing",
+        "body": "Cars, SUVs and pickups from a curb in the Sunset, a driveway in Bernal Heights or the side of the Central Freeway, taken to your shop, dealer or home.",
+        "imageId": "light_suv_tree_lined"
+      },
+      {
+        "title": "Garage and tight space recovery",
+        "body": "Cars that will not start in apartment and office garages around SoMa and downtown. Give us the posted clearance and the level so we bring equipment that fits under the beams.",
+        "imageId": "light_hillside_recovery"
+      },
+      {
+        "title": "Medium duty towing",
+        "body": "Delivery vans, box trucks, shuttle buses and work trucks, the vehicles that keep the city's shops, hotels and job sites supplied.",
+        "imageId": "medium_recology_street"
+      },
+      {
+        "title": "Heavy duty towing and equipment transport",
+        "body": "Buses, tractor trailers and motorhomes on 101 and 280, and construction machinery moved by lowboy to and from building sites in the city.",
+        "imageId": "heavy_semi_box_trailer"
+      }
+    ],
+    commercialIntro: "Contractors, delivery fleets and bus operators call us for breakdowns inside San Francisco. Have the gross weight, the load and the exact block ready, along with any loading zone or alley we can work from. If the truck is hauling fuel or other placarded cargo, say so: Caltrans does not allow flammable tank vehicles or certain explosives on the Bay Bridge, so the route east has to be planned around that.",
+    localGuide: [
+      {
+        "title": "If the city towed your car",
+        "body": "Cars towed by SFMTA or the police go to the city impound at 450 7th Street, which is open 24 hours a day, holidays included. Call 415-865-8200 to confirm the vehicle is there before you go. The registered owner has to claim it in person and pay the fees, and someone acting for the owner may need a signed form. Some oversized vehicles are taken to a second lot in Daly City instead. If the car does not run once it is released, we can pick it up from the impound.",
+        "source": {
+          "label": "SFMTA towed vehicles",
+          "url": "https://www.sfmta.com/getting-around/drive-park/towed-vehicles"
+        }
+      },
+      {
+        "title": "Contesting a tow in San Francisco",
+        "body": "You can ask SFMTA for a hearing within 30 days of the tow date, in writing, by phone or by video. If the car is still in the impound and you cannot pay to get it out, the agency offers a hearing within two business days through its Tow Hearing Coordinator at 415-646-2020. Tows ordered by the police department are handled separately by its STOP unit.",
+        "source": {
+          "label": "SFMTA contest a tow",
+          "url": "https://www.sfmta.com/getting-around/drive-park/towed-vehicles/contest-tow"
+        }
+      },
+      {
+        "title": "The 72 hour rule and hill parking",
+        "body": "Where no other limit is posted, a car can stay in one spot on a San Francisco street for up to 72 hours. After that it can be marked, and it can be towed if it has not moved by the time on the notice. A residential permit does not change this. On any grade of 3 percent or more you are also expected to curb your wheels and set the brake. If a car that will not start is coming up on 72 hours, moving it to a shop or a driveway is cheaper than an impound.",
+        "source": {
+          "label": "SFMTA parking rules",
+          "url": "https://www.sfmta.com/getting-around/drive-park/how-avoid-parking-tickets"
+        }
+      },
+      {
+        "title": "Stalled on 101 or 280 in the city",
+        "body": "The Freeway Service Patrol works the 101 and 280 corridors in San Francisco on weekdays from 5:30 a.m. to 7:30 p.m. It is free, and it will try a quick fix or move you off the freeway to a spot chosen by CHP, but it will not take the car to your mechanic. Breakdowns on the bridges are handled by Caltrans crews rather than the patrol. Once you are off the freeway or off the bridge, call us for the tow to wherever the car needs to go.",
+        "source": {
+          "label": "511.org Freeway Service Patrol",
+          "url": "https://511.org/511phone/fsp/faq"
+        }
+      }
     ],
     commonScenarios: [
-      "US-101 / Central Freeway merge breakdowns",
-      "I-280 shoulder incidents near Glen Park / Balboa Park",
-      "Underground garage extractions in SOMA high-rises",
-      "Flatbed requests from Pacific Heights steep blocks",
-      "EV transport after 12V or charging faults",
-      "Post-accident staging near Embarcadero / Folsom corridors",
+      "Cars that will not start in underground garages",
+      "Breakdowns on 101 near Hospital Curve and on 280",
+      "Electric cars out of charge on a hill",
+      "Collision tows to body shops in the Bayshore and SoMa",
+      "Delivery vans and box trucks down in a loading zone",
+      "Cars released from the 7th Street impound that do not run"
     ],
+    responseNote: "San Francisco calls are covered from our Brisbane yard at the south end of the city. Response time usually starts at about 15 minutes for the southern and eastern neighborhoods and can be shorter when a truck is already in town. The Richmond, the Marina and the far side of the Sunset take longer, and so does anything during a ballgame, a parade or the evening commute. Dispatch tells you the estimate before you commit, and it is an estimate, not a promise.",
     faqs: [
       {
-        q: "How fast can a truck reach me in San Francisco?",
-        a: "Dispatch quotes a live ETA based on active units, traffic, and your exact address. Active-lane and safety-critical calls are prioritized.",
+        "q": "Can you load a car on a steep San Francisco street?",
+        "a": "Yes. Tell dispatch the cross streets and whether the car points uphill or downhill. On steep blocks the driver chocks the wheels and loads from the low side, and may ask to roll the car to a flatter spot first if it is safe."
       },
       {
-        q: "Do you recover vehicles from underground garages?",
-        a: "Yes — when you call, share ceiling height, ramp pitch, and pillar spacing if you know them. We route low-clearance-capable flatbeds and plan extraction angles before arrival.",
+        "q": "My car is in a garage with a low ceiling. What do you need to know?",
+        "a": "The posted clearance at the entrance, the level the car is on, and whether it rolls and steers. With that we can bring low clearance equipment to bring it up to the street and then load it on the flatbed."
       },
       {
-        q: "Do you tow Teslas, Rivians, and other EVs?",
-        a: "Yes. EVs are transported with flatbed-first methods to protect high-voltage systems and drivetrain components, with soft straps and wheel-focused securement.",
+        "q": "Can you collect my car from the impound on 7th Street?",
+        "a": "Yes, once you have claimed it and paid the city's fees. Only the registered owner or an authorized person can get it released. After that we can tow it from the lot to a shop or your home."
       },
       {
-        q: "Can you tow from the Bay Bridge approach or downtown pinch points?",
-        a: "Yes. We coordinate safe staging with CHP or parking control when needed and pick up at the nearest legal loading zone when shoulder access is not available.",
+        "q": "Do you take cars from San Francisco to the East Bay or the Peninsula?",
+        "a": "Yes. We tow from the city to any Bay Area address. Give us both ends of the trip so the quote covers the full distance and any bridge toll."
       },
       {
-        q: "Do you handle commercial vans and small box trucks in SF?",
-        a: "Yes. Describe vehicle height, weight class, and cargo type — we can route medium-duty equipment when the job exceeds light-duty limits.",
+        "q": "Do you work during Giants games and big events?",
+        "a": "Yes. Trucks keep running, but closed streets and event traffic slow everyone down, so the estimate dispatch gives you will reflect that."
       },
       {
-        q: "Will I know what happens before you load my car?",
-        a: "Yes. Dispatch walks through the plan, securement approach, and drop-off details so you can make an informed decision before we begin.",
-      },
-      {
-        q: "Are you available nights and weekends?",
-        a: "Dispatch is 24/7. After-hours calls route the same way — live answers and active Bay Area coverage.",
-      },
+        "q": "Can you tow a tour bus or a loaded box truck inside the city?",
+        "a": "Yes, with a medium or heavy wrecker. Have the weight and the length ready, and tell us about any low wires, tight turns or bus zones near the vehicle."
+      }
     ],
+    primaryKeyword: "san francisco towing",
     images: { hero: img("light_hillside_recovery"), services: [img("light_luxury_flatbed"), img("light_rivian_ev"), img("medium_recology_street")], finalCta: img("light_suv_highway") },
     relatedCities: [
       { slug: "daly-city", anchorBlurb: "Fog belt & Skyline Blvd — same Peninsula dispatch desk" },
@@ -112,36 +157,6 @@ export const peninsulaCityLocations: LocationData[] = [
       { slug: "sfo-vehicle-towed-what-to-do", title: "SFO vehicle towed guide" },
       { slug: "511-freeway-assist-vs-tow-truck-bay-area", title: "511 FSP vs tow truck" },
       { slug: "car-towed-san-francisco", title: "Car towed San Francisco" },
-    ],
-    serviceHighlights: [
-      {
-        title: "Hill-grade & tight-street flatbed recovery",
-        body: "Russian Hill, Telegraph Hill, and Bernal grades need controlled winching and flatbed angles — not a rushed hook.",
-        imageId: "light_hillside_recovery",
-        featured: true,
-      },
-      {
-        title: "SOMA & FiDi garage planning",
-        body: "Low ceilings and tight turns are common — we pre-stage equipment and walk the path with you when possible.",
-        imageId: "light_luxury_flatbed",
-      },
-      {
-        title: "EV & performance car transport",
-        body: "Flatbed-first securement for Tesla, Rivian, Porsche, and other sensitive drivelines.",
-        imageId: "light_rivian_ev",
-      },
-    ],
-    localKnowledge: [
-      { icon: "MountainSnow", title: "Terrain we navigate", body: "Steep one-ways, cable-car corridors, and tourist-heavy blocks need patience and the right wheel lift / flatbed combo." },
-      { icon: "Route", title: "Hot corridors", body: "US-101 / Central Freeway, I-280 approaches, and Bay Bridge on-ramps see frequent breakdown and fender-bender calls." },
-      { icon: "Clock", title: "What we ask first", body: "Cross streets, garage vs curb, EV vs gas, automatic vs manual park, and whether wheels turn freely." },
-      { icon: "ShieldCheck", title: "Why drivers trust us here", body: "Documented securement checks, and dispatch that stays on the line until you are safe." },
-    ],
-    stats: [
-      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
-      { value: "24/7", label: "Live dispatch answers" },
-      { value: "Flatbed-first", label: "EV & AWD standard" },
-      { value: "Bay Area", label: "Multi-hub backup routing" },
     ],
     testimonials: [
       {
@@ -164,49 +179,137 @@ export const peninsulaCityLocations: LocationData[] = [
       },
     ],
     signatureColor: "orange",
-    corridorCoverage: undefined,
   },
   {
     ...baseCity("daly-city", "Daly City"),
-    heroKicker: "Skyline Blvd, Westlake & BART-adjacent coverage",
-    metaTitle: "Daly City Towing & Flatbed Service | Skyline & 280 Corridor",
-    metaDescription:
-      "Daly City tow trucks for I-280, US-101, and residential hills. Live dispatch, flatbed for EV/AWD, and careful routing near BART. Call now.",
-    h1: "Daly City Towing for Fog Belt Hills & Commuter Corridors",
-    heroSubhead: "From Westlake to the Top of the Hill, dispatch routes crews who know Skyline curves and BART-adjacent congestion.",
-    neighborhoodIntro:
-      "Daly City blends dense residential hills with fast freeway access. We plan for fog, grade, and tight driveways — especially near Mission Street retail and the Serramonte corridor.",
-    localIntro:
-      "Breakdowns on Skyline or stalled traffic near Daly City BART need a crew that understands coastal moisture, brake fade on grades, and where to stage safely on Mission. Heavy Haulers keeps the questions practical — vehicle height, curb vs driveway, and whether you need a flatbed for AWD — so the first truck out is the right one.",
-    primaryKeyword: "daly city towing",
-    secondaryKeywords: ["tow truck daly city", "i-280 towing daly city", "flatbed towing daly city", "skyline blvd tow truck"],
-    longTailKeywords: ["tow truck near daly city bart", "ev towing daly city", "serramonte towing", "westlake daly city tow"],
-    lsiTerms: ["skyline", "bart", "fog", "flatbed", "dispatch", "grade"],
-    neighborhoodsServed: ["Westlake", "Top of the Hill", "Serramonte", "St. Francis", "Original Daly City", "Bayshore", "Southern Hills", "Mission Street corridor"],
-    freeways: ["I-280", "US-101", "CA-1"],
-    landmarks: ["Daly City BART", "Cow Palace", "Serramonte Center", "John Daly Boulevard", "Skyline Blvd", "San Bruno Mountain trails access"],
+    heroKicker: "Ten minutes up 101 and 280 from our Brisbane yard",
+    metaTitle: "Daly City Towing | 24/7 Tow Trucks and Flatbeds | Heavy Haulers",
+    metaDescription: "Towing in Daly City from Heavy Haulers' yard in Brisbane. Cars, EVs, vans and trucks on I-280, Highway 1 and the hills of Westlake and St. Francis Heights. Call for a quote.",
+    h1: "Daly City Towing, on 280, Skyline and Every Hill Between",
+    heroSubhead: "A flatbed or wrecker for your car, EV, van or truck in Daly City, sent from the yard next door in Brisbane.",
+    localIntro: "Daly City sits where I-280, Highway 1 and Skyline Boulevard come together, and a lot of Peninsula traffic passes through it in fog. Heavy Haulers covers the city from 351 Industrial Way in Brisbane, on the other side of San Bruno Mountain. Our drivers come over on Guadalupe Canyon Parkway or around on 101 and 280, depending on where you are. Tell dispatch your cross streets or the nearest freeway exit, what you are driving and where it should go, and we will send a truck sized for it.",
+    neighborhoodIntro: "We tow in every part of Daly City, including Westlake, Serramonte, St. Francis Heights, Crocker, Southern Hills and the Top of the Hill, as well as Colma and Broadmoor next door. Many streets here are steep and lined with parked cars on both sides, so let us know if the vehicle is on a grade or boxed in.",
     confidencePoints: [
-      { title: "Hill & fog aware routing", body: "We factor visibility and grade when dispatching — coastal weather changes traction and staging points fast." },
-      { title: "Flatbed-first for AWD crossovers", body: "Popular AWD SUVs in Daly City neighborhoods are protected with flatbed transport when conditions demand it." },
-      { title: "BART-adjacent pickups", body: "We coordinate curb space near stations and busy arterials so you are not left blocking Mission Street traffic." },
-      { title: "Live dispatcher continuity", body: "One contact updates ETA, driver details, and on-scene status — no phone-tree runaround." },
-      { title: "Fleet-friendly coordination", body: "Commercial vans and contractor trucks along Mission can be routed to medium-duty support when needed." },
+      {
+        "title": "Based over the hill",
+        "body": "Our nearest trucks are in Brisbane, a short drive from the east side of Daly City and from the 280 and 101 ramps."
+      },
+      {
+        "title": "Careful in fog and on grades",
+        "body": "Drivers set out cones and lights before they load, which matters on Skyline and 280 when visibility drops."
+      },
+      {
+        "title": "One quote for the whole trip",
+        "body": "Dispatch prices the tow from where the car sits to where it is going before a truck is sent."
+      }
+    ],
+    serviceHighlights: [
+      {
+        "title": "Flatbed and EV towing",
+        "body": "Electric and all wheel drive cars are carried on a flatbed. If the car is out of charge at Serramonte Center or stuck in a home garage, tell us whether it will go into neutral.",
+        "imageId": "light_rivian_ev",
+        "featured": true
+      },
+      {
+        "title": "Light duty towing",
+        "body": "Sedans, SUVs and pickups from a Westlake driveway, a spot near the BART station or the shoulder of 280, delivered to the shop or address you pick.",
+        "imageId": "light_suv_highway"
+      },
+      {
+        "title": "Hillside and driveway recovery",
+        "body": "Cars that have rolled against a curb, slid off a steep driveway or bottomed out, winched back onto pavement before they are loaded.",
+        "imageId": "light_hillside_recovery"
+      },
+      {
+        "title": "Medium duty towing",
+        "body": "Work vans, box trucks and shuttle buses that serve the shopping centers, the car dealers on Serramonte Boulevard and the cemeteries in Colma.",
+        "imageId": "medium_att_service_truck"
+      },
+      {
+        "title": "Heavy duty towing",
+        "body": "Buses, motorhomes and tractor trailers on 280 and Highway 1, including loaded trucks that cannot be driven off the freeway.",
+        "imageId": "heavy_semi_box_trailer"
+      }
+    ],
+    commercialIntro: "If you run vans or trucks through Daly City, note that the city does not allow oversized vehicles to park on any street from 5 p.m. to 7 a.m. A truck that breaks down late in the day cannot simply be left at the curb overnight. Call with the weight, the length and where it is, and we will move it to your yard or a shop before the restriction starts.",
+    localGuide: [
+      {
+        "title": "Getting a release from Daly City Police",
+        "body": "When Daly City Police have a car towed, the tow yard will not hand it over until you bring a release from the department at City Hall, 333 90th Street, second floor. The city says releases are available 24 hours a day. Bring a valid driver's license or a licensed driver, proof of insurance and current registration or a DMV moving permit. The registered owner has to be there or give written authorization. Towing and storage charges are paid separately at the yard. If the car cannot be driven afterward, we can tow it from the yard.",
+        "source": {
+          "label": "Daly City vehicle releases",
+          "url": "https://www.dalycity.org/571/Vehicle-Releases"
+        }
+      },
+      {
+        "title": "No overnight street parking for oversized vehicles",
+        "body": "Under city ordinance, oversized vehicles may not park on any Daly City street between 5 p.m. and 7 a.m. The definition covers vehicles 22 feet or longer, 6 feet 6 inches or wider, with more than two axles, or rated at 10,000 pounds or more. That takes in many box trucks, motorhomes and trailers.",
+        "source": {
+          "label": "Daly City Ordinance 1467",
+          "url": "https://www.dalycity.org/DocumentCenter/View/7934/Ordinance-1467"
+        }
+      },
+      {
+        "title": "Street sweeping tickets last the full posted time",
+        "body": "Daly City can cite a car at any point during the posted sweeping hours, even after the sweeper has passed, because a second pass or a hand crew may follow. If your car will not start on a sweeping day, it is worth having it moved rather than hoping the truck has already been by.",
+        "source": {
+          "label": "Daly City street sweeping",
+          "url": "https://dalycity.org/459/Street-Sweeping-Parking-Restrictions-Cit"
+        }
+      },
+      {
+        "title": "Leaving a car at Daly City BART",
+        "body": "BART does not allow a car to stay in its lots for more than 24 hours unless it is a weekend or you hold multi day reserved parking for a trip. A car left longer can be fined or towed at the owner's expense. If yours will not start when you get back to the station, call before it runs past the limit.",
+        "source": {
+          "label": "BART parking rules",
+          "url": "https://www.bart.gov/siteinfo/parking"
+        }
+      },
+      {
+        "title": "Stalled on 280 or 101",
+        "body": "On weekdays from 5:30 a.m. to 7:30 p.m. the Freeway Service Patrol covers the northern Peninsula stretches of 280 and 101. It is free and can change a tire or add a gallon of fuel. If the car still will not go, the patrol moves it to a safe place off the freeway and leaves it there. We handle the tow from that point to your mechanic or your home.",
+        "source": {
+          "label": "511.org Freeway Service Patrol",
+          "url": "https://511.org/511phone/fsp/faq"
+        }
+      }
     ],
     commonScenarios: [
-      "I-280 shoulder stalls near Daly City / Colma",
-      "US-101 slowdowns near Geneva Ave exits",
-      "Residential driveway winch-outs on steep grades",
-      "Flat tires and brake issues on Skyline Blvd",
-      "EV flatbed requests from Serramonte retail lots",
+      "Breakdowns on 280 near the Highway 1 split",
+      "Cars that will not start at Serramonte Center",
+      "Dead batteries after a week parked in the fog",
+      "Vehicles stuck on steep driveways",
+      "Cars left too long at the BART station",
+      "Dealer and body shop transfers along Serramonte Boulevard"
     ],
+    responseNote: "Daly City is covered from our Brisbane yard. Response time usually starts at about 15 minutes for the east side of the city and can be quicker when a truck is passing on 280. Westlake, the Skyline side and the coast take a little longer, and heavy fog slows everything. You get the estimate from dispatch on the phone, and it is an estimate rather than a guarantee.",
     faqs: [
-      { q: "How fast is service in Daly City?", a: "You get a live ETA from dispatch based on traffic on I-280 / US-101 and which unit is closest to your neighborhood." },
-      { q: "Do you tow from Skyline Blvd?", a: "Yes — tell us mile marker or nearest cross street, which way you were headed, and whether all wheels roll." },
-      { q: "Can you pick up near Daly City BART?", a: "Yes. We will guide you to the safest staging point and keep dispatch updated if police or parking staff need to be involved." },
-      { q: "Do you transport EVs?", a: "Flatbed-first methods are standard for EVs to protect batteries and drivetrain components." },
-      { q: "What if I am on a steep driveway?", a: "We may use controlled winching plus flatbed — share photos if you can so dispatch plans the crew and gear." },
-      { q: "Are you available late night?", a: "Yes — 24/7 live dispatch for Daly City and Peninsula backup hubs." },
+      {
+        "q": "Do you tow from the 280 shoulder in Daly City?",
+        "a": "Yes. Give dispatch the direction you were heading and the last exit sign you passed. Stay in the car with your seat belt on if you are close to traffic."
+      },
+      {
+        "q": "Can I leave my broken down work truck on the street overnight?",
+        "a": "Usually not if it is an oversized vehicle. Daly City bans those from every street between 5 p.m. and 7 a.m. We can move it to a yard or shop the same day."
+      },
+      {
+        "q": "Where do I get the paper I need to pick up a car Daly City Police towed?",
+        "a": "From the police department at City Hall on 90th Street, which issues releases around the clock. Bring your license, insurance and registration. We can tow the car from the storage yard after that if it does not run."
+      },
+      {
+        "q": "Do you also cover Colma and Broadmoor?",
+        "a": "Yes. Both are surrounded by Daly City and are served by the same trucks."
+      },
+      {
+        "q": "My car slid partway down my driveway. Can you pull it back?",
+        "a": "In most cases, yes. The driver winches it back to level ground first and then decides whether it can be driven or needs a tow."
+      },
+      {
+        "q": "Can you take my car from Daly City into San Francisco?",
+        "a": "Yes. A lot of our Daly City tows end at shops and dealers in the city or farther down the Peninsula. Tell us the address and it goes into the quote."
+      }
     ],
+    primaryKeyword: "daly city towing",
     images: { hero: img("light_suv_tree_lined"), services: [img("light_suv_highway"), img("light_rivian_ev"), img("light_ram_truck")], finalCta: img("light_accident_recovery") },
     relatedCities: [
       { slug: "san-francisco", anchorBlurb: "SF hills & garages — same dispatch network" },
@@ -215,23 +318,6 @@ export const peninsulaCityLocations: LocationData[] = [
       { slug: "burlingame", anchorBlurb: "Broadway corridor & SFO approach" },
       { slug: "redwood-city", anchorBlurb: "Mid-Peninsula dispatch anchor" },
       { slug: "palo-alto", anchorBlurb: "Stanford / El Camino flatbed routing" },
-    ],
-    serviceHighlights: [
-      { title: "Skyline & coastal grade recovery", body: "Controlled approaches for fog-prone curves and limited shoulder space.", imageId: "light_suv_mountain", featured: true },
-      { title: "Commuter corridor towing", body: "I-280 and US-101 incidents with safe merge assistance guidance from dispatch.", imageId: "light_suv_highway" },
-      { title: "EV & hybrid flatbed", body: "Protective loading for Prius Prime, Tesla, and other electrified daily drivers.", imageId: "light_rivian_ev" },
-    ],
-    localKnowledge: [
-      { icon: "MapPin", title: "Where we stage", body: "Mission Street, John Daly Blvd, and Serramonte Blvd have different curb rules — we pick the safest legal spot." },
-      { icon: "Route", title: "Corridors we know", body: "I-280 / 19th Ave transitions and US-101 / I-380 splits are frequent call zones." },
-      { icon: "Car", title: "Vehicle specifics", body: "AWD hatchbacks and compact SUVs are common — we default to flatbed when tires or transfer cases are compromised." },
-      { icon: "ShieldCheck", title: "Trust signals", body: "DOT-minded crews, documented tie-down checks, and dispatch recordings for accountability." },
-    ],
-    stats: [
-      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
-      { value: "Flatbed-ready", label: "EV & AWD coverage" },
-      { value: "24/7", label: "Live answers" },
-      { value: "Peninsula", label: "Multi-hub routing" },
     ],
     testimonials: [
       { name: "Angela R.", neighborhood: "Westlake", vehicle: "Subaru Outback", quote: "Fog was heavy on Skyline — they still found us fast and walked us through the flatbed process calmly." },
@@ -242,45 +328,134 @@ export const peninsulaCityLocations: LocationData[] = [
   },
   {
     ...baseCity("south-san-francisco", "South San Francisco"),
-    heroKicker: "Biotech row, Oyster Point & US-101 industrial belt",
-    metaTitle: "South San Francisco Towing | SFO Corridor & 101 Service",
-    metaDescription:
-      "South City towing for US-101, I-380, and industrial fleets. Live dispatch, flatbed EV transport, and medium-duty when you need muscle.",
-    h1: "South San Francisco Towing for SFO Corridor & Industrial Fleets",
-    heroSubhead: "Dispatch knows Oyster Point, Lindenville, and the US-101 merge — built for fleet vans, box trucks, and commuter breakdowns.",
-    neighborhoodIntro:
-      "South San Francisco blends biotech campuses with heavy industrial access. We route for loading docks, tight yard gates, and high-volume commuter lanes toward SFO and the Peninsula.",
-    localIntro:
-      "When a delivery van dies at Oyster Point or a box truck blocks a warehouse apron, minutes matter. Heavy Haulers pairs South City geography with fleet-aware dispatch — asking axle weight, dock height, and whether forklifts are available — so we send a crew that can execute without a second roll.",
-    primaryKeyword: "south san francisco towing",
-    secondaryKeywords: ["tow truck south san francisco", "us-101 towing ssf", "flatbed south city", "industrial towing south san francisco"],
-    longTailKeywords: ["oyster point towing", "sfo cargo area tow truck", "genentech corridor towing", "i-380 breakdown tow"],
-    lsiTerms: ["fleet", "us-101", "industrial", "flatbed", "medium duty", "dispatch"],
-    neighborhoodsServed: ["Oyster Point", "Lindenville", "Sunshine Gardens", "Paradise Valley", "Sign Hill", "Brentwood (SSF)", "Downtown SSF", "Southwood"],
-    freeways: ["US-101", "I-380", "I-280"],
-    landmarks: ["SSF Sign / Industrial City", "Genentech campus area", "SFO north cargo approaches", "Point San Bruno Park", "Costco Business Center corridor"],
+    heroKicker: "Next door to our Brisbane yard on the 101 corridor",
+    metaTitle: "South San Francisco Towing | 24/7 Car and Truck Towing | Heavy Haulers",
+    metaDescription: "Heavy Haulers tows cars, EVs, work vans and heavy trucks in South San Francisco from our Brisbane yard. Oyster Point, downtown and 101. Call for a quote and a time estimate.",
+    h1: "South San Francisco Towing for Cars, Vans and Heavy Trucks",
+    heroSubhead: "From Oyster Point and the East of 101 industrial area to Westborough, with trucks based one exit north.",
+    localIntro: "South San Francisco is a working city: biotech campuses at Oyster Point, warehouses and freight forwarders east of 101, the airport just to the south, and neighborhoods climbing the hill toward Skyline. Heavy Haulers covers it from 351 Industrial Way in Brisbane, the next city up Bayshore Boulevard. Because so much of the traffic here is commercial, we get as many calls for vans, box trucks and tractor trailers as for cars. Dispatch asks what the vehicle is and what it weighs, then sends a flatbed, a medium wrecker or a heavy wrecker to match.",
+    neighborhoodIntro: "We tow throughout South San Francisco: downtown and Grand Avenue, Sunshine Gardens, Westborough, Winston Manor, Avalon, Sign Hill and the whole industrial district east of 101 out to Oyster Point. We also reach the 101, 280 and 380 freeway segments around the city.",
     confidencePoints: [
-      { title: "Industrial gate literacy", body: "We ask about yard rules, PPE requirements, and dock numbers so drivers check in cleanly." },
-      { title: "Medium-duty when light is not enough", body: "Loaded vans and small box trucks route to the right GVWR equipment." },
-      { title: "US-101 merge expertise", body: "Shoulder pickups near I-380 and San Bruno Ave need coordinated staging — dispatch guides you." },
-      { title: "Flatbed for EV & luxury commuters", body: "Tesla, Lucid, and BMW daily drivers get flatbed-first handling." },
-      { title: "Transparent handoff", body: "You know who is coming, what they are driving, and what happens before hookup." },
+      {
+        "title": "One exit away",
+        "body": "Our Brisbane yard is a few minutes up Bayshore Boulevard and 101, which keeps the drive short for calls east of the freeway and downtown."
+      },
+      {
+        "title": "Set up for commercial vehicles",
+        "body": "We send medium and heavy wreckers here regularly, and dispatch asks about weight and cargo before choosing a truck."
+      },
+      {
+        "title": "Straight answers on timing",
+        "body": "You get a time estimate and a price for the full trip before anything is hooked up."
+      }
+    ],
+    serviceHighlights: [
+      {
+        "title": "Medium duty towing",
+        "body": "Cargo vans, box trucks, reefer trucks and shuttle buses from loading docks and yards along East Grand Avenue, Utah Avenue and South Airport Boulevard.",
+        "imageId": "medium_commercial_truck_recovery",
+        "featured": true
+      },
+      {
+        "title": "Heavy duty towing and recovery",
+        "body": "Tractor trailers and buses on 101 and 380 and in the freight district, including loaded trucks and trailers that have to be moved separately.",
+        "imageId": "heavy_semi_reefer"
+      },
+      {
+        "title": "Flatbed and EV towing",
+        "body": "Electric cars and company vehicles from campus garages at Oyster Point and from homes on the west side, carried flat with all four wheels secured.",
+        "imageId": "light_luxury_flatbed"
+      },
+      {
+        "title": "Light duty towing",
+        "body": "Cars and pickups from Grand Avenue, the Miller Avenue garage, the BART station on Mission Road or a hillside street in Westborough.",
+        "imageId": "light_suv_highway"
+      },
+      {
+        "title": "Equipment transport",
+        "body": "Forklifts, scissor lifts and construction machinery hauled between job sites, rental yards and warehouses on the Peninsula.",
+        "imageId": "heavy_wheel_loader"
+      }
+    ],
+    commercialIntro: "South San Francisco designates signed truck routes for vehicles over three tons, and the city code lists every public street east of 101 as one, along with El Camino Real, Junipero Serra Boulevard and part of Hickey Boulevard. In practice that means a heavy truck can be worked on and towed almost anywhere in the industrial district, while a breakdown on a west side residential street takes more planning. Tell dispatch the weight and the address and we will sort out the route.",
+    localGuide: [
+      {
+        "title": "If South San Francisco Police towed your vehicle",
+        "body": "Call the police department at 650-877-8900 with your plate number, or go to the station with photo identification showing you are the registered owner. If the tow was for expired registration or five or more unpaid parking tickets, clear that with DMV first and bring the receipts. Anyone without a valid license needs to bring a licensed driver. The police give you the release and you pay towing and storage to the tow company. You can also ask for a post storage hearing, which the city says must be requested in person at the department.",
+        "source": {
+          "label": "South San Francisco Police services",
+          "url": "https://www.ssfca.gov/Departments/Police-Department/Divisions/Services"
+        }
+      },
+      {
+        "title": "72 hours on the street, in a lot or in the Miller garage",
+        "body": "City code section 11.40.160 bars leaving a vehicle on a public street or in a public lot for more than 72 hours in a row, and the city applies the same limit to the Miller Avenue garage. Officers may chalk tires and note the odometer, and the police say that just pushing or rolling the car a few feet does not count as moving it. A car that does not run needs to go somewhere off the street before the clock runs out.",
+        "source": {
+          "label": "South San Francisco Police FAQs",
+          "url": "https://www.ssfca.gov/Departments/Police-Department/FAQs"
+        }
+      },
+      {
+        "title": "Where heavy trucks are allowed",
+        "body": "Vehicles over three tons gross weight are expected to stay on signed truck routes. Under the municipal code those include all public streets east of US 101, El Camino Real and Junipero Serra Boulevard through the city, and Hickey Boulevard between the two.",
+        "source": {
+          "label": "South San Francisco Municipal Code 11.32",
+          "url": "https://ecode360.com/43446702"
+        }
+      },
+      {
+        "title": "Cars left at the BART station",
+        "body": "At the South San Francisco station on Mission Road, BART's rules limit parking to 24 hours unless it is a weekend or you have reserved multi day parking for a trip. Cars that overstay can be fined or towed. If you come back to a car that will not start, a quick call keeps it from becoming an overstay.",
+        "source": {
+          "label": "BART parking rules",
+          "url": "https://www.bart.gov/siteinfo/parking"
+        }
+      },
+      {
+        "title": "Breakdowns on 101 and 280",
+        "body": "The Freeway Service Patrol covers 101 and 280 past South San Francisco on weekdays from 5:30 a.m. to 7:30 p.m. Its drivers will try to get you going for free. If they cannot, they move the vehicle off the freeway to a location picked by CHP and no farther. From there, the tow to a repair shop is a job for us.",
+        "source": {
+          "label": "511.org Freeway Service Patrol",
+          "url": "https://511.org/511phone/fsp/faq"
+        }
+      }
     ],
     commonScenarios: [
-      "US-101 commuter breakdowns near South Airport Blvd",
-      "I-380 tire / cooling failures near SFO",
-      "Biotech fleet vans at Oyster Point",
-      "Warehouse apron winch-outs",
-      "EV flatbed from downtown SSF charging lots",
+      "Box trucks down at loading docks east of 101",
+      "Breakdowns on 101 near the Oyster Point and Grand Avenue exits",
+      "Company cars that will not start in campus garages",
+      "Rental cars failing on the way to the airport",
+      "Cars nearing the 72 hour limit on the street",
+      "Forklift and equipment moves between warehouses"
     ],
+    responseNote: "South San Francisco is the closest city to our Brisbane yard after Brisbane itself. Response time usually starts at about 15 minutes and is often shorter east of 101 when a truck is free. Westborough and the Skyline side take a bit longer, and a heavy wrecker takes longer to send than a flatbed. Dispatch gives you the estimate when you call, and it is not a guarantee.",
     faqs: [
-      { q: "Do you tow near SFO?", a: "Yes — tell us terminal area or cargo road if applicable; we coordinate legal staging and keep dispatch updated on airport traffic patterns." },
-      { q: "Can you handle light box trucks?", a: "Yes. Describe GVWR, height, and load — we route medium-duty wreckers when needed." },
-      { q: "Do you offer flatbed towing?", a: "Standard for AWD, EV, and many luxury vehicles to reduce drivetrain stress." },
-      { q: "What if I am stuck in an industrial yard?", a: "Share gate codes or guard booth instructions when allowed; we plan winch direction before arrival." },
-      { q: "Are you available 24/7?", a: "Live dispatch around the clock for South City and Peninsula backups." },
-      { q: "How do I get an ETA?", a: "Call dispatch — we provide a live window and update you if traffic on 101 shifts the plan." },
+      {
+        "q": "Can you tow a loaded box truck from a dock on East Grand Avenue?",
+        "a": "Yes. Tell us the gross weight, what it is carrying and whether the dock area has room for a wrecker to back in. If the load has to be moved to another truck first, say so and we will time the tow around it."
+      },
+      {
+        "q": "My rental car died on the way to SFO. What should I do?",
+        "a": "Get to a safe spot, call the rental company so they know, then call us with your location. We can take the car to the rental return or wherever the company tells you."
+      },
+      {
+        "q": "Do you pick up from the biotech campuses at Oyster Point?",
+        "a": "Yes. Let the campus security desk know a tow truck is coming and give us the building and garage level. Most of these are flatbed jobs."
+      },
+      {
+        "q": "Is rolling my car a few feet enough to beat the 72 hour rule?",
+        "a": "No. South San Francisco Police say pushing or rolling a vehicle does not count as moving it. If it does not run, have it towed to a shop or a private driveway."
+      },
+      {
+        "q": "Do you handle trailers as well as the tractors?",
+        "a": "Yes. We can tow a tractor and trailer together or move them one at a time, depending on the damage and the weight."
+      },
+      {
+        "q": "Can a tow truck reach my street in Westborough?",
+        "a": "Yes. The hills and curves there are fine for a flatbed. Give us the house number and tell us if the car is on a steep driveway."
+      }
     ],
+    primaryKeyword: "south san francisco towing",
     images: { hero: img("medium_commercial_truck_recovery"), services: [img("light_rivian_ev"), img("medium_att_service_truck"), img("light_suv_highway")], finalCta: img("light_ram_truck") },
     relatedCities: [
       { slug: "san-francisco", anchorBlurb: "Downtown SF & Bay Bridge routing" },
@@ -289,23 +464,6 @@ export const peninsulaCityLocations: LocationData[] = [
       { slug: "burlingame", anchorBlurb: "Broadway / Rollins corridor" },
       { slug: "redwood-city", anchorBlurb: "Port & downtown dispatch anchor" },
       { slug: "fremont", anchorBlurb: "East Bay auto row & 880 corridor" },
-    ],
-    serviceHighlights: [
-      { title: "Fleet & utility van recovery", body: "Telecom and contractor vans staged with cable reel awareness and height checks.", imageId: "medium_att_service_truck", featured: true },
-      { title: "101 / 380 commuter rescue", body: "Fast shoulder assessments with CHP coordination when required.", imageId: "light_suv_highway" },
-      { title: "EV flatbed commuter coverage", body: "Protective loading for daily EV drivers along the biotech belt.", imageId: "light_rivian_ev" },
-    ],
-    localKnowledge: [
-      { icon: "Building2", title: "Industrial yards", body: "Oyster Point and Centennial Way have different traffic patterns — we plan entry and exit before we arrive." },
-      { icon: "Route", title: "Freeway pressure points", body: "US-101 at I-380 and San Bruno Ave see frequent thermal failures during climb." },
-      { icon: "Truck", title: "Equipment matching", body: "We align wreckers to GVWR so you are not left with an under-rated truck." },
-      { icon: "ShieldCheck", title: "Accountability", body: "DOT-compliant securement and photo-ready documentation for fleet managers." },
-    ],
-    stats: [
-      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
-      { value: "Fleet-ready", label: "Medium-duty routing" },
-      { value: "24/7", label: "Live dispatch" },
-      { value: "SFO-adjacent", label: "Corridor experience" },
     ],
     testimonials: [
       { name: "Kevin P.", neighborhood: "Oyster Point", vehicle: "Ford Transit (fleet)", quote: "They understood our guard booth process and still hit a tight ETA — huge for patient samples on ice." },
@@ -594,45 +752,134 @@ export const peninsulaCityLocations: LocationData[] = [
   },
   {
     ...baseCity("palo-alto", "Palo Alto"),
-    heroKicker: "Stanford, University Ave & Sand Hill EV focus",
-    metaTitle: "Palo Alto Towing | Stanford, EV Flatbed & 101/280",
-    metaDescription:
-      "Palo Alto tow trucks for US-101, I-280, and campus-adjacent pickups. Live dispatch, white-glove flatbed for EVs & exotics, and discreet service.",
-    h1: "Palo Alto Towing for Stanford, Sand Hill & El Camino Real",
-    heroSubhead: "Dispatch routes crews trained for low-clearance garages, high-value EVs, and Sand Hill commute pressure.",
-    neighborhoodIntro:
-      "Palo Alto demands discretion and precision — from University Ave retail to Stanford Hospital traffic and Sand Hill venture offices.",
-    localIntro:
-      "A dead Model S outside a Sand Hill firm or a bent wheel on Embarcadero near the baylands needs more than a generic hook. Heavy Haulers emphasizes flatbed-first transport, soft-strap discipline, and calm communication when clients are on speaker with their insurance agent. We treat Palo Alto as a premium corridor, not a cookie-cutter tow.",
-    primaryKeyword: "palo alto towing",
-    secondaryKeywords: ["tow truck palo alto", "stanford towing", "flatbed palo alto", "sand hill road tow"],
-    longTailKeywords: ["ev towing palo alto", "university ave tow truck", "california ave towing", "luxury car tow palo alto"],
-    lsiTerms: ["stanford", "sand hill", "flatbed", "ev", "luxury", "dispatch"],
-    neighborhoodsServed: ["Downtown Palo Alto", "Old Palo Alto", "Professorville", "Barron Park", "Green Acres", "Southgate", "Evergreen Park", "Midtown", "Stanford (adjacent)", "Embarcadero corridor"],
-    freeways: ["US-101", "I-280", "Oregon Expy / arterial network"],
-    landmarks: ["Stanford University", "Stanford Shopping Center", "Palo Alto Caltrain", "Sand Hill Road", "California Ave", "Mitchell Park"],
+    heroKicker: "Covered from Redwood City, up 101 and El Camino Real",
+    metaTitle: "Palo Alto Towing | 24/7 Flatbed and EV Towing | Heavy Haulers",
+    metaDescription: "Towing in Palo Alto from Heavy Haulers. Flatbeds for cars and EVs, wreckers for vans and trucks, downtown, around Stanford and on 101 and 280. Call for a quote and time estimate.",
+    h1: "Palo Alto Towing for Cars, EVs and Work Trucks",
+    heroSubhead: "Careful flatbed towing downtown, in the neighborhoods and around the university, with heavier trucks available when the job calls for one.",
+    localIntro: "Palo Alto runs from the baylands and 101 across El Camino Real to the research park and the foothills along 280. Heavy Haulers covers it from our yard at 1320 Marshall Street in Redwood City, a few exits north. Much of our work here is electric cars and newer vehicles that have to be carried flat, along with contractor trucks working on the constant home construction. Tell dispatch where the vehicle is, what it is and where you want it taken, and we will send the truck that suits it.",
+    neighborhoodIntro: "We tow across Palo Alto: downtown and University Avenue, California Avenue, Old Palo Alto, Midtown, Barron Park, College Terrace, the Stanford Research Park and the streets around the university and the medical center, plus Los Altos and the 101 and 280 freeway segments nearby.",
     confidencePoints: [
-      { title: "White-glove flatbed discipline", body: "High-value vehicles get soft straps, low-angle ramps, and patient loading." },
-      { title: "Campus-adjacent etiquette", body: "We respect Stanford traffic patterns, bike lanes, and pedestrian-heavy crossings." },
-      { title: "EV fluency", body: "Tesla, Lucid, Rivian — we confirm tow mode and power state before rolling." },
-      { title: "Sand Hill timing honesty", body: "When 280 backs up, we reset ETAs immediately — no ghost trucks." },
-      { title: "Insurance-friendly documentation", body: "Photos and strap placement notes available for claims packets." },
+      {
+        "title": "A short run from Redwood City",
+        "body": "Our trucks come down 101 or El Camino Real, so there is no bridge or mountain road between the yard and Palo Alto."
+      },
+      {
+        "title": "Careful with electric and low cars",
+        "body": "Vehicles are loaded on a flatbed and tied down by the wheels, and the driver will ask about tow mode before touching anything."
+      },
+      {
+        "title": "Plain pricing",
+        "body": "Dispatch quotes the tow from pickup to destination and tells you the estimate before a truck leaves."
+      }
+    ],
+    serviceHighlights: [
+      {
+        "title": "Flatbed and EV towing",
+        "body": "The service we provide most in Palo Alto. Teslas, Rivians, Lucids and other electric cars are moved flat, whether they are out of charge, locked in park or headed in for body work.",
+        "imageId": "light_rivian_ev",
+        "featured": true
+      },
+      {
+        "title": "Light duty towing",
+        "body": "Cars and SUVs from a downtown garage, a driveway in Midtown or the shoulder of Oregon Expressway, delivered to your mechanic, your dealer or your house.",
+        "imageId": "light_luxury_flatbed"
+      },
+      {
+        "title": "Medium duty towing",
+        "body": "Contractor trucks, delivery vans and shuttle buses, including vehicles working in the research park and at building sites in the neighborhoods.",
+        "imageId": "medium_att_service_truck"
+      },
+      {
+        "title": "Heavy duty towing",
+        "body": "Buses, motorhomes and tractor trailers on 101 and 280, sent with a wrecker rated for the weight.",
+        "imageId": "heavy_semi_box_trailer"
+      },
+      {
+        "title": "Equipment transport",
+        "body": "Excavators, skid steers and lifts brought to and from job sites by lowboy, following the city's truck routes in and out.",
+        "imageId": "heavy_wheel_loader"
+      }
+    ],
+    commercialIntro: "For trucks and equipment, Palo Alto has rules worth knowing before the tow. The city directs trucks to enter by San Antonio Road from 101, Page Mill Road from 280, El Camino Real or Alma Street, and it requires a wide load permit for any oversized vehicle on city streets, with about three business days for approval. Tell dispatch the dimensions and weight, and we will work out whether the move can go right away or needs a permit first.",
+    localGuide: [
+      {
+        "title": "Every parked vehicle has to move within 72 hours",
+        "body": "The city states that any vehicle parked on a public street must be moved every 72 hours, and it runs an abandoned vehicle hotline at 650-329-2258 that neighbors can call. If your car has broken down at the curb and the repair is going to take a while, having it towed to a shop or onto private property keeps it from being reported.",
+        "source": {
+          "label": "City of Palo Alto parking",
+          "url": "https://www.paloalto.gov/Departments/Transportation/Parking"
+        }
+      },
+      {
+        "title": "Holding curb space for a truck",
+        "body": "If a tow truck, moving truck or delivery needs room at the curb in a residential area, Palo Alto Parking Enforcement will post temporary no parking signs when you call 650-329-2258 and leave the details. In commercial areas the request goes to Development Services at 650-329-2496. This helps on narrow streets where a flatbed needs a clear stretch to load.",
+        "source": {
+          "label": "City of Palo Alto parking",
+          "url": "https://www.paloalto.gov/Departments/Transportation/Parking"
+        }
+      },
+      {
+        "title": "Truck routes and wide loads",
+        "body": "Trucks are told to stay on the nearest truck route and to enter the city from 101 by San Antonio Road, from 280 by Page Mill Road, or along El Camino Real or Alma Street. Oversized vehicles need a city wide load permit under Municipal Code chapter 10.48. The city notes it does not control oversized moves on El Camino Real, 101, 280 or the Page Mill, Oregon and Foothill expressways, which fall to other agencies.",
+        "source": {
+          "label": "Palo Alto wide load permits",
+          "url": "https://www.paloalto.gov/Departments/Transportation/Apply-for-a-Wide-Load-Permit"
+        }
+      },
+      {
+        "title": "Caltrain station parking",
+        "body": "At the Palo Alto and California Avenue stations, Caltrain's rules apply: vehicles must fit in one space, oversized vehicles are not allowed and multi day parking is not permitted. A car that fails in the lot should be moved the same day.",
+        "source": {
+          "label": "Caltrain parking",
+          "url": "https://www.caltrain.com/rider-information/parking"
+        }
+      },
+      {
+        "title": "If you break down on 101 or 280",
+        "body": "Dial 511 and say \"Freeway Assist\" for a breakdown that is not an emergency. During weekday patrol hours a Freeway Service Patrol truck may reach you first; it helps for free and will move the car off the freeway if it cannot be restarted, but only to a nearby safe spot. We take it from that spot to wherever the repair will happen.",
+        "source": {
+          "label": "511.org Freeway Service Patrol",
+          "url": "https://511.org/511phone/fsp/faq"
+        }
+      }
     ],
     commonScenarios: [
-      "Sand Hill Road EV flatbed requests",
-      "University Ave retail lot pickups",
-      "I-280 incidents near Page Mill / Alpine",
-      "Garage extractions downtown",
-      "Hospital-adjacent staging",
+      "Electric cars that will not charge or shift out of park",
+      "Cars that will not start in downtown garages",
+      "Stalls on Oregon Expressway and Embarcadero Road",
+      "Breakdowns on 101 near the San Antonio Road exit",
+      "Contractor trucks and equipment at home building sites",
+      "Tows to dealers and body shops on the Peninsula"
     ],
+    responseNote: "Palo Alto is covered from Redwood City. Response time usually starts at about 15 minutes for the north end of town and can be shorter when a truck is nearby. South Palo Alto, the foothills along 280 and the hours around school and commute traffic take longer. Dispatch gives you a real estimate on the phone. It is an estimate, not a guarantee.",
     faqs: [
-      { q: "Do you tow exotics and low cars?", a: "Yes — mention ground clearance and aftermarket lips; we bring boards and longer ramps when needed." },
-      { q: "Can you pick up at Stanford?", a: "Yes — follow campus traffic rules; share the nearest gate or lot name and any permit requirements." },
-      { q: "How do you tow Teslas?", a: "Flatbed-first with tow mode guidance; we avoid dragging drive wheels on performance trims." },
-      { q: "What if I am on Sand Hill at rush hour?", a: "We coordinate staging in turnout pockets and update ETA as 280 fluctuates." },
-      { q: "Do you handle commercial vans?", a: "Yes — describe height/weight for proper equipment assignment." },
-      { q: "Are you discreet for executive vehicles?", a: "Yes — unmarked options can be discussed with dispatch depending on availability." },
+      {
+        "q": "My Tesla is locked in park with a dead 12 volt battery. Can you still load it?",
+        "a": "Yes. Tell dispatch the model and year. The driver brings what is needed to power the car enough to release it, or uses wheel skates to slide it onto the flatbed."
+      },
+      {
+        "q": "Do you tow from the streets around Stanford?",
+        "a": "Yes. Give us the street or the lot name and any permit gate we need to pass. Campus lots have their own rules, so stay with the car if you can."
+      },
+      {
+        "q": "Can a flatbed get into the downtown Palo Alto garages?",
+        "a": "Usually not, because of the height. Tell us the garage and level and we will bring low clearance equipment to move the car to the street, then load it there."
+      },
+      {
+        "q": "How do I keep the curb clear so the tow truck can load on my narrow street?",
+        "a": "For a planned move, call Palo Alto Parking Enforcement at 650-329-2258 and ask for temporary no parking signs. For an urgent tow, the driver works with the space available."
+      },
+      {
+        "q": "Do you serve Los Altos and Los Altos Hills?",
+        "a": "Yes. They are next to Palo Alto and we tow there regularly, including long private driveways in the hills."
+      },
+      {
+        "q": "Can you bring an excavator to a job site in Palo Alto?",
+        "a": "Yes. Give us the machine's weight and dimensions. Standard sizes can usually go on the truck routes right away; oversized loads need a city permit first."
+      }
     ],
+    primaryKeyword: "palo alto towing",
     images: { hero: img("light_luxury_flatbed"), services: [img("light_rivian_ev"), img("light_suv_tree_lined"), img("medium_att_service_truck")], finalCta: img("light_ram_truck") },
     relatedCities: [
       { slug: "menlo-park", anchorBlurb: "Willow & El Camino twin city routing" },
@@ -646,23 +893,6 @@ export const peninsulaCityLocations: LocationData[] = [
       { slug: "low-clearance-garage-towing-palo-alto", title: "Low clearance garage towing" },
       { slug: "flatbed-ev-towing-san-mateo-checklist", title: "Flatbed EV towing checklist" },
     ],
-    serviceHighlights: [
-      { title: "Luxury & exotic flatbed", body: "Mercedes, Porsche, Ferrari-friendly ramp angles and strap routing.", imageId: "light_luxury_flatbed", featured: true },
-      { title: "EV Sand Hill coverage", body: "Rivian, Tesla, Lucid — flatbed-first with power-state checks.", imageId: "light_rivian_ev" },
-      { title: "Campus & hospital staging", body: "Calm communication for family pickups near medical centers.", imageId: "light_suv_tree_lined" },
-    ],
-    localKnowledge: [
-      { icon: "Car", title: "High-value habits", body: "We default to photos before touch and after securement." },
-      { icon: "Route", title: "280 vs 101", body: "We choose approach based on time-of-day — dispatch explains the route tradeoff." },
-      { icon: "Clock", title: "Rush reality", body: "Sand Hill and Oregon Expy compete for attention — we pick the faster legal path." },
-      { icon: "ShieldCheck", title: "Trust", body: "Careful securement and clear updates on every call." },
-    ],
-    stats: [
-      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
-      { value: "EV-first", label: "Flatbed standard" },
-      { value: "24/7", label: "Live dispatch" },
-      { value: "White-glove", label: "Luxury discipline" },
-    ],
     testimonials: [
       { name: "Alexandra P.", neighborhood: "Old Palo Alto", vehicle: "Porsche 911", quote: "They brought boards without me asking. That is the attention to detail you want." },
       { name: "Daniel K.", neighborhood: "Barron Park", vehicle: "Lucid Air", quote: "Tow mode walk-through on the phone — driver knew the sequence cold." },
@@ -672,45 +902,134 @@ export const peninsulaCityLocations: LocationData[] = [
   },
   {
     ...baseCity("burlingame", "Burlingame"),
-    heroKicker: "Broadway, Rollins & SFO-adjacent retail",
-    metaTitle: "Burlingame Towing | Broadway, 101 & Millbrae Ave",
-    metaDescription:
-      "Burlingame tow trucks for US-101, El Camino, and Broadway retail. Live dispatch, flatbed EV moves, and hotel / airport-adjacent pickups.",
-    h1: "Burlingame Towing Along Broadway & the 101 Peninsula Spine",
-    heroSubhead: "From Rollins Rd logistics to Broadway dining rows, dispatch routes crews who respect hotel traffic and tight retail parking.",
-    neighborhoodIntro:
-      "Burlingame mixes upscale retail with airport-adjacent logistics. We plan for Rollins industrial pockets, El Camino commuter stalls, and hotel driveways.",
-    localIntro:
-      "When a guest’s car dies at a Broadway hotel or a contractor van blocks a Rollins loading zone, you need calm professionals who know Burlingame curb politics. Heavy Haulers dispatches with questions about clearance, bell stand coordination, and whether flatbed-first is required for AWD — so the fix feels invisible to foot traffic.",
-    primaryKeyword: "burlingame towing",
-    secondaryKeywords: ["tow truck burlingame", "broadway burlingame tow", "us-101 burlingame", "flatbed burlingame"],
-    longTailKeywords: ["rollins rd towing", "burlingame ave tow truck", "millbrae ave towing", "sfo hotel tow burlingame"],
-    lsiTerms: ["broadway", "rollins", "el camino", "flatbed", "hotel", "dispatch"],
-    neighborhoodsServed: ["Easton Addition", "Ray Park", "Lyon Hoag", "Burlingame Gate", "Burlingame Hills", "Oak Grove Manor", "Country Club Manor", "Burlingame Terrace"],
-    freeways: ["US-101", "I-280", "CA-92 approaches"],
-    landmarks: ["Broadway retail row", "Burlingame Caltrain", "Rollins Rd industrial", "Washington Park", "SFO approach roads", "Bayfront / Old Bayshore Hwy"],
+    heroKicker: "Covered from our San Mateo yard on 1st Avenue",
+    metaTitle: "Burlingame Towing | 24/7 Flatbed and Tow Trucks | Heavy Haulers",
+    metaDescription: "Towing in Burlingame from Heavy Haulers' San Mateo yard. Flatbeds for cars and EVs, wreckers for vans and trucks, on 101, El Camino Real and the Bayfront. Call for a quote.",
+    h1: "Burlingame Towing, From the Bayfront Hotels to the Hills",
+    heroSubhead: "Cars, EVs, shuttles and trucks towed in Burlingame by a crew based in the next city south.",
+    localIntro: "Burlingame is small, but it packs in a lot: the hotel strip on the Bayfront across from the airport, the auto dealers and shops along Rollins Road and California Drive, two downtown districts and quiet streets running up to Skyline. Heavy Haulers covers the city from 403 1st Avenue in downtown San Mateo, a few minutes away by El Camino Real or 101. Call with your location, the vehicle and where it needs to go, and dispatch will send the right truck and tell you how long it should take.",
+    neighborhoodIntro: "We tow everywhere in Burlingame: Burlingame Avenue and Broadway, Easton Addition, Burlingame Park, Lyon Hoag, Mills Estates, the hills, the Rollins Road industrial area and the Bayfront, plus Hillsborough and the 101 and 280 ramps on either side.",
     confidencePoints: [
-      { title: "Hotel & retail courtesy", body: "We coordinate with valets when possible and avoid blocking sidewalk cafes." },
-      { title: "Rollins industrial fluency", body: "Box trucks and sprinters get GVWR-matched wreckers." },
-      { title: "Flatbed-first for EV shoppers", body: "Tesla and Rivian owners frequent Broadway — we are ready." },
-      { title: "Airport-adjacent timing", body: "We understand SFO approach surge — ETAs are reset with honesty." },
-      { title: "Live dispatcher continuity", body: "No ghost ETAs — someone owns your call until release." },
+      {
+        "title": "A yard one city away",
+        "body": "Our San Mateo trucks reach Burlingame by El Camino Real or 101 without crossing a bridge or a county line."
+      },
+      {
+        "title": "Easy on nice cars",
+        "body": "A flatbed is standard for low, electric and all wheel drive vehicles, with soft straps on the wheels rather than hooks on the frame."
+      },
+      {
+        "title": "Clear before we start",
+        "body": "You hear the price and the time estimate from dispatch first, and nothing moves until you agree."
+      }
+    ],
+    serviceHighlights: [
+      {
+        "title": "Flatbed and EV towing",
+        "body": "The usual choice in Burlingame for electric cars, sports cars and anything headed to a dealer on the Rollins Road or California Drive auto rows.",
+        "imageId": "light_luxury_flatbed",
+        "featured": true
+      },
+      {
+        "title": "Light duty towing",
+        "body": "Cars and SUVs from a meter on Burlingame Avenue, a hotel lot on Airport Boulevard or a driveway in the hills, taken where you want them.",
+        "imageId": "light_suv_tree_lined"
+      },
+      {
+        "title": "Medium duty towing",
+        "body": "Hotel and airport shuttles, parcel vans and service trucks that work the Bayfront and the industrial streets near the freeway.",
+        "imageId": "medium_att_service_truck"
+      },
+      {
+        "title": "Heavy duty towing",
+        "body": "Motor coaches, tractor trailers and motorhomes on 101, including buses that break down on the way to or from the airport.",
+        "imageId": "heavy_semi_box_trailer"
+      },
+      {
+        "title": "Equipment transport",
+        "body": "Machinery for building sites and landscaping jobs moved in and out by lowboy, timed around the school and commute hours on residential streets.",
+        "imageId": "heavy_cat_dozer_golden_hour"
+      }
+    ],
+    commercialIntro: "Shuttle operators, dealers and contractors use us in Burlingame for vehicles that cannot wait. A van or coach that fails near the hotels often has passengers and a schedule attached, so tell dispatch how many people are aboard and whether another vehicle is coming for them. For trucks, give the weight and the cargo, and keep in mind that several main streets here have no curb parking at all, which limits where a disabled truck can sit.",
+    localGuide: [
+      {
+        "title": "Getting a release from Burlingame Police",
+        "body": "A car towed in Burlingame stays at the tow yard until you bring a release from the police department. You must be the registered owner, show a valid driver's license, have current registration and have paid any outstanding parking tickets. If the registration cannot be brought current, the city asks for a DMV moving pass. Releases are issued at 1111 Trousdale Drive, 24 hours a day, every day. If the car was reported stolen to another agency, get that agency's release first. We can tow the car from the yard once you have the paperwork.",
+        "source": {
+          "label": "Burlingame Police vehicle releases",
+          "url": "https://www.burlingame.org/539/Towed-Stolen-Vehicle-Releases"
+        }
+      },
+      {
+        "title": "Streets where you cannot stop at all",
+        "body": "Burlingame's municipal code bans parking at any time on a list of streets that includes El Camino Real, Bayshore Boulevard, Anza Boulevard and Airport Boulevard from Broadway to past Beach Road. A car that dies on one of them is in a no parking zone from the first minute, so it is worth calling right away instead of leaving it for later.",
+        "source": {
+          "label": "Burlingame Municipal Code 13.36",
+          "url": "https://ecode360.com/44511566"
+        }
+      },
+      {
+        "title": "Street sweeping changes with the season",
+        "body": "The city sweeps every week from October through March and every other week from April through September, and it asks residents to move cars off the street the morning of the sweep or the night before. If yours does not run, we can shift it to your driveway or take it to a shop.",
+        "source": {
+          "label": "Burlingame street sweeping program",
+          "url": "https://www.burlingame.org/920/Street-Sweeping-Program"
+        }
+      },
+      {
+        "title": "Parking at the Caltrain stations",
+        "body": "Caltrain lots are for day use. The railroad's rules say a vehicle must fit in a single space, oversized vehicles are not allowed and multi day parking is not permitted. That applies at the Burlingame and Broadway stations as it does elsewhere on the line.",
+        "source": {
+          "label": "Caltrain parking",
+          "url": "https://www.caltrain.com/rider-information/parking"
+        }
+      },
+      {
+        "title": "Trouble on 101",
+        "body": "If you stall on the 101 shoulder on a weekday between 5:30 a.m. and 7:30 p.m., dial 511 and ask for Freeway Assist to reach the Freeway Service Patrol; if you are stopped in a traffic lane, call 911. The patrol is free but only takes you off the freeway. The trip from there to a garage is where we come in.",
+        "source": {
+          "label": "511.org Freeway Service Patrol",
+          "url": "https://511.org/511phone/fsp/faq"
+        }
+      }
     ],
     commonScenarios: [
-      "Broadway / Primrose parking lot jump-starts gone wrong",
-      "Rollins Rd fleet van overheats",
-      "US-101 shoulder near Millbrae Ave",
-      "Hotel driveway flatbed EV pickups",
-      "El Camino Real breakdowns at red lights",
+      "Cars that will not start in hotel lots on the Bayfront",
+      "Stalls on 101 near the Broadway interchange",
+      "Dealer and service department transfers",
+      "Airport shuttles that break down mid route",
+      "Flat or dead cars on Burlingame Avenue",
+      "Cars on steep driveways in the hills and Hillsborough"
     ],
+    responseNote: "Burlingame calls are run from our San Mateo yard. Response time usually starts at about 15 minutes and can be less when a truck is already on El Camino Real or 101. The hills near Skyline and jobs that need a heavy wrecker take longer. Dispatch gives you the estimate up front, and it is an estimate, not a guarantee.",
     faqs: [
-      { q: "Can you pick up at my hotel on Broadway?", a: "Yes — share hotel name and whether valet can hold a spot; we minimize lobby disruption." },
-      { q: "Do you tow EVs?", a: "Flatbed-first is standard for EVs." },
-      { q: "What about Rollins Rd trucks?", a: "Describe GVWR and height — we route medium-duty when needed." },
-      { q: "How fast near Caltrain?", a: "Live ETA based on El Camino and Broadway traffic." },
-      { q: "Do you work nights?", a: "24/7 dispatch." },
-      { q: "Can you store my vehicle?", a: "Dispatch can discuss short-term yard partners when needed." },
+      {
+        "q": "I am staying at a Bayfront hotel and my car will not start. Can you come to the hotel lot?",
+        "a": "Yes. Tell us the hotel name and where in the lot or garage the car is parked. If it is in a garage, the posted height at the entrance helps us pick the equipment."
+      },
+      {
+        "q": "Can you take my car to a dealer on Rollins Road after hours?",
+        "a": "Yes. Most dealers have a night drop. Tell us which one, and leave the key the way the dealer asks."
+      },
+      {
+        "q": "Do you serve Hillsborough too?",
+        "a": "Yes. Hillsborough is covered by the same San Mateo trucks. Long or gated driveways are fine; just give us the gate code or meet the driver."
+      },
+      {
+        "q": "My car broke down on El Camino Real where there is no parking. How fast should I call?",
+        "a": "Right away. Parking is prohibited on El Camino Real in Burlingame at all times, so the car is at risk of a ticket or a police tow as long as it sits there."
+      },
+      {
+        "q": "Can you tow a hotel shuttle or a small bus?",
+        "a": "Yes. Shuttle vans and cutaway buses are medium duty work. Tell us the passenger count and whether the wheelchair lift is deployed."
+      },
+      {
+        "q": "Where do Burlingame Police issue vehicle releases at night?",
+        "a": "At the police station on Trousdale Drive, which the city says issues them 24 hours a day. After you have it, we can meet you at the tow yard if the car needs to be towed out."
+      }
     ],
+    primaryKeyword: "burlingame towing",
     images: { hero: img("light_suv_tree_lined"), services: [img("light_luxury_flatbed"), img("light_rivian_ev"), img("light_suv_highway")], finalCta: img("light_ram_truck") },
     relatedCities: [
       { slug: "san-mateo", anchorBlurb: "Hillsdale & 92 interchange" },
@@ -719,23 +1038,6 @@ export const peninsulaCityLocations: LocationData[] = [
       { slug: "menlo-park", anchorBlurb: "Willow Rd & Sand Hill offices" },
       { slug: "south-san-francisco", anchorBlurb: "SFO / 101 southbound" },
       { slug: "daly-city", anchorBlurb: "Skyline & BART-adjacent" },
-    ],
-    serviceHighlights: [
-      { title: "Broadway retail recovery", body: "Tight angles, tourists on foot, and quick flatbed staging.", imageId: "light_suv_tree_lined", featured: true },
-      { title: "Luxury sedan flatbed", body: "Low cars get ramp boards and measured clearance walks.", imageId: "light_luxury_flatbed" },
-      { title: "101 commuter rescue", body: "Shoulder assist with CHP awareness.", imageId: "light_suv_highway" },
-    ],
-    localKnowledge: [
-      { icon: "MapPin", title: "Parking realities", body: "Caltrain lots and Broadway angled parking need different strategies." },
-      { icon: "Route", title: "SFO surge", body: "Rollins to 101 on-ramps spike during flight banks — we plan around them." },
-      { icon: "Car", title: "EV density", body: "High EV ownership means flatbed-first is the default ask." },
-      { icon: "ShieldCheck", title: "Professional finish", body: "Photo-ready securement for insurance and lease returns." },
-    ],
-    stats: [
-      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
-      { value: "Hotel-smart", label: "Retail & valet aware" },
-      { value: "24/7", label: "Live dispatch" },
-      { value: "Flatbed", label: "EV standard" },
     ],
     testimonials: [
       { name: "Victoria H.", neighborhood: "Easton Addition", vehicle: "Mercedes E-Class", quote: "They worked with our hotel valet flawlessly — felt seamless." },
@@ -746,45 +1048,134 @@ export const peninsulaCityLocations: LocationData[] = [
   },
   {
     ...baseCity("menlo-park", "Menlo Park"),
-    heroKicker: "Willow Rd, Sand Hill & downtown El Camino",
-    metaTitle: "Menlo Park Towing | Willow, Sand Hill & EV Flatbed",
-    metaDescription:
-      "Menlo Park tow trucks for Willow Rd, Sand Hill, and El Camino. Live dispatch, flatbed-first EV & luxury transport, and campus-aware routing.",
-    h1: "Menlo Park Towing Between Sand Hill and Downtown El Camino",
-    heroSubhead: "Dispatch routes crews who understand Willow Rd speed, Sand Hill EV density, and quiet neighborhood streets.",
-    neighborhoodIntro:
-      "Menlo Park is the spine between Palo Alto and Redwood City — venture offices, mature oaks, and tight residential lanes. We plan for tree canopy clearance and bike-heavy crossings.",
-    localIntro:
-      "Dead battery at a Sand Hill office or a flatbed request from a Willow Rd lab campus needs operators who respect NDAs and neighbor noise. Heavy Haulers keeps radios calm, headlights angled away from porches, and flatbed ramps slow on leaf-strewn streets.",
-    primaryKeyword: "menlo park towing",
-    secondaryKeywords: ["tow truck menlo park", "willow rd towing", "sand hill tow truck", "flatbed menlo park"],
-    longTailKeywords: ["ev towing menlo park", "sharon heights towing", "belle haven tow truck", "stanford adjacent towing"],
-    lsiTerms: ["willow", "sand hill", "el camino", "flatbed", "ev", "dispatch"],
-    neighborhoodsServed: ["Downtown Menlo Park", "Allied Arts", "Sharon Heights", "Belle Haven", "Willows", "Suburban Park", "Felton Gables", "Stanford Hills (adjacent)"],
-    freeways: ["US-101", "I-280", "Willow Rd / Alameda de las Pulgas arterials"],
-    landmarks: ["Sand Hill Road", "Menlo-Atherton HS area", "Willow Road corridor", "Stanford linear park approaches", "El Camino Real", "Bedwell Bayfront"],
+    heroKicker: "Covered from our Redwood City yard on Marshall Street",
+    metaTitle: "Menlo Park Towing | 24/7 Flatbed and Tow Service | Heavy Haulers",
+    metaDescription: "Heavy Haulers tows cars, EVs, vans and trucks in Menlo Park from our Redwood City yard. Downtown, Belle Haven, Sand Hill Road and the Dumbarton approach. Call for a quote.",
+    h1: "Towing in Menlo Park, From Sand Hill Road to the Bayfront",
+    heroSubhead: "Flatbeds for cars and EVs and wreckers for work trucks, sent from the next city up El Camino Real.",
+    localIntro: "Menlo Park stretches from the office parks on Sand Hill Road, through downtown and the Caltrain station, to Belle Haven and the Bayfront campuses at the foot of the Dumbarton Bridge. Heavy Haulers covers all of it from 1320 Marshall Street in Redwood City, about three miles up El Camino Real. When you call, a dispatcher takes the location, the vehicle and the destination, then sends a flatbed or a wrecker and tells you roughly when to expect it.",
+    neighborhoodIntro: "We tow across Menlo Park, including downtown, Allied Arts, the Willows, Linfield Oaks, Sharon Heights, Belle Haven and the Bayfront, and in Atherton and East Palo Alto on either side. We also work the 101 and 280 freeway segments and the Bayfront Expressway approach to the bridge.",
     confidencePoints: [
-      { title: "Willow Rd speed awareness", body: "Fast arterial — we stage with cones and reflective discipline." },
-      { title: "Sand Hill EV expertise", body: "Flatbed-first for high-torque EVs and luxury hybrids." },
-      { title: "Residential tree clearance", body: "Oak canopy streets need height planning before we roll deep." },
-      { title: "Quiet neighborhood respect", body: "Low idle, minimal horn, clear hand signals." },
-      { title: "Transparent scope", body: "Dispatch confirms plan before hookup — always." },
+      {
+        "title": "Three miles up the road",
+        "body": "The Redwood City yard is close enough that most Menlo Park calls are a single drive down El Camino Real or 101."
+      },
+      {
+        "title": "Flatbed by default",
+        "body": "Menlo Park has a lot of electric and all wheel drive cars, so a flatbed is what we send unless you tell us otherwise."
+      },
+      {
+        "title": "Open all night",
+        "body": "Dispatch answers at any hour, which matters in a city where a car left on the street overnight can be ticketed."
+      }
+    ],
+    serviceHighlights: [
+      {
+        "title": "Flatbed and EV towing",
+        "body": "Electric cars from home chargers in the Willows, office garages on Sand Hill Road and campus lots on the Bayfront, carried flat to a service center or body shop.",
+        "imageId": "light_rivian_ev",
+        "featured": true
+      },
+      {
+        "title": "Light duty towing",
+        "body": "Cars and SUVs from Santa Cruz Avenue, the Caltrain lot or the side of Willow Road, taken to the shop, dealer or address you choose.",
+        "imageId": "light_suv_tree_lined"
+      },
+      {
+        "title": "Medium duty towing",
+        "body": "Contractor trucks, delivery vans and employee shuttles, common on Middlefield Road, Marsh Road and around the Bayfront campuses.",
+        "imageId": "medium_att_service_truck"
+      },
+      {
+        "title": "Heavy duty towing",
+        "body": "Trucks and buses on 101 and on the Bayfront Expressway heading for the Dumbarton Bridge, including loaded tractor trailers.",
+        "imageId": "heavy_semi_box_trailer"
+      },
+      {
+        "title": "Equipment transport",
+        "body": "Excavators, lifts and other machinery for home rebuilds and campus construction, delivered and picked up by lowboy.",
+        "imageId": "heavy_wheel_loader"
+      }
+    ],
+    commercialIntro: "Builders, landscapers and shuttle operators make up most of our commercial work in Menlo Park. If a truck breaks down on a residential street, remember the overnight parking ban applies to every vehicle, work trucks included, so it should be moved the same day. Give dispatch the weight and what the truck is carrying and we will send a wrecker that can handle it.",
+    localGuide: [
+      {
+        "title": "No street parking from 2 to 5 a.m.",
+        "body": "Menlo Park prohibits parking any vehicle between 2 a.m. and 5 a.m., every day, on streets in a residential zone, within 300 feet of one, or in a public parking lot, including park lots. Residents can get overnight permits, but those are not valid in public lots. A car that dies in the evening and sits at the curb until morning can be cited, so many of our Menlo Park calls are simply moving a car off the street into a driveway or to a shop before 2 a.m.",
+        "source": {
+          "label": "Menlo Park parking permits",
+          "url": "https://www.menlopark.gov/Government/Departments/Police/Parking-permits"
+        }
+      },
+      {
+        "title": "If Menlo Park Police towed your car",
+        "body": "The tow company cannot release the vehicle until you have a release form from the police department. Releases are given in person to the registered owner at the police lobby, 701 Laurel Street. Bring current registration, proof of insurance and a licensed driver. If the tow was for unpaid tickets, pay them first and bring proof. You can reach the Records Unit at 650-330-6310, and you can ask the department for a hearing on whether the tow was valid.",
+        "source": {
+          "label": "Menlo Park vehicle releases",
+          "url": "https://www.menlopark.gov/Government/Departments/Police/Police-Records/Vehicle-releases"
+        }
+      },
+      {
+        "title": "Express lanes on 101",
+        "body": "The San Mateo County express lanes on 101 run for 22 miles from the Santa Clara County line to I-380 and operate Monday through Friday from 5 a.m. to 8 p.m. Outside those hours they are open to everyone at no charge. During those hours traffic in the left lanes moves fast next to slower lanes, one more reason to get a failing car to the right shoulder if you can.",
+        "source": {
+          "label": "City of Menlo Park, 101 Express Lanes",
+          "url": "https://www.menlopark.gov/News-articles/Transportation-news/20230306-San-Mateo-101-Express-Lanes-now-open"
+        }
+      },
+      {
+        "title": "Stalled near the Dumbarton Bridge",
+        "body": "For a breakdown that is not an emergency, dial 511 and say \"Freeway Assist\". The operator works out where you are and who should respond, and on the regional bridges that response comes from Caltrans. Bridge crews clear the span; they do not take the car to a repair shop. Once the vehicle is off the bridge, we can pick it up.",
+        "source": {
+          "label": "511 Freeway Assist",
+          "url": "https://511.org/511phone/assist"
+        }
+      },
+      {
+        "title": "The Caltrain lot is not for overnight",
+        "body": "Caltrain does not permit multi day parking in its lots and does not allow oversized vehicles. If your car will not start when you step off the train in Menlo Park, have it moved that evening.",
+        "source": {
+          "label": "Caltrain parking",
+          "url": "https://www.caltrain.com/rider-information/parking"
+        }
+      }
     ],
     commonScenarios: [
-      "Sand Hill EV flatbed office pickups",
-      "Willow Rd rear-end collisions",
-      "El Camino retail lot winch-outs",
-      "Sharon Heights steep driveway assists",
-      "Belle Haven corridor service vans",
+      "Cars that need to be off the street before the 2 a.m. parking ban",
+      "Electric cars that will not wake up in a home garage",
+      "Stalls on Willow Road and the Bayfront Expressway",
+      "Breakdowns on 101 near Marsh Road",
+      "Contractor trucks down at a job site",
+      "Cars that will not start at the Caltrain station"
     ],
+    responseNote: "Menlo Park is served from our Redwood City yard. Response time usually starts at about 15 minutes and can be shorter when a truck is already working along El Camino Real. Sharon Heights, the Bayfront at commute time and heavy duty jobs take longer. Dispatch gives you an estimate on the call, and it remains an estimate rather than a guarantee.",
     faqs: [
-      { q: "Do you tow Teslas in Menlo Park?", a: "Yes — flatbed-first with tow mode guidance." },
-      { q: "Can you navigate narrow streets?", a: "Tell us about parked cars on both sides — we may use spotters." },
-      { q: "What about Sand Hill at 5 PM?", a: "We quote realistic ETAs based on 280 and Sand Hill stacking." },
-      { q: "Do you handle commercial vans?", a: "Yes — GVWR questions up front." },
-      { q: "Are you 24/7?", a: "Live dispatch always." },
-      { q: "Can you pick up at an office campus?", a: "Yes — share building letter and nearest parking gate." },
+      {
+        "q": "My car broke down tonight and I cannot leave it on the street. Can you move it to my driveway?",
+        "a": "Yes. Short moves like that are routine in Menlo Park because of the 2 to 5 a.m. parking ban. Tell us if the driveway is steep or narrow."
+      },
+      {
+        "q": "Do you tow from office garages on Sand Hill Road?",
+        "a": "Yes. Give us the building address, the garage level and the posted clearance. Most of those garages need low clearance equipment to bring the car up to the street."
+      },
+      {
+        "q": "Can you reach a car stopped on the Bayfront Expressway?",
+        "a": "Yes. Tell dispatch which direction you were going and the nearest cross street, such as Willow Road or University Avenue. If you are on the bridge itself, Caltrans responds first."
+      },
+      {
+        "q": "Do you cover Atherton and East Palo Alto?",
+        "a": "Yes. Both border Menlo Park and are reached by the same Redwood City trucks."
+      },
+      {
+        "q": "Where do I go for a vehicle release in Menlo Park?",
+        "a": "The police lobby at 701 Laurel Street, in person, as the registered owner. Take registration, insurance and a licensed driver. Afterward we can tow the car from the yard if needed."
+      },
+      {
+        "q": "Can you deliver my Tesla to the service center?",
+        "a": "Yes. Tell us which service center has your appointment and whether the car can be put in transport mode from the screen or the app."
+      }
     ],
+    primaryKeyword: "menlo park towing",
     images: { hero: img("light_suv_tree_lined"), services: [img("light_rivian_ev"), img("light_luxury_flatbed"), img("light_suv_highway")], finalCta: img("light_ram_truck") },
     relatedCities: [
       { slug: "palo-alto", anchorBlurb: "Stanford & University Ave" },
@@ -793,23 +1184,6 @@ export const peninsulaCityLocations: LocationData[] = [
       { slug: "mountain-view", anchorBlurb: "Shoreline & 101 south" },
       { slug: "sunnyvale", anchorBlurb: "Lawrence Expressway & 101" },
       { slug: "burlingame", anchorBlurb: "Broadway & Rollins" },
-    ],
-    serviceHighlights: [
-      { title: "Sand Hill EV flatbed", body: "Office parks, charging islands, and tight turnarounds.", imageId: "light_rivian_ev", featured: true },
-      { title: "Luxury sedan care", body: "Low clearance and long wheelbases get ramp boards.", imageId: "light_luxury_flatbed" },
-      { title: "Willow Rd rapid response", body: "Shoulder and median staging with safety-first discipline.", imageId: "light_suv_highway" },
-    ],
-    localKnowledge: [
-      { icon: "Route", title: "Corridor choice", body: "101 vs El Camino vs Willow — dispatch picks the fastest legal approach." },
-      { icon: "MountainSnow", title: "Weather", body: "Fog banks near the baylands change visibility — we adjust lighting and staging." },
-      { icon: "Car", title: "EV density", body: "Assume flatbed unless you confirm 2WD and neutral tow approval." },
-      { icon: "ShieldCheck", title: "Discretion", body: "Executive pickups with minimal fanfare when requested." },
-    ],
-    stats: [
-      { value: "Under 15 min", label: "Avg dispatch after quote approval" },
-      { value: "Sand Hill", label: "EV corridor fluency" },
-      { value: "24/7", label: "Live dispatch" },
-      { value: "Quiet ops", label: "Neighborhood respect" },
     ],
     testimonials: [
       { name: "Ethan W.", neighborhood: "Allied Arts", vehicle: "Tesla Model X", quote: "Tight turnaround at the office — they still made it look easy." },
