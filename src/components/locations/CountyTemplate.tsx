@@ -1,20 +1,16 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Phone, CheckCircle, MapPin, Route, ShieldCheck, Clock, Truck, BadgeCheck } from "lucide-react";
+import { Phone, CheckCircle, ShieldCheck, Clock, Truck, BadgeCheck } from "lucide-react";
 import QuickQuoteForm from "@/components/landing/QuickQuoteForm";
 import ProcessSteps from "@/components/landing/ProcessSteps";
 import FinalCTA from "@/components/landing/FinalCTA";
 import StickyMobileCTA from "@/components/landing/StickyMobileCTA";
 import LocationTrustStrip from "@/components/locations/LocationTrustStrip";
 import LocationsCarousel from "@/components/locations/LocationsCarousel";
-import LocalKnowledgePanel from "@/components/locations/LocalKnowledgePanel";
-import LocationStatsBand from "@/components/locations/LocationStatsBand";
 import LocationTestimonials from "@/components/locations/LocationTestimonials";
-import OurServiceStandard from "@/components/locations/OurServiceStandard";
 import LocationConfidenceCard from "@/components/locations/LocationConfidenceCard";
-import LocationCorridorCoverage from "@/components/locations/LocationCorridorCoverage";
-import { CITIES_BY_COUNTY, type LocationData, type LocationSignatureColor } from "@/data/locations";
+import { CITIES_BY_GEOGRAPHIC_COUNTY, type LocationData, type LocationSignatureColor } from "@/data/locations";
 import { landingImagesById } from "@/data/landingImages";
 import { getScreenshotHubsForCountyHubPage } from "@/data/screenshotDispatchHubs";
 import { buildLocationSchemaJsonLd } from "@/lib/locationSchema";
@@ -40,7 +36,7 @@ function signatureHeadingClass(color: LocationSignatureColor): string {
 
 const CountyTemplate = ({ data }: CountyTemplateProps) => {
   const hero = landingImagesById[data.images.hero];
-  const countyCities = CITIES_BY_COUNTY[data.slug] ?? [];
+  const countyCities = CITIES_BY_GEOGRAPHIC_COUNTY[data.slug] ?? [];
   const canonicalUrl = `${BASE_URL}${data.url}`;
   const ogImageUrl = `${BASE_URL}${hero.src}`;
   const phoneHref = telHrefFromNational(data.phone);
@@ -93,7 +89,6 @@ const CountyTemplate = ({ data }: CountyTemplateProps) => {
     }
   };
 
-  const corridors = data.corridorCoverage ?? [];
 
   return (
     <div className="min-h-screen bg-background">
@@ -116,7 +111,7 @@ const CountyTemplate = ({ data }: CountyTemplateProps) => {
       <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
       <main className="pt-16">
         <section className="relative min-h-[65vh] flex items-center">
-          <img src={hero.src} alt={`${data.city} towing services`} className="absolute inset-0 w-full h-full object-cover" />
+          <img src={hero.src} alt={hero.alt} className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-black/55" />
           <div className="container mx-auto px-4 relative z-10 py-12">
             <div className="max-w-4xl mx-auto text-center">
@@ -191,11 +186,10 @@ const CountyTemplate = ({ data }: CountyTemplateProps) => {
 
         <LocationTrustStrip />
 
-        <LocationStatsBand stats={data.stats} locationLabel={data.city} />
 
         <section className="py-16 bg-background">
           <div className="container mx-auto px-4 max-w-4xl">
-            <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4 text-center">Why {data.city} dispatch runs differently</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4 text-center">Towing and recovery across {data.city}</h2>
             <p className="text-muted-foreground leading-relaxed text-center md:text-lg">{data.localIntro}</p>
           </div>
         </section>
@@ -238,7 +232,7 @@ const CountyTemplate = ({ data }: CountyTemplateProps) => {
                     <div className={cn("relative", h.featured && "md:flex md:items-stretch")}>
                       <img
                         src={image.src}
-                        alt={`${data.city} — ${h.title}`}
+                        alt={image.alt}
                         className={cn("w-full object-cover", h.featured ? "md:w-1/2 h-56 md:h-auto md:min-h-[220px]" : "h-44")}
                         loading="lazy"
                         decoding="async"
@@ -255,50 +249,40 @@ const CountyTemplate = ({ data }: CountyTemplateProps) => {
           </div>
         </section>
 
-        <LocalKnowledgePanel city={data.city} items={data.localKnowledge} />
-
-        <LocationCorridorCoverage countyName={data.city} items={corridors} />
+        <section className="py-16 border-t border-border">
+          <div className="container mx-auto px-4 max-w-5xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-center mb-8">Practical towing guidance for {data.city}</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {data.localGuide?.map((item) => (
+                <article key={item.title} className="bg-card border border-border rounded-2xl p-6">
+                  <h3 className="text-lg font-semibold mb-2">{item.title}</h3>
+                  <p className="text-sm text-muted-foreground leading-relaxed">{item.body}</p>
+                  {item.source && <a href={item.source.url} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-sm text-primary hover:underline">Source: {item.source.label}</a>}
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
 
         <section className="py-16 bg-muted/20">
-          <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-bold text-foreground mb-4 text-center">Coverage: cities, freeways & common scenarios</h2>
-            <p className="text-muted-foreground max-w-3xl mx-auto mb-8 text-center leading-relaxed">{data.neighborhoodIntro}</p>
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-              <div>
-                <h3 className="text-lg font-semibold text-foreground mb-3 flex items-center gap-2 justify-center lg:justify-start">
-                  <MapPin className="w-4 h-4 text-primary shrink-0" /> Cities & districts
-                </h3>
-                <ul className="space-y-2">
-                  {data.neighborhoodsServed.map((n) => (
-                    <li key={n} className="text-sm text-muted-foreground flex items-center gap-2">
-                      <CheckCircle className="w-3 h-3 text-success shrink-0" /> {n}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div>
-                <h3 className="text-lg font-semibold text-foreground mb-3 flex items-center gap-2 justify-center lg:justify-start">
-                  <Route className="w-4 h-4 text-primary shrink-0" /> Freeways & landmarks
-                </h3>
-                <ul className="space-y-2">
-                  {[...data.freeways, ...data.landmarks].map((item) => (
-                    <li key={item} className="text-sm text-muted-foreground flex items-center gap-2">
-                      <CheckCircle className="w-3 h-3 text-success shrink-0" /> {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div>
-                <h3 className="text-lg font-semibold text-foreground mb-3 text-center lg:text-left">Common county scenarios</h3>
-                <ul className="space-y-2">
-                  {data.commonScenarios.map((scenario) => (
-                    <li key={scenario} className="text-sm text-muted-foreground flex items-center gap-2">
-                      <CheckCircle className="w-3 h-3 text-success shrink-0" /> {scenario}
-                    </li>
-                  ))}
-                </ul>
-              </div>
+          <div className="container mx-auto px-4 max-w-4xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-center mb-4">Commercial towing and equipment transport in {data.city}</h2>
+            <p className="text-muted-foreground leading-relaxed mb-6">{data.commercialIntro}</p>
+            <div className="flex flex-wrap gap-4 text-primary text-sm">
+              <Link to="/services/medium-duty">Medium-duty towing</Link>
+              <Link to="/services/heavy-duty">Heavy-duty towing</Link>
+              <Link to="/blog/heavy-equipment-transport">Heavy equipment transport</Link>
             </div>
+          </div>
+        </section>
+
+        <section className="py-16">
+          <div className="container mx-auto px-4 max-w-4xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-center mb-4">Planning your county pickup</h2>
+            <p className="text-muted-foreground leading-relaxed mb-6">{data.neighborhoodIntro}</p>
+            <ul className="space-y-3">
+              {data.commonScenarios.map((scenario) => <li key={scenario} className="flex gap-2 text-sm text-muted-foreground"><CheckCircle className="w-4 h-4 text-primary shrink-0 mt-0.5" aria-hidden />{scenario}</li>)}
+            </ul>
           </div>
         </section>
 
@@ -306,7 +290,7 @@ const CountyTemplate = ({ data }: CountyTemplateProps) => {
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-bold text-center mb-3">Cities we serve in {data.city}</h2>
             <p className="text-muted-foreground text-center max-w-2xl mx-auto mb-10 text-sm md:text-base">
-              Direct links to city pages with neighborhood-specific copy — use the carousel below for cross-county routing ideas.
+              Choose a city for local towing details, practical guidance and its dispatch number. For a pickup between cities, call with your location.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {countyCities.map((city) => {
@@ -320,7 +304,7 @@ const CountyTemplate = ({ data }: CountyTemplateProps) => {
                     <div className="relative">
                       <img
                         src={img.src}
-                        alt={`${city.city} towing`}
+                        alt={img.alt}
                         className="w-full h-40 object-cover"
                         loading="lazy"
                         decoding="async"
@@ -344,7 +328,12 @@ const CountyTemplate = ({ data }: CountyTemplateProps) => {
           phoneGtagSource="location_county_process_steps_phone"
         />
 
-        <OurServiceStandard locationLabel={data.city} />
+        <section className="py-16 bg-muted/20">
+          <div className="container mx-auto px-4 max-w-4xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-center mb-4">How soon we can reach you in {data.city}</h2>
+            <p className="text-muted-foreground leading-relaxed md:text-lg">{data.responseNote}</p>
+          </div>
+        </section>
 
         <section className="py-16 bg-muted/20">
           <div className="container mx-auto px-4 max-w-4xl">
@@ -364,8 +353,8 @@ const CountyTemplate = ({ data }: CountyTemplateProps) => {
 
         <LocationsCarousel
           currentSlug={data.slug}
-          title="More hubs & cities we route with"
-          subtitle="Hand-curated blurbs from this county hub — not a repeat of the city grid above. Same dispatch line; different geography."
+          title="Explore nearby service areas"
+          subtitle="Need service beyond this county? Find a local page or call dispatch with your pickup and destination."
         />
         <FinalCTA
           phoneDisplay={data.phone}

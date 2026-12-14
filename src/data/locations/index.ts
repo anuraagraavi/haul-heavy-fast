@@ -50,6 +50,22 @@ export const CITIES_BY_COUNTY: Record<string, LocationData[]> = COUNTY_HUB_LOCAT
   {} as Record<string, LocationData[]>,
 );
 
+/** Directory geography is separate from operational dispatch routing. */
+export function geographicCountySlug(city: LocationData): string {
+  if (city.slug === "san-francisco") return "san-francisco";
+  if (city.slug === "palo-alto") return "santa-clara-county";
+  return city.countySlug;
+}
+
+export const CITIES_BY_GEOGRAPHIC_COUNTY: Record<string, LocationData[]> = CITY_LOCATIONS.reduce(
+  (groups, city) => {
+    const county = geographicCountySlug(city);
+    (groups[county] ??= []).push(city);
+    return groups;
+  },
+  {} as Record<string, LocationData[]>,
+);
+
 const primaryKeywordSet = new Set<string>();
 for (const location of LOCATIONS) {
   if (primaryKeywordSet.has(location.primaryKeyword)) {

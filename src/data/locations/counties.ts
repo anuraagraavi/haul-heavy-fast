@@ -1,336 +1,525 @@
-import type { LandingImageId } from "../landingImages";
 import { countyHubInfo, GEO } from "./_shared";
 import type { LocationData } from "./types";
-
-const img = (id: LandingImageId) => id;
 
 export const countyHubLocations: LocationData[] = [
   {
     slug: "san-mateo-county",
     kind: "county-hub",
     url: "/locations/san-mateo-county",
-    city: "San Mateo County",
     county: "San Mateo County",
     countySlug: "san-mateo-county",
     state: "CA",
     phone: countyHubInfo["san-mateo-county"].phone,
     nearestHub: countyHubInfo["san-mateo-county"].hub,
     geo: GEO["san-mateo-county"]!,
-    heroKicker: "Peninsula-wide — SFO to Palo Alto dispatch mesh",
-    metaTitle: "San Mateo County Towing | Peninsula 24/7 Dispatch Hub",
-    metaDescription:
-      "County-wide towing from Daly City to Palo Alto: US-101, I-280, CA-92. Live multi-hub dispatch, flatbed EV transport, and fleet-capable routing.",
-    h1: "San Mateo County Towing & Recovery Network",
-    heroSubhead: "Peninsula dispatch hubs coordinate SFO approaches, 92 bridge traffic, and Silicon Valley commuter corridors with one live line.",
-    neighborhoodIntro:
-      "San Mateo County stitches together dense Peninsula cities, the SFO corridor, and biotech-heavy South City. County-level dispatch means your call routes to the nearest hub with corridor-aware ETAs.",
-    localIntro:
-      "Whether you are stuck on 101 near Millbrae Ave, dead in a Palo Alto garage, or managing a fleet van at Oyster Point, county-wide dispatch keeps language consistent: we capture vehicle class, clearance, and drivetrain once — then coordinate the right crew from Brisbane (HQ), Redwood City, or San Mateo hubs without making you repeat the story.",
     primaryKeyword: "san mateo county towing",
-    secondaryKeywords: ["tow truck san mateo county", "peninsula towing 24/7", "us-101 tow san mateo county", "flatbed peninsula"],
-    longTailKeywords: ["sfo corridor tow truck", "ca-92 bridge towing", "daly city to palo alto tow", "peninsula fleet towing"],
-    lsiTerms: ["101", "280", "92", "flatbed", "dispatch", "peninsula"],
-    neighborhoodsServed: ["San Mateo", "Redwood City", "Palo Alto", "Burlingame", "Daly City", "South San Francisco", "Menlo Park", "Millbrae", "Foster City", "San Carlos", "Half Moon Bay approaches"],
-    freeways: ["US-101", "I-280", "CA-92", "I-380"],
-    landmarks: ["SFO corridor", "San Mateo Bridge", "Crystal Springs reservoirs", "SFPUC watershed approaches", "Bay Trail segments", "Oracle Park approaches (via 101)"],
+    city: "San Mateo County",
+    heroKicker: "Peninsula towing with 24/7 dispatch",
+    metaTitle: "San Mateo County Towing & Recovery | Heavy Haulers",
+    metaDescription: "Towing, EV flatbed service and commercial vehicle recovery in San Mateo County. Call Peninsula dispatch with your pickup location and vehicle details.",
+    h1: "San Mateo County Towing & Recovery",
+    heroSubhead: "Car, EV and commercial vehicle towing across the Peninsula, coordinated through our Brisbane, San Mateo and Redwood City hubs.",
+    neighborhoodIntro: "Our San Mateo County coverage includes the northern Peninsula, bayside communities and coastside pickups. Tell us which side of the hills you are on, rather than relying on a nearby city name alone. A pickup near the coast can need a different approach from one beside the bay. Palo Alto is in Santa Clara County; we serve it too, with its own city guide linked from our locations directory.",
+    localIntro: "A county page is useful when you know the general area but not which city you have stopped in. On the Peninsula, a freeway exit, a garage entrance or a coastside junction can give dispatch more useful information than a postal address. Heavy Haulers provides towing for passenger cars, SUVs, electric vehicles, work trucks and heavier commercial vehicles. For a pickup between cities, send a map pin and describe the road or property entrance. We use that information to discuss the equipment and destination before arranging the tow.",
+    commercialIntro: "For a Peninsula delivery van, box truck or equipment move, describe the vehicle and load separately. A truck that can roll onto a flatbed is a different job from a loaded unit with a damaged axle. Give us the approximate weight, overall height, whether the cargo can stay aboard and the receiving site’s access instructions. We offer medium-duty and heavy-duty towing, recovery and heavy equipment transport as well as light vehicle service. Commercial accounts are available with billing on file and one number for drivers to call; each pickup is assessed individually.",
+    responseNote: "Peninsula response time is typically around 15 minutes when a suitable truck is nearby, and can be under 15 minutes based on proximity. Your exact location, the vehicle and the required equipment affect that estimate. Coastside travel, bridge traffic and restricted property access can mean a longer wait. Call with the pickup pin so we can discuss your situation rather than treating the whole county as one short drive. This is an estimate, not a guaranteed arrival time.",
     confidencePoints: [
-      { title: "Multi-hub Peninsula routing", body: "Calls triage to the nearest H&H hub with live ETA updates." },
-      { title: "SFO & 92 bridge literacy", body: "We understand bridge queues, airport loop traffic, and staging legality." },
-      { title: "EV & luxury flatbed-first", body: "Peninsula commuter mix demands protective loading discipline." },
-      { title: "Fleet & medium-duty capable", body: "Biotech vans and contractor trucks route to GVWR-matched wreckers." },
-      { title: "Transparent scope before hookup", body: "Dispatch confirms plan, equipment, and destination context before loading." },
+      {
+        "title": "A clear Peninsula pickup",
+        "body": "Share the garage entrance, highway direction or coastside junction. The nearest mailing city does not always identify the easiest access."
+      },
+      {
+        "title": "EV and low-clearance planning",
+        "body": "Tell us the model, battery condition and garage height. We discuss loading requirements before choosing a truck."
+      },
+      {
+        "title": "Commercial vehicles stay in scope",
+        "body": "Vans, medium-duty trucks and heavy vehicles are part of our service. Weight and wheel condition help define the recovery plan."
+      }
     ],
-    commonScenarios: ["US-101 commuter shoulder incidents", "CA-92 bridge approach overheating", "SFO cargo / rideshare loop assists", "EV flatbed from Peninsula office parks", "South City industrial fleet relocations"],
-    faqs: [
-      { q: "Which Peninsula cities do you cover?", a: "San Mateo County includes San Mateo, Redwood City, Palo Alto, Burlingame, Daly City, South San Francisco, Menlo Park, and adjacent Peninsula communities — call with your pin for routing." },
-      { q: "Do you dispatch flatbeds for EVs county-wide?", a: "Yes — flatbed-first is our default for EVs and many AWD vehicles unless neutral tow is verified safe." },
-      { q: "How do county hub phones work?", a: "Your call may route through Brisbane (HQ), Redwood City, or San Mateo hubs depending on coverage — dispatch stays on one line with you." },
-      { q: "Can you handle medium-duty on the Peninsula?", a: "Yes — describe height, weight, and cargo; we scale equipment accordingly." },
-      { q: "What about SFO approaches?", a: "We coordinate legal staging and keep dispatch updated on airport traffic loops." },
-      { q: "Are you available 24/7 county-wide?", a: "Yes — live dispatch monitors Peninsula incidents continuously." },
-    ],
-    images: { hero: img("light_suv_tree_lined"), services: [img("light_luxury_flatbed"), img("light_rivian_ev"), img("medium_att_service_truck")], finalCta: img("light_suv_highway") },
-    relatedCities: [
-      { slug: "san-francisco", anchorBlurb: "SF hills & Bay Bridge approaches" },
-      { slug: "san-mateo", anchorBlurb: "Hillsdale & 92 interchange" },
-      { slug: "redwood-city", anchorBlurb: "Seaport & downtown hub" },
-      { slug: "palo-alto", anchorBlurb: "Stanford & Sand Hill" },
-      { slug: "daly-city", anchorBlurb: "Skyline & BART fog belt" },
-      { slug: "south-san-francisco", anchorBlurb: "SFO / biotech belt" },
+    commonScenarios: [
+      "An EV that will not enter tow mode in a Peninsula parking garage",
+      "A work van needing transport from a bayside business property",
+      "A disabled vehicle on a coastside road with limited space to load"
     ],
     serviceHighlights: [
-      { title: "County-wide flatbed EV", body: "Peninsula EV density handled with hub-to-hub backup.", imageId: "light_rivian_ev", featured: true },
-      { title: "101 / 280 / 92 corridor rescue", body: "Bridge-aware ETAs and merge staging.", imageId: "light_suv_highway" },
-      { title: "Fleet & utility support", body: "Medium-duty for contractor and telecom vans.", imageId: "medium_att_service_truck" },
+      {
+        "title": "Passenger cars and EV flatbeds",
+        "body": "For a Peninsula garage pickup, give us the entry height and the vehicle’s position. Let dispatch know if the wheels are locked or the vehicle cannot power on.",
+        "imageId": "light_rivian_ev",
+        "featured": true
+      },
+      {
+        "title": "Work vans and medium-duty trucks",
+        "body": "Delivery and contractor vehicles need enough detail to choose the equipment: height, weight, cargo and access to the loading area.",
+        "imageId": "medium_att_service_truck"
+      },
+      {
+        "title": "Heavy towing and equipment transport",
+        "body": "Discuss a disabled commercial vehicle or equipment move with dispatch, including load dimensions and the destination’s unloading arrangements.",
+        "imageId": "heavy_semi_box_trailer"
+      }
     ],
-    localKnowledge: [
-      { icon: "Route", title: "Bridge math", body: "CA-92 queues change ETAs — we say so early." },
-      { icon: "MapPin", title: "SFO loops", body: "Cargo vs passenger vs rideshare islands need different staging." },
-      { icon: "Car", title: "EV mix", body: "Assume flatbed unless cleared." },
-      { icon: "ShieldCheck", title: "Hub accountability", body: "Published H&H hub addresses and dispatch lines." },
+    localGuide: [
+      {
+        "title": "Check county roads before a coastside pickup",
+        "body": "San Mateo County Public Works publishes temporary and longer-term county road closures. Check its current page when arranging a coastside or unincorporated-area pickup, and tell dispatch about any closure near the vehicle. This is a county-road resource, not a complete list of city-street or state-highway conditions.",
+        "source": {
+          "label": "San Mateo County road closures",
+          "url": "https://www.smcgov.org/publicworks/county-road-closures"
+        }
+      },
+      {
+        "title": "Oversize transport on unincorporated county roads",
+        "body": "The county requires a transportation permit for oversize or overweight vehicles operating within the right-of-way in its unincorporated districts. Give dispatch the load dimensions and intended destination early. The county’s permit scope should not be confused with approval for every city street or state highway.",
+        "source": {
+          "label": "San Mateo County transportation permits",
+          "url": "https://www.smcgov.org/publicworks/transportation-permit"
+        }
+      }
     ],
-    stats: [
-      { value: "3 hubs", label: "Brisbane, San Mateo, Redwood City" },
-      { value: "24/7", label: "Live dispatch" },
-      { value: "Peninsula", label: "County-wide routing" },
-      { value: "Flatbed", label: "EV standard" },
+    faqs: [
+      {
+        "q": "Can you collect a vehicle from the San Mateo coastside?",
+        "a": "We serve San Mateo County, including coastside pickups. Send the exact pin, road width and vehicle condition so dispatch can assess access and an appropriate truck. Do not assume the timing will match a bayside pickup."
+      },
+      {
+        "q": "Is Palo Alto part of this county service page?",
+        "a": "Palo Alto is in Santa Clara County. It is still in our service area; use our Palo Alto page for local information. This geographical distinction does not change the approved dispatch number for that city."
+      },
+      {
+        "q": "What if a Peninsula police agency ordered the tow?",
+        "a": "Contact the agency that ordered it and the storage operator to confirm release requirements. A new tow request to Heavy Haulers does not release an impounded vehicle. If you need transport after release, arrange collection once access is authorized."
+      },
+      {
+        "q": "What should I send for a garage pickup near the airport?",
+        "a": "Share the property name, entry point, level, height limit and vehicle position. Say whether it is a public garage or controlled-access property. Dispatch needs permission and access details; proximity to SFO does not imply unrestricted airport access."
+      }
     ],
+    relatedCities: [
+      {
+        "slug": "san-mateo",
+        "anchorBlurb": "City towing and local pickup guidance"
+      },
+      {
+        "slug": "redwood-city",
+        "anchorBlurb": "Vehicle release and city service details"
+      },
+      {
+        "slug": "daly-city",
+        "anchorBlurb": "Northern Peninsula towing information"
+      },
+      {
+        "slug": "burlingame",
+        "anchorBlurb": "Garage and local road pickup guidance"
+      },
+      {
+        "slug": "south-san-francisco",
+        "anchorBlurb": "Commercial and passenger vehicle towing"
+      },
+      {
+        "slug": "menlo-park",
+        "anchorBlurb": "Bayside and neighborhood pickup guidance"
+      }
+    ],
+    images: { hero: ("light_suv_tree_lined"), services: [("light_luxury_flatbed"), ("light_rivian_ev"), ("medium_att_service_truck")], finalCta: ("light_suv_highway") },
     testimonials: [
       { name: "Rebecca T.", neighborhood: "San Mateo", vehicle: "Tesla Model Y", quote: "County dispatch routed the closest hub — faster than I expected on 92." },
       { name: "Mark D.", neighborhood: "Burlingame", vehicle: "Mercedes Sprinter", quote: "Fleet van, right GVWR questions, right truck. Clean invoice." },
       { name: "Anita L.", neighborhood: "Menlo Park", vehicle: "BMW iX", quote: "White-glove flatbed discipline — rare and appreciated." },
     ],
     signatureColor: "orange",
-    corridorCoverage: [
-      { tag: "US-101", title: "Bayshore to Silicon Valley spine", body: "Millbrae through Palo Alto sees heavy SFO spillover — we stage with airport-aware timing." },
-      { tag: "I-280", title: "Foothill commuter alternative", body: "When 101 chokes, 280 surges — dispatch shifts ETAs with real traffic data." },
-      { tag: "CA-92", title: "San Mateo Bridge connector", body: "Bridge queues change county routing — honesty beats silence." },
-    ],
   },
   {
     slug: "alameda-county",
     kind: "county-hub",
     url: "/locations/alameda-county",
-    city: "Alameda County",
     county: "Alameda County",
     countySlug: "alameda-county",
     state: "CA",
     phone: countyHubInfo["alameda-county"].phone,
     nearestHub: countyHubInfo["alameda-county"].hub,
     geo: GEO["alameda-county"]!,
-    heroKicker: "Oakland, Hayward, Fremont — 880 / 580 East Bay mesh",
-    metaTitle: "Alameda County Towing | East Bay 24/7 Multi-Hub Dispatch",
-    metaDescription:
-      "County-wide towing across Oakland, Hayward, Fremont, Berkeley, and Tri-Valley cities. I-880, I-580, port-aware routing, flatbed EVs, and medium/heavy depth.",
-    h1: "Alameda County Towing & Recovery — East Bay Multi-Hub",
-    heroSubhead: "Hayward and San Leandro hubs anchor 880, 580, and port logistics with live county-wide dispatch.",
-    neighborhoodIntro:
-      "Alameda County spans the Port of Oakland, dense 880 commuting, Tri-Valley growth, and hillside pockets. County dispatch triages to the closest hub with freight- and EV-aware routing.",
-    localIntro:
-      "County-wide means your story stays coherent: port gate codes, 880 shoulder realities, and Tri-Valley 680 surge are all in one playbook. Heavy Haulers routes East Bay calls with GVWR honesty for industrial work and flatbed-first defaults for the EV-heavy commute across the Bay Bridge and Dumbarton approaches.",
     primaryKeyword: "alameda county towing",
-    secondaryKeywords: ["tow truck alameda county", "east bay towing 24/7", "i-880 towing east bay", "port of oakland tow"],
-    longTailKeywords: ["fremont auto mall tow county", "berkeley hills towing", "pleasanton 680 tow", "ev flatbed alameda county"],
-    lsiTerms: ["880", "580", "port", "flatbed", "fleet", "dispatch"],
-    neighborhoodsServed: ["Oakland", "Hayward", "Fremont", "Berkeley", "San Leandro", "Pleasanton", "Livermore", "Union City", "Alameda island", "Castro Valley", "Dublin", "Newark"],
-    freeways: ["I-880", "I-580", "I-980", "CA-92", "I-680"],
-    landmarks: ["Port of Oakland", "Bay Bridge approaches", "Dumbarton corridor", "Lake Merritt", "Altamont Pass approaches", "San Mateo Bridge eastern landing"],
+    city: "Alameda County",
+    heroKicker: "East Bay towing for drivers and businesses",
+    metaTitle: "Alameda County Towing & Recovery | Heavy Haulers",
+    metaDescription: "Alameda County towing for cars, EVs, work trucks and heavy vehicles. Hayward and San Leandro dispatch, practical pickup guidance and city service links.",
+    h1: "Alameda County Towing & Recovery",
+    heroSubhead: "From urban East Bay pickups to Tri-Valley vehicle transport, our Hayward and San Leandro hubs coordinate light, medium and heavy-duty service.",
+    neighborhoodIntro: "Alameda County includes dense bayside streets and inland Tri-Valley communities. An Oakland pickup and a Livermore pickup should not be treated as the same journey. We serve both, along with the cities linked below. Tell us whether the vehicle is on a freeway, in a business yard, on a hillside street or inside a parking structure. That distinction helps us plan access without asking you to work out a dispatch boundary.",
+    localIntro: "The same county can contain a passenger car outside a Berkeley home, a delivery truck in a Hayward yard and a disabled vehicle on an inland commute. Heavy Haulers handles each as a vehicle-specific job, not simply a county address. Our service includes flatbed towing, EV transport, medium-duty towing, heavy-duty recovery and heavy equipment transport. Give dispatch a pickup pin, the vehicle’s condition and a destination. For private industrial property, include the gate or dock entrance and a site contact; the street address alone may lead to the wrong side of a large facility.",
+    commercialIntro: "Alameda County commercial pickups often need a handoff between the driver, property contact and receiving workshop. Before calling, gather the truck model, approximate loaded weight, trailer status and whether the wheels roll. Tell us if cargo, damaged suspension or a narrow loading area will affect recovery. We can discuss medium-duty and heavy-duty towing, semi-truck transport and equipment moves without assuming that a passenger-car flatbed is enough. Businesses can use commercial accounts with billing on file and one number for drivers; dispatch still assesses each vehicle and pickup individually.",
+    responseNote: "In the East Bay, a response can be around 15 minutes when the right truck is close, or under 15 minutes based on proximity. Location and job requirements matter. A Tri-Valley pickup can take longer than a call near Hayward or San Leandro, and freeway congestion or a locked yard can add time. Give dispatch your actual position and vehicle details for a relevant estimate. There is no county-wide guaranteed arrival time.",
     confidencePoints: [
-      { title: "880 / port industrial depth", body: "GVWR-matched wreckers and yard-aware dispatch for logistics calls." },
-      { title: "Tri-Valley 680 honesty", body: "Dublin Grade surge updates — no ghost ETAs." },
-      { title: "Flatbed-first for EV & AWD", body: "Bay Bridge commuter mix demands protective loading." },
-      { title: "Hills & garage literacy", body: "Berkeley and Piedmont grades get chock and winch planning." },
-      { title: "Live multi-hub coordination", body: "Hayward and San Leandro H&H hubs back each other up across the East Bay." },
+      {
+        "title": "Bayfront and inland pickups",
+        "body": "We serve both sides of the county. A location pin helps distinguish a nearby city pickup from an inland trip."
+      },
+      {
+        "title": "Yard access before arrival",
+        "body": "Gate instructions and an on-site contact are useful for industrial jobs. Do not send a driver to an entrance that cannot admit the truck."
+      },
+      {
+        "title": "Recovery matched to the vehicle",
+        "body": "Tell us if a car can roll, a van is loaded or a truck has axle damage. Those details change the loading plan."
+      }
     ],
-    commonScenarios: ["I-880 active-lane incidents", "Port gate fleet assists", "Dumbarton / 92 bridge approaches", "680 Tri-Valley overheating", "EV flatbed county-wide"],
-    faqs: [
-      { q: "Which cities are included in Alameda County coverage?", a: "Oakland, Hayward, Fremont, Berkeley, San Leandro, Pleasanton, Livermore, Union City, and surrounding East Bay communities — share your pin for routing." },
-      { q: "Do you cover the Port of Oakland?", a: "Yes — with gate, dock, and GVWR details so we send the correct equipment class." },
-      { q: "How do multi-hub phones work?", a: "Calls may route through Hayward or San Leandro hubs depending on coverage — one dispatcher owns your update stream." },
-      { q: "Tri-Valley traffic on 680?", a: "We adjust ETAs when Dublin Grade stacks — transparency is standard." },
-      { q: "EV towing county-wide?", a: "Flatbed-first default unless neutral tow is verified safe." },
-      { q: "24/7?", a: "Live dispatch continuously." },
-    ],
-    images: { hero: img("light_hillside_recovery"), services: [img("medium_commercial_truck_recovery"), img("light_rivian_ev"), img("heavy_semi_box_trailer")], finalCta: img("light_suv_highway") },
-    relatedCities: [
-      { slug: "oakland", anchorBlurb: "880 & port logistics anchor" },
-      { slug: "hayward", anchorBlurb: "92 bridge & Mission Blvd" },
-      { slug: "fremont", anchorBlurb: "Auto Mall & Warm Springs" },
-      { slug: "berkeley", anchorBlurb: "I-80 & campus hills" },
-      { slug: "pleasanton", anchorBlurb: "680 Tri-Valley spine" },
-      { slug: "livermore", anchorBlurb: "580 & Altamont wind" },
+    commonScenarios: [
+      "A loaded delivery vehicle disabled at an East Bay warehouse",
+      "An AWD car needing flatbed transport from a Berkeley street",
+      "An inland commuter breakdown requiring a tow to a chosen repair shop"
     ],
     serviceHighlights: [
-      { title: "880 / port county backbone", body: "Industrial GVWR literacy with CHP-aware staging.", imageId: "medium_commercial_truck_recovery", featured: true },
-      { title: "EV & commuter flatbed", body: "Bay Bridge and Dumbarton commuter protection.", imageId: "light_rivian_ev" },
-      { title: "Tri-Valley 680 rescue", body: "Heat and grade aware ETAs.", imageId: "light_suv_highway" },
+      {
+        "title": "Commercial and medium-duty towing",
+        "body": "Work trucks and delivery vans need a weight and access check. Tell us the loaded condition and whether the property can accommodate recovery equipment.",
+        "imageId": "medium_commercial_truck_recovery",
+        "featured": true
+      },
+      {
+        "title": "EV and AWD transport",
+        "body": "Share the drivetrain, wheel condition and any tow-mode issue. We plan transport around the vehicle rather than assuming it can be pulled with wheels on the road.",
+        "imageId": "light_rivian_ev"
+      },
+      {
+        "title": "Heavy-duty towing and equipment moves",
+        "body": "For a tractor, trailer or heavy machine, describe the configuration and receiving yard. A disabled loaded truck needs different preparation from a scheduled equipment move.",
+        "imageId": "heavy_semi_box_trailer"
+      }
     ],
-    localKnowledge: [
-      { icon: "Route", title: "Maze ripple", body: "Port incidents can change 880 northbound — we monitor live." },
-      { icon: "Building2", title: "Yards", body: "Dock numbers and forklift assist questions first." },
-      { icon: "MountainSnow", title: "Altamont wind", body: "Livermore approaches get wind-aware securement." },
-      { icon: "ShieldCheck", title: "Trust", body: "Published H&H East Bay hub addresses." },
+    localGuide: [
+      {
+        "title": "County road information is not city road information",
+        "body": "Alameda County directs drivers to Public Works for county road conditions and closures. Its road-maintenance service covers unincorporated communities. If the pickup is on a city street, check that city’s information as well; do not treat a county road page as a complete picture of Oakland, Fremont or every other city.",
+        "source": {
+          "label": "Alameda County road conditions",
+          "url": "https://www.acgov.org/property/roads.htm"
+        }
+      },
+      {
+        "title": "Freeway help may be available before a private tow",
+        "body": "Bay Area Freeway Service Patrol provides free assistance on designated freeway routes during their operating hours, which vary. It can include minor repairs or moving a vehicle to safety. For a non-emergency freeway problem, 511 Freeway Assist can connect you to help; emergencies belong on 911. It is not a promise of a tow to your preferred repair shop.",
+        "source": {
+          "label": "511 Freeway Service Patrol guidance",
+          "url": "https://511.org/511phone/fsp/faq"
+        }
+      }
     ],
-    stats: [
-      { value: "2 hubs", label: "Hayward & San Leandro" },
-      { value: "24/7", label: "Live dispatch" },
-      { value: "880", label: "Port & freeway fluency" },
-      { value: "Flatbed", label: "EV standard" },
+    faqs: [
+      {
+        "q": "Do you tow between the East Bay and Tri-Valley?",
+        "a": "Yes, we serve Alameda County pickups and can discuss a destination elsewhere. Give both addresses when requesting a quote. The distance, vehicle and access requirements determine the plan; the county boundary is not a fixed-price zone."
+      },
+      {
+        "q": "Can a commercial driver request towing from a warehouse?",
+        "a": "Yes. Provide the gate entrance, vehicle dimensions, loaded weight and site contact. If access needs permission, arrange it with the property first. We do not assume that an industrial address gives unrestricted entry."
+      },
+      {
+        "q": "Does Freeway Service Patrol replace a tow to my mechanic?",
+        "a": "Not necessarily. The public program is route- and schedule-dependent and focuses on assistance and moving disabled vehicles to safety. Tell us where the vehicle is now and where you need it delivered if further transport is required."
+      },
+      {
+        "q": "Who releases a vehicle towed in unincorporated Alameda County?",
+        "a": "Confirm the agency that ordered the tow and ask it and the storage operator about the specific release. County geography alone does not establish authority. Heavy Haulers can discuss a separate transport request after collection is authorized."
+      }
     ],
+    relatedCities: [
+      {
+        "slug": "oakland",
+        "anchorBlurb": "City service and vehicle release guidance"
+      },
+      {
+        "slug": "hayward",
+        "anchorBlurb": "Local hub and pickup information"
+      },
+      {
+        "slug": "san-leandro",
+        "anchorBlurb": "Industrial and passenger vehicle service"
+      },
+      {
+        "slug": "fremont",
+        "anchorBlurb": "South East Bay towing information"
+      },
+      {
+        "slug": "berkeley",
+        "anchorBlurb": "City streets and local guidance"
+      },
+      {
+        "slug": "pleasanton",
+        "anchorBlurb": "Tri-Valley service details"
+      },
+      {
+        "slug": "livermore",
+        "anchorBlurb": "Inland pickup and transport guidance"
+      }
+    ],
+    images: { hero: ("light_hillside_recovery"), services: [("medium_commercial_truck_recovery"), ("light_rivian_ev"), ("heavy_semi_box_trailer")], finalCta: ("light_suv_highway") },
     testimonials: [
       { name: "Victor H.", neighborhood: "Oakland", vehicle: "Isuzu NPR", quote: "County dispatch knew port gate etiquette — saved us hours." },
       { name: "Lena M.", neighborhood: "Pleasanton", vehicle: "Tesla Model 3", quote: "680 was brutal — ETAs were honest and still beat my fear." },
       { name: "Gary P.", neighborhood: "Fremont", vehicle: "Freightliner M2", quote: "Right wrecker class. No second truck needed." },
     ],
     signatureColor: "blue",
-    corridorCoverage: [
-      { tag: "I-880", title: "East Bay freight & commuter spine", body: "Port approaches through Hayward see shoulder-less pressure — we stage safely." },
-      { tag: "I-580", title: "Altamont & Tri-Valley gateway", body: "Heat, grade, and truck lanes demand honest ETAs." },
-      { tag: "CA-92", title: "San Mateo Bridge eastern landing", body: "Bridge queues change routing — dispatch communicates ripple effects." },
-    ],
   },
   {
     slug: "santa-clara-county",
     kind: "county-hub",
     url: "/locations/santa-clara-county",
-    city: "Santa Clara County",
     county: "Santa Clara County",
     countySlug: "santa-clara-county",
     state: "CA",
     phone: countyHubInfo["santa-clara-county"].phone,
     nearestHub: countyHubInfo["santa-clara-county"].hub,
     geo: GEO["santa-clara-county"]!,
-    heroKicker: "San Jose hub — 101 / 87 / 280 South Bay mesh",
-    metaTitle: "Santa Clara County Towing | South Bay Dispatch 24/7",
-    metaDescription:
-      "County-wide towing across San Jose, Sunnyvale, Mountain View, Cupertino, Milpitas, and Santa Clara. EV flatbed-first, stadium-aware routing, and fleet depth.",
-    h1: "Santa Clara County Towing & Recovery — South Bay Hub",
-    heroSubhead: "San Jose dispatch coordinates 101, 87, 280, and 880/680 merge pressure with Silicon Valley EV density county-wide.",
-    neighborhoodIntro:
-      "Santa Clara County is the South Bay’s volume engine — SJC, Levi’s events, Shoreline concerts, and Apple-campus traffic. County dispatch triages with tech-corridor fluency.",
-    localIntro:
-      "County-wide dispatch means your EV flatbed at SJC, your box truck at Great Mall, and your luxury sedan at Santana Row all speak the same operational language: flatbed-first when drivelines are sensitive, GVWR honesty for fleet, and stadium- or concert-aware ETAs when 87 and 101 surge together.",
     primaryKeyword: "santa clara county towing",
-    secondaryKeywords: ["tow truck santa clara county", "san jose county towing", "south bay towing 24/7", "ev towing silicon valley"],
-    longTailKeywords: ["sjc airport tow county", "levis stadium tow dispatch", "great mall milpitas county", "apple campus area tow"],
-    lsiTerms: ["101", "87", "280", "ev", "flatbed", "dispatch"],
-    neighborhoodsServed: ["San Jose", "Sunnyvale", "Mountain View", "Santa Clara", "Cupertino", "Milpitas", "Campbell", "Los Gatos", "Gilroy approaches", "Alviso", "West San Jose", "Willow Glen"],
-    freeways: ["US-101", "I-880", "I-280", "CA-87", "CA-85", "CA-237"],
-    landmarks: ["Mineta SJC", "Levi's Stadium", "Shoreline Amphitheatre", "Apple Park vicinity", "Great Mall of the Bay Area", "San Jose Diridon area"],
+    city: "Santa Clara County",
+    heroKicker: "South Bay vehicle towing, day and night",
+    metaTitle: "Santa Clara County Towing & Recovery | Heavy Haulers",
+    metaDescription: "Santa Clara County towing, EV flatbeds and commercial recovery. South Bay pickup planning, county road resources and links to local city service pages.",
+    h1: "Santa Clara County Towing & Recovery",
+    heroSubhead: "Our San Jose hub supports South Bay car towing, electric vehicle transport and commercial recovery, with equipment selected for the job.",
+    neighborhoodIntro: "We serve Santa Clara County communities from Palo Alto and Mountain View through the central South Bay. The city links below explain local pickup considerations without turning this page into a list of landmarks. Give us a precise location for an expressway, office campus or residential garage. Palo Alto belongs in this county geographically, even though its approved dispatch phone follows our Peninsula routing.",
+    localIntro: "South Bay towing calls often start with an access question: can a recovery truck enter the garage, reach the office parking area or approach the disabled vehicle safely? Heavy Haulers offers passenger car towing, EV flatbed service, medium-duty and heavy-duty towing, recovery and heavy equipment transport. A county-level request is enough to start, but we need the pickup pin and vehicle details to plan it. If the car has no power, locked wheels or a low body, say so at the first call. For a business property, identify the usable entrance instead of only naming the campus.",
+    commercialIntro: "A South Bay commercial vehicle can be a contractor van, a loaded box truck or a tractor and trailer. Give dispatch the actual configuration, approximate weight and failure, not only the company name or fleet number. For equipment transport, include machine dimensions, loading arrangements and the delivery site’s access window. Our commercial service covers medium and heavy vehicles as well as lighter business cars. Accounts with billing on file are available so drivers can call one number; the towing plan still depends on the vehicle, access and destination rather than an unconfirmed priority commitment.",
+    responseNote: "A suitable truck already nearby can often respond in around 15 minutes, sometimes under 15 depending on proximity. The exact South Bay pickup, vehicle and equipment requirement affect the estimate. A blocked garage entrance, an event-related detour or a commercial recovery can need more time than an accessible roadside car. Tell dispatch what is preventing movement and where the truck can reach you. The timing is an estimate, not a guarantee for every Santa Clara County call.",
     confidencePoints: [
-      { title: "SJC & downtown San Jose fluency", body: "Airport loops, tower garages, and 87 merge pressure handled with live updates." },
-      { title: "Silicon Valley EV density", body: "Flatbed-first defaults for Tesla-heavy commuting counties." },
-      { title: "Stadium & concert awareness", body: "Levi’s and Shoreline shift traffic — ETAs reset with reasons." },
-      { title: "880 / 680 merge expertise", body: "Milpitas pressure cooker gets cone discipline and CHP awareness." },
-      { title: "Fleet & medium-duty capable", body: "GVWR-matched wreckers for logistics and contractor fleets." },
+      {
+        "title": "Garage details matter",
+        "body": "Vehicle height is only part of the picture. Share the entry limit, ramps and whether the vehicle can reach an open loading area."
+      },
+      {
+        "title": "Tow-mode and wheel condition",
+        "body": "An electric car without power may need a different loading approach. Give the model and explain what still works."
+      },
+      {
+        "title": "Business pickup preparation",
+        "body": "A yard contact and the truck’s loaded dimensions help prepare commercial recovery or an equipment move."
+      }
     ],
-    commonScenarios: ["101 / 87 Silicon Valley surge", "SJC terminal assists", "Shoreline / Levi’s event detours", "Milpitas 880 / 680 merge incidents", "County-wide EV flatbed"],
-    faqs: [
-      { q: "Which cities are in Santa Clara County coverage?", a: "San Jose, Sunnyvale, Mountain View, Santa Clara, Cupertino, Milpitas, Campbell, Los Gatos, and surrounding South Bay communities." },
-      { q: "Do you dispatch for SJC?", a: "Yes — terminal, door, and rideshare vs arrivals context helps us route faster." },
-      { q: "How do stadium nights affect ETAs?", a: "We add time for detours and communicate changes — no silent delays." },
-      { q: "EV towing county-wide?", a: "Flatbed-first standard with tow mode guidance when applicable." },
-      { q: "Medium-duty for fleets?", a: "Yes — GVWR and height questions up front." },
-      { q: "24/7?", a: "Live dispatch continuously." },
-    ],
-    images: { hero: img("light_rivian_ev"), services: [img("light_luxury_flatbed"), img("light_suv_highway"), img("medium_att_service_truck")], finalCta: img("light_ram_truck") },
-    relatedCities: [
-      { slug: "san-jose", anchorBlurb: "SJC & 101/87 anchor" },
-      { slug: "sunnyvale", anchorBlurb: "Lawrence & 101" },
-      { slug: "mountain-view", anchorBlurb: "Shoreline & Castro" },
-      { slug: "milpitas", anchorBlurb: "880/680 merge" },
-      { slug: "cupertino", anchorBlurb: "280 & Stevens Creek" },
-      { slug: "santa-clara", anchorBlurb: "Levi's & Central Expy" },
+    commonScenarios: [
+      "An electric car that cannot power on inside an office garage",
+      "A commercial truck awaiting recovery from a South Bay business yard",
+      "A passenger vehicle needing transport after a repair shop diagnosis"
     ],
     serviceHighlights: [
-      { title: "County-wide EV flatbed", body: "Silicon Valley density handled with San Jose hub backup.", imageId: "light_rivian_ev", featured: true },
-      { title: "101 / 87 / 280 rescue", body: "Merge heat and express lane incidents with CHP awareness.", imageId: "light_suv_highway" },
-      { title: "Fleet & utility depth", body: "Medium-duty for South Bay logistics.", imageId: "medium_att_service_truck" },
+      {
+        "title": "EV flatbeds and passenger vehicle towing",
+        "body": "For a South Bay EV, tell us the model and whether tow mode is available. Low-clearance and locked-wheel pickups need advance loading discussion.",
+        "imageId": "light_rivian_ev",
+        "featured": true
+      },
+      {
+        "title": "Utility and medium-duty vehicles",
+        "body": "Service trucks and contractor vans may carry equipment that changes their weight. Describe the load and property access before dispatch chooses a truck.",
+        "imageId": "medium_att_service_truck"
+      },
+      {
+        "title": "Heavy recovery and equipment transport",
+        "body": "We handle heavy vehicles and machinery as part of our commercial offering. Provide dimensions, axle or wheel damage and the intended unloading point.",
+        "imageId": "heavy_semi_box_trailer"
+      }
     ],
-    localKnowledge: [
-      { icon: "Route", title: "Event detours", body: "Shoreline and Levi’s reshape arterials — we watch live." },
-      { icon: "Car", title: "EV mix", body: "Assume flatbed unless cleared." },
-      { icon: "Building2", title: "Logistics", body: "North San Jose yards need dock numbers." },
-      { icon: "ShieldCheck", title: "Trust", body: "Published H&H San Jose hub with county-wide routing." },
+    localGuide: [
+      {
+        "title": "Use the county’s expressway traffic cameras",
+        "body": "Santa Clara County’s live traffic resource lets drivers select county expressways and camera locations. It can help you describe conditions around an expressway pickup. A camera view is not a guarantee that a shoulder or loading area is safe, and it is not complete coverage of all city roads or state highways.",
+        "source": {
+          "label": "Santa Clara County live traffic",
+          "url": "https://saecommon.sccgov.org/drupalhtml/rda_map/SCCGOV_Live_Traffic.html"
+        }
+      },
+      {
+        "title": "Check the road-closure resource for county roads",
+        "body": "The county publishes a Roads and Airports road-closure dataset. Use the current resource when planning a pickup affected by county road work, alongside the relevant city or state road information. Share a closure that changes access with dispatch rather than assuming the usual approach is open.",
+        "source": {
+          "label": "Santa Clara County road-closure data",
+          "url": "https://data.sccgov.org/Transportation/RDA_RoadClosures/jjzv-5326"
+        }
+      },
+      {
+        "title": "A county location does not identify the release agency",
+        "body": "The Santa Clara County Sheriff serves unincorporated areas and some contract cities. That does not mean every vehicle towed within the county is released through the Sheriff. For an impound, identify who ordered the tow and contact that agency and the storage operator before booking transport.",
+        "source": {
+          "label": "Santa Clara County Sheriff",
+          "url": "https://countysheriff.sccgov.org/home"
+        }
+      }
     ],
-    stats: [
-      { value: "1 hub", label: "San Jose (county-wide)" },
-      { value: "24/7", label: "Live dispatch" },
-      { value: "EV-first", label: "County default" },
-      { value: "101/87", label: "Silicon Valley spine" },
+    faqs: [
+      {
+        "q": "Why is Palo Alto listed with Santa Clara County?",
+        "a": "Palo Alto is geographically in Santa Clara County. Its existing Peninsula dispatch routing stays in place, so the city page retains its approved phone. Directory grouping is about location, not a change in who answers your call."
+      },
+      {
+        "q": "What if my EV is underground and cannot enter tow mode?",
+        "a": "Give us the garage height, ramp details, vehicle model and wheel condition. Do not try to force the car to move. Dispatch can discuss a suitable recovery approach and whether access permits the required equipment."
+      },
+      {
+        "q": "Can you tow a loaded South Bay service truck?",
+        "a": "We offer medium-duty and heavy-duty towing. Provide approximate loaded weight, overall dimensions and whether a trailer is attached. Cargo and vehicle condition affect what is needed; a vehicle category alone is not enough to select equipment."
+      },
+      {
+        "q": "Does an event venue guarantee tow-truck access?",
+        "a": "No. Tell dispatch the specific property entrance, restrictions and any instructions from site staff. A nearby event can change traffic or access, but we do not claim special access privileges or a fixed event-day arrival time."
+      }
     ],
+    relatedCities: [
+      {
+        "slug": "san-jose",
+        "anchorBlurb": "San Jose hub and local towing guidance"
+      },
+      {
+        "slug": "sunnyvale",
+        "anchorBlurb": "City pickup and vehicle release information"
+      },
+      {
+        "slug": "mountain-view",
+        "anchorBlurb": "Local roads and towing service"
+      },
+      {
+        "slug": "palo-alto",
+        "anchorBlurb": "Palo Alto towing and garage guidance"
+      },
+      {
+        "slug": "milpitas",
+        "anchorBlurb": "Commercial and passenger vehicle recovery"
+      },
+      {
+        "slug": "cupertino",
+        "anchorBlurb": "City towing and access information"
+      },
+      {
+        "slug": "santa-clara",
+        "anchorBlurb": "Local service and property pickup guidance"
+      }
+    ],
+    images: { hero: ("light_rivian_ev"), services: [("light_luxury_flatbed"), ("light_suv_highway"), ("medium_att_service_truck")], finalCta: ("light_ram_truck") },
     testimonials: [
       { name: "Jason K.", neighborhood: "San Jose", vehicle: "Lucid Air", quote: "County dispatch routed SJC-savvy crew — flawless flatbed." },
       { name: "Emily R.", neighborhood: "Milpitas", vehicle: "Ford Transit", quote: "880/680 merge nightmare — they still found me." },
       { name: "Nina O.", neighborhood: "Mountain View", vehicle: "Tesla Model S", quote: "Shoreline concert traffic — honest ETAs saved my sanity." },
     ],
     signatureColor: "warning",
-    corridorCoverage: [
-      { tag: "US-101", title: "Silicon Valley north-south spine", body: "SFO spillover and campus traffic mean merge-aware staging." },
-      { tag: "CA-87", title: "San Jose vertical freeway", body: "Express lanes and downtown exits need disciplined cone work." },
-      { tag: "I-880 / I-680", title: "Milpitas merge pressure cooker", body: "Freight + commuter overlap — GVWR honesty matters." },
-    ],
   },
   {
     slug: "contra-costa-county",
     kind: "county-hub",
     url: "/locations/contra-costa-county",
-    city: "Contra Costa County",
     county: "Contra Costa County",
     countySlug: "contra-costa-county",
     state: "CA",
     phone: countyHubInfo["contra-costa-county"].phone,
     nearestHub: countyHubInfo["contra-costa-county"].hub,
     geo: GEO["contra-costa-county"]!,
-    heroKicker: "680 / 4 East County — county-wide dispatch",
-    metaTitle: "Contra Costa County Towing | 680 & CA-4 Dispatch Hub",
-    metaDescription:
-      "County-wide towing across Concord, Walnut Creek, Richmond, Antioch, and San Ramon corridor. I-680, CA-4, I-80 approaches, flatbed EVs, and industrial fleet depth.",
-    h1: "Contra Costa County Towing & Recovery — Central & East County",
-    heroSubhead: "Live dispatch for 680, 24 gateway, CA-4 delta commute, and I-80 refinery-row approaches — Concord hub anchors county-wide routing.",
-    neighborhoodIntro:
-      "Contra Costa spans 680 commuter spine, CA-4 east county freight, and I-80 industrial approaches. County dispatch triages with wind-, bridge-, and yard-aware questions.",
-    localIntro:
-      "County-wide means your CA-4 Antioch call and your Concord 680 call share one disciplined intake: we capture wind exposure on open fetch, bridge ripple from the San Rafael side, and GVWR class for industrial yards — then route crews with honest ETAs from the Concord H&H hub.",
     primaryKeyword: "contra costa county towing",
-    secondaryKeywords: ["tow truck contra costa county", "i-680 contra costa towing", "ca-4 tow contra costa", "walnut creek dispatch tow"],
-    longTailKeywords: ["san rafael bridge approach tow", "broadway plaza walnut creek tow", "antioch ca-4 towing", "richmond i-80 tow county"],
-    lsiTerms: ["680", "4", "80", "flatbed", "industrial", "dispatch"],
-    neighborhoodsServed: ["Concord", "Walnut Creek", "Richmond", "Antioch", "San Ramon", "Pleasant Hill", "Martinez", "Brentwood", "Pittsburg", "Lafayette", "Orinda approaches", "Hercules"],
-    freeways: ["I-680", "CA-4", "I-80", "CA-24", "CA-242"],
-    landmarks: ["Mount Diablo gateway", "Broadway Plaza", "Richmond-San Rafael Bridge approaches", "Antioch BART", "Concord Pavilion", "Carquinez Bridge approaches"],
+    city: "Contra Costa County",
+    heroKicker: "Concord dispatch for county-wide towing",
+    metaTitle: "Contra Costa County Towing & Recovery | Heavy Haulers",
+    metaDescription: "Contra Costa County car towing, commercial recovery and EV transport. Concord dispatch, East County pickup advice, road resources and local city guides.",
+    h1: "Contra Costa County Towing & Recovery",
+    heroSubhead: "Heavy Haulers serves central, western and eastern Contra Costa County with passenger vehicle towing and medium- and heavy-duty recovery.",
+    neighborhoodIntro: "Contra Costa County coverage stretches from Richmond through central county communities to Antioch and East County. A Concord dispatch hub does not mean every pickup is close to Concord. Share the exact position and destination so we can discuss the trip that applies to you. Stockton is served separately in San Joaquin County, while Pleasanton and Oakland are neighboring Alameda County destinations rather than Contra Costa cities.",
+    localIntro: "A disabled car on the west side of Contra Costa County may need a different approach from a loaded truck east of Concord. Heavy Haulers provides car towing, EV flatbeds, commercial towing, heavy-duty recovery and equipment transport across the county. Tell dispatch the road, direction and nearest safe access point, or the correct gate for a private property. We use the vehicle’s condition and destination to plan service. This county page helps with cross-city pickups; the city guides below provide more focused local information when you know which community you are in.",
+    commercialIntro: "For a Contra Costa industrial or commercial pickup, access can be as important as vehicle weight. Ask the site contact about visitor instructions and the loading area, then give dispatch the truck dimensions, approximate loaded weight and whether any wheels or axles are damaged. We offer towing and recovery for medium and heavy vehicles and transport for heavy equipment. Do not assume a controlled industrial property admits a tow truck without permission. Commercial accounts with billing on file and one number for drivers are available, but each pickup is planned on its own requirements.",
+    responseNote: "Around 15 minutes can be a reasonable estimate when a suitable truck is already close to your Contra Costa pickup, and sometimes it can be under 15 based on proximity. It is not a county-wide guarantee. Distance from the available truck, road conditions, equipment needs and site entry all matter. A Richmond or East County job may need more travel than one near Concord. Call with the exact pickup and vehicle condition so dispatch can discuss a realistic estimate.",
     confidencePoints: [
-      { title: "680 / 24 gateway intelligence", body: "Caldecott ripple updates keep Concord and central county ETAs honest." },
-      { title: "CA-4 delta & wind discipline", body: "East county open fetch gets extra strap checks." },
-      { title: "I-80 refinery-row literacy", body: "Richmond industrial gates and PPE questions handled professionally." },
-      { title: "Flatbed-first for commuters", body: "Lamorinda and bridge commuter EVs protected." },
-      { title: "Industrial GVWR depth", body: "Medium-duty for logistics and contractor fleets county-wide." },
+      {
+        "title": "Concord hub, wider service area",
+        "body": "We serve more than the area around the hub. The truck’s position and your pickup determine the travel involved."
+      },
+      {
+        "title": "Industrial access checked early",
+        "body": "Provide a gate contact, entry instructions and loading space. A business address alone does not authorize access."
+      },
+      {
+        "title": "Car and commercial recovery",
+        "body": "A commuter EV and a loaded truck need different equipment. Describe the failure and wheel condition, not only the destination."
+      }
     ],
-    commonScenarios: ["680 commuter incidents", "CA-4 freight lane overheating", "Richmond I-80 shoulder assists", "680/24 merge backups", "County-wide fleet relocations"],
-    faqs: [
-      { q: "Which cities are included in Contra Costa County coverage?", a: "Concord, Walnut Creek, Richmond, Antioch, San Ramon, Pleasant Hill, Martinez, Brentwood, Pittsburg, and surrounding communities — Stockton is served separately via San Joaquin routing." },
-      { q: "Do you cover CA-4 toward Antioch?", a: "Yes — with wind-aware securement and freight-lane staging discipline." },
-      { q: "What about bridge approaches from Richmond?", a: "Yes — we factor wind and high-profile loads into equipment choice." },
-      { q: "How does dispatch work in Contra Costa?", a: "Call the Concord hub line — we coordinate county-wide routing with live updates." },
-      { q: "EV towing county-wide?", a: "Flatbed-first standard unless neutral tow is verified safe." },
-      { q: "24/7?", a: "Live dispatch continuously." },
-    ],
-    images: { hero: img("heavy_oversize_sunset"), services: [img("heavy_semi_box_trailer"), img("light_suv_highway"), img("medium_commercial_truck_recovery")], finalCta: img("heavy_oversize_peterbilt_cat") },
-    relatedCities: [
-      { slug: "concord", anchorBlurb: "680 north & CA-4" },
-      { slug: "walnut-creek", anchorBlurb: "680/24 hub & Broadway Plaza" },
-      { slug: "richmond", anchorBlurb: "I-80 & bridge approaches" },
-      { slug: "antioch", anchorBlurb: "CA-4 east county" },
-      { slug: "pleasanton", anchorBlurb: "680 south Tri-Valley" },
-      { slug: "oakland", anchorBlurb: "24/880 toward the Bay" },
+    commonScenarios: [
+      "A disabled commuter car needing transport from central county",
+      "A commercial vehicle inside a controlled-access industrial property",
+      "An East County pickup with a destination across the county boundary"
     ],
     serviceHighlights: [
-      { title: "680 / 4 county backbone", body: "Commuter and freight lanes with CHP-aware staging.", imageId: "light_suv_highway", featured: true },
-      { title: "Industrial & heavy-capable", body: "County logistics and refinery-row approaches.", imageId: "heavy_semi_box_trailer" },
-      { title: "EV commuter flatbed", body: "Lamorinda and bridge commuter protection.", imageId: "medium_commercial_truck_recovery" },
+      {
+        "title": "Car towing and roadside recovery",
+        "body": "Share your direction of travel and current safe position. If the vehicle has already been moved from the freeway, give the new pickup point.",
+        "imageId": "light_suv_highway",
+        "featured": true
+      },
+      {
+        "title": "Commercial and heavy-duty towing",
+        "body": "Truck configuration, load and wheel damage define the recovery. Tell us about restricted yard access and the receiving workshop before arranging service.",
+        "imageId": "heavy_semi_box_trailer"
+      },
+      {
+        "title": "Electric vehicle flatbeds",
+        "body": "We plan an EV pickup around the model, tow-mode availability and loading space. A locked-wheel vehicle should be described before equipment is dispatched.",
+        "imageId": "light_rivian_ev"
+      }
     ],
-    localKnowledge: [
-      { icon: "Route", title: "Caldecott ripple", body: "Orinda backups move 680 ETAs — we communicate." },
-      { icon: "MountainSnow", title: "Delta wind", body: "CA-4 east county fetch — strap checks matter." },
-      { icon: "Building2", title: "Industrial gates", body: "Richmond and Martinez yards need PPE clarity." },
-      { icon: "ShieldCheck", title: "Trust", body: "Concord hub — county-wide coordination." },
+    localGuide: [
+      {
+        "title": "Check current county road and lane closures",
+        "body": "Contra Costa County publishes a road and lane closures resource for county roads. Use it to check whether work affects a pickup or delivery approach. It should not be treated as a live list for every incorporated city street or state freeway; check the responsible road authority when needed.",
+        "source": {
+          "label": "Contra Costa County road and lane closures",
+          "url": "https://www.contracosta.ca.gov/9911/Road-and-Lane-Closures"
+        }
+      },
+      {
+        "title": "Freeway patrol coverage depends on the route and time",
+        "body": "The Bay Area Freeway Service Patrol can provide free help on designated routes during operating hours. Assistance may include a minor repair or moving a disabled vehicle to safety. Check the current map for the route rather than assuming the entire county has continuous coverage. A private tow to a chosen destination is a separate request.",
+        "source": {
+          "label": "511 Freeway Service Patrol map",
+          "url": "https://511.org/511phone/fsp/map"
+        }
+      }
     ],
-    stats: [
-      { value: "(925) 888-2400", label: "Concord hub line" },
-      { value: "24/7", label: "Live dispatch" },
-      { value: "680/4", label: "County spine" },
-      { value: "Wind-smart", label: "Delta & bridge aware" },
+    faqs: [
+      {
+        "q": "Can I arrange a tow from East County to another county?",
+        "a": "Yes, tell us both the pickup and destination when asking for a quote. Vehicle condition, distance and loading access determine the plan. County boundaries do not imply a transfer between tow trucks or a standard flat price."
+      },
+      {
+        "q": "Does calling Concord dispatch mean a truck arrives from Concord?",
+        "a": "The hub coordinates our Contra Costa service. The actual estimate depends on available equipment and the truck’s position, not just the hub address. Give dispatch the precise location rather than assuming a fixed travel time."
+      },
+      {
+        "q": "Can you enter a restricted industrial site to recover a truck?",
+        "a": "We can discuss the job, but site permission and entry instructions must be arranged. Provide a property contact and vehicle details. We do not claim special authorization to enter a refinery, yard or other controlled property."
+      },
+      {
+        "q": "Is a county tow request the same as an impound release?",
+        "a": "No. Contact the agency that ordered the tow and the storage operator for release requirements. Once collection is authorized, you can request onward transport if the vehicle cannot be driven. Do not assume one county office controls every tow."
+      }
     ],
+    relatedCities: [
+      {
+        "slug": "concord",
+        "anchorBlurb": "Concord hub and city pickup information"
+      },
+      {
+        "slug": "walnut-creek",
+        "anchorBlurb": "City towing and vehicle release guidance"
+      },
+      {
+        "slug": "richmond",
+        "anchorBlurb": "Western county pickup details"
+      },
+      {
+        "slug": "antioch",
+        "anchorBlurb": "East County towing and local information"
+      }
+    ],
+    images: { hero: ("heavy_oversize_sunset"), services: [("heavy_semi_box_trailer"), ("light_suv_highway"), ("medium_commercial_truck_recovery")], finalCta: ("heavy_oversize_peterbilt_cat") },
     testimonials: [
       { name: "Andre C.", neighborhood: "Concord", vehicle: "Chevy Silverado", quote: "680 chaos — dispatcher owned the updates. Crew was dialed." },
       { name: "Patricia W.", neighborhood: "Walnut Creek", vehicle: "BMW X3", quote: "Broadway Plaza Saturday — patient, professional, fast." },
       { name: "Hassan E.", neighborhood: "Richmond", vehicle: "Freightliner M2", quote: "Industrial gate + wind — still no drama. Pros." },
     ],
     signatureColor: "orange",
-    corridorCoverage: [
-      { tag: "I-680", title: "Diablo spine commuter freeway", body: "Pleasant Hill through Concord sees ripple from Sunol Grade and 24." },
-      { tag: "CA-4", title: "East county freight & BART corridor", body: "Antioch and Pittsburg see truck-heavy lanes — GVWR honesty first." },
-      { tag: "I-80", title: "Richmond bridge & refinery approaches", body: "Wind and truck merge discipline — safety over rush." },
-    ],
   },
 ];

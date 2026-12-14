@@ -17,3 +17,6 @@
 - scripts/prerender.test.cjs (run after build) gates raw metadata, brand labels and held claims; .lovable/claim-register.md lists held claims. Why: unverified claims must not return silently.
 - City pages: a rewritten city record carries `localGuide` (sourced local sections), `commercialIntro` and `responseNote`; the template then drops the old shared blocks, and `_shared.ts` applies only hub and phone to it. Sources for each fact go in `.lovable/research/`. Why: each city page must be mostly its own text with checkable facts.
 - City pages show no neighborhood, freeway or landmark lists; coverage is prose in `neighborhoodIntro`. `scripts/content-uniqueness.test.cjs` (run after build) enforces this and the unique text share for every city in the sitemap. Why: place name lists read as keyword stuffing.
+
+- County guidance uses county-specific `localGuide`, commercial and response copy in `counties.ts`; county templates omit legacy place lists and slogan bands. Why: county pages must help with cross-city pickups instead of duplicating city pages.
+- Directory and county city grids use `CITIES_BY_GEOGRAPHIC_COUNTY`, separate from operational countySlug routing. Why: correct geography must not change approved phones or dispatch hubs.
